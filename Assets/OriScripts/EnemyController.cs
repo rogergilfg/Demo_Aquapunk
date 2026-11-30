@@ -162,14 +162,14 @@ public class EnemyController : MonoBehaviour
 
     public void AttackCollider() //Se tendría que llamar en Animation Event
     {
-        if(attackCollider.activeSelf == false)
-        {
-            attackCollider.SetActive(true);
-        }
-        else
-        {
-            attackCollider.SetActive(false);
-        }
+        /*if(attackCollider.activeSelf == false)
+         {
+             attackCollider.SetActive(true);
+         }
+         else
+         {
+             attackCollider.SetActive(false);
+         }*/
     }
 
     public void TakeDamage(float _damage)
