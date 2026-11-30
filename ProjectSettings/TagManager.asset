@@ -6,6 +6,8 @@ TagManager:
   tags:
   - Ground
   - Enemy
+  - MeleeEnemy
+  - RangedEnemy
   layers:
   - Default
   - TransparentFX
