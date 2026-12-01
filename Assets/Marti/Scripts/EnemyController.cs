@@ -11,6 +11,8 @@ public class EnemyController : MonoBehaviour
     [SerializeField]
     private float maxHealth;
     private bool death;
+    [SerializeField] private float damage;
+    [SerializeField] private bool isRanged;
 
     [Header("Movement")]
     [SerializeField]
@@ -25,13 +27,19 @@ public class EnemyController : MonoBehaviour
     private float slowingDistance;
     [SerializeField]
     private float updateInterval = 0.3f;
+    [SerializeField] private float maxY;
+    [SerializeField] private float minY;
+    [SerializeField] private Collider2D detectionCollider;
+    [SerializeField] private Collider2D attackCollider;
 
     [Header("Combat")]
     [SerializeField] private float attackTime; //Duración de la animación de ataque
-    [SerializeField] private GameObject attackCollider;
+    [SerializeField] private GameObject attackColliderObject;
     [SerializeField] private float waitAfterRetreat = 1f;
     [SerializeField] private float maxRetreatTime = 2f; // Por si choca con algo
     private bool repositioning;
+    [SerializeField] private GameObject projectile;
+    [SerializeField] private Transform projectileSpawn;
 
     [Header("Other")]
     private Rigidbody2D rb;
@@ -47,7 +55,7 @@ public class EnemyController : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         lM = FindAnyObjectByType<LevelManager>();
-        attackCollider.SetActive(false);
+        attackColliderObject.SetActive(false);
     }
 
     // Update is called once per frame
@@ -58,6 +66,7 @@ public class EnemyController : MonoBehaviour
             return;
         }
 
+        //Giro y límite de movimiento
         playerPos = new Vector2(player.transform.position.x, player.transform.position.y);
         selfPos = new Vector2(transform.position.x, transform.position.y);
 
@@ -70,6 +79,17 @@ public class EnemyController : MonoBehaviour
             transform.localScale = new Vector3(-1, 1, 1);
         }
 
+        if (rb.position.y > maxY)
+        {
+            rb.position = new Vector2(rb.position.x, maxY);
+            if (rb.linearVelocityY > 0) rb.linearVelocityY = 0;
+        }
+        else if (rb.position.y < minY)
+        {
+            rb.position = new Vector2(rb.position.x, minY);
+            if (rb.linearVelocityY < 0) rb.linearVelocityY = 0;
+        }
+
         distanceToPlayer = (selfPos - playerPos).magnitude;
 
         if (repositioning)
@@ -77,6 +97,7 @@ public class EnemyController : MonoBehaviour
             return;
         }
 
+        //Ataque
         if (distanceToPlayer <= stopingDistance)
         {
             rb.linearVelocity = new Vector2(0, 0);
@@ -86,7 +107,7 @@ public class EnemyController : MonoBehaviour
                 followCoroutine = null;
             }
 
-            if (gameObject.CompareTag("MeleeEnemy"))
+            if (!isRanged)
             {
                 if (lM.meleeEnemiesAttacking <  lM.maxMeleeEnemiesAttacking && attacking == false)
                 {
@@ -95,17 +116,18 @@ public class EnemyController : MonoBehaviour
 
                 }
             }
-            else if (gameObject.CompareTag("RangedEnemy"))
+            else if (isRanged)
             {
                 if(lM.rangedEnemiesAttacking < lM.maxRangedEnemiesAttacking && attacking == false)
                 {
-
+                    StartCoroutine(AttackCoroutine());
                 }
             }
 
             return;
         }
 
+        //Reactivación del movimiento tras atacar
         if (followCoroutine == null)
         {
             followCoroutine = StartCoroutine(FollowingPlayerCoroutine());
@@ -119,18 +141,32 @@ public class EnemyController : MonoBehaviour
             return;
         }
 
-        if (other.gameObject.tag == "Player" && playerDetected == false)
+        //Detección del collider de visión
+        if (detectionCollider.IsTouching(other))
         {
-            Debug.Log("Player detected");
-            player = other.gameObject;
-            DetectPlayer();
-            playerDetected = true;
+            if (other.gameObject.tag == "Player" && playerDetected == false)
+            {
+                Debug.Log("Player detected");
+                player = other.gameObject;
+                DetectPlayer();
+                playerDetected = true;
+            }
+        }
+
+        //Detección del collider 
+        if (attackCollider.IsTouching(other))
+        {
+            if(other.gameObject.tag == "Player")
+            {
+                Debug.Log("Ahí te di mamarracho");
+            }
         }
     }
 
     private void DetectPlayer()
     {
-         followCoroutine = StartCoroutine(FollowingPlayerCoroutine());
+        followCoroutine = StartCoroutine(FollowingPlayerCoroutine());
+        StartCoroutine(AimToPlayerCoroutine());
     }
 
     /*private void FollowPlayer()
@@ -148,6 +184,7 @@ public class EnemyController : MonoBehaviour
 
         while (true)
         {
+            //Si no está atacando, se mueve hacia el player
             if (!attacking)
             {
                 Vector2 toPlayer = (Vector2)player.transform.position - rb.position;
@@ -159,8 +196,6 @@ public class EnemyController : MonoBehaviour
                 }
                 else
                 {
-                    // Velocidad máxima para no pasarse de la distancia antes del próximo tick
-                    //float arriveSpeed = (distance - stopingDistance) / updateInterval;
                     if(distanceToPlayer <= slowingDistance)
                     {
                         rb.linearVelocity = toPlayer.normalized * walkSpeed;
@@ -176,14 +211,31 @@ public class EnemyController : MonoBehaviour
         }
     }
 
+    private IEnumerator AimToPlayerCoroutine()
+    {
+        var wait = new WaitForSeconds(updateInterval);
+
+        while (true)
+        {
+            //Los enemigos a distancia siempre apuntan al player
+            if (projectileSpawn != null)
+            {
+                Vector2 direction = (Vector2)player.transform.position - (Vector2)projectileSpawn.position;
+                projectileSpawn.right = direction;
+            }
+
+            yield return wait;
+        }
+    }
+
     private IEnumerator AttackCoroutine() //Mientras no tengamos enemigos con animaciones, se tendría que sustituir por animation events
     {
         attacking = true;
-        if (gameObject.CompareTag("MeleeEnemy"))
+        if (!isRanged)
         {
             lM.meleeEnemiesAttacking += 1;
         }
-        else if (gameObject.CompareTag("RangedEnemy"))
+        else if (isRanged)
         {
             lM.rangedEnemiesAttacking += 1;
         }
@@ -191,12 +243,12 @@ public class EnemyController : MonoBehaviour
         yield return new WaitForSeconds(attackTime);
         Attack(); //Se tendría que quitar cuando esté puesta la animación
         attacking = false;
-        if (gameObject.CompareTag("MeleeEnemy"))
+        if (!isRanged)
         {
             lM.meleeEnemiesAttacking -= 1;
             StartCoroutine(RetreatCoroutine());
         }
-        else if (gameObject.CompareTag("RangedEnemy"))
+        else if (isRanged)
         {
             lM.rangedEnemiesAttacking -= 1;
         }
@@ -204,14 +256,22 @@ public class EnemyController : MonoBehaviour
 
     public void Attack() //Se tendría que llamar en Animation Event
     {
-        if(attackCollider.activeSelf == false)
+        if (!isRanged)
         {
-            attackCollider.SetActive(true);
+           if(attackColliderObject.activeSelf == false)
+            {
+                attackColliderObject.SetActive(true);
+            }
+            else
+            {
+                attackColliderObject.SetActive(false);
+            }
         }
-        else
+        else if (isRanged)
         {
-            attackCollider.SetActive(false);
+            Instantiate(projectile, projectileSpawn.position, projectileSpawn.rotation);
         }
+ 
     }
 
     public void TakeDamage(float _damage)
@@ -237,15 +297,15 @@ public class EnemyController : MonoBehaviour
         StopAllCoroutines();
         if (attacking)
         {
-            if (CompareTag("MeleeEnemy")) lM.meleeEnemiesAttacking--;
-            else if (CompareTag("RangedEnemy")) lM.rangedEnemiesAttacking--;
+            if (!isRanged) lM.meleeEnemiesAttacking--;
+            else if (isRanged) lM.rangedEnemiesAttacking--;
             attacking = false;
         }
         if (repositioning)
         {
             repositioning = false;
         }
-        attackCollider.SetActive(false);
+        attackColliderObject.SetActive(false);
         rb.linearVelocity = Vector2.zero;
         GetComponent<Collider2D>().isTrigger = true;
     }
@@ -271,13 +331,13 @@ public class EnemyController : MonoBehaviour
     //Visualizar collider de ataque
     private void OnDrawGizmos()
     {
-        if (!attackCollider.activeSelf) return;
+        if (!attackColliderObject.activeSelf) return;
 
         Gizmos.color = Color.red;
-        Transform t = attackCollider.transform;
+        Transform t = attackColliderObject.transform;
         Gizmos.matrix = t.localToWorldMatrix;
 
-        BoxCollider2D col = attackCollider.GetComponent<BoxCollider2D>();
+        BoxCollider2D col = attackColliderObject.GetComponent<BoxCollider2D>();
         Gizmos.DrawWireCube(col.offset, col.size);
 
     }
