@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using System.Collections;
+using System.Collections.Generic;
 
 public class PlayerController : MonoBehaviour
 {
@@ -19,6 +20,12 @@ public class PlayerController : MonoBehaviour
     [Header("Movement")]
     [SerializeField]
     private float speed;
+
+    [SerializeField]
+    private float maxY;
+
+    [SerializeField]
+    private float minY;
 
     private float moveInputX;
     private float moveInputY;
@@ -53,22 +60,42 @@ public class PlayerController : MonoBehaviour
     [Header("Skills")]
     [SerializeField]
     private float costeSkill1;
-    [SerializeField]
+    //
     private bool boost;
     [SerializeField]
     private float damageBoost;
     [SerializeField]
     private float durationSkill1;
+    //
+    private float durationTimerSkill1;
     [SerializeField]
     private float cooldownSkill1;
+    //
+    private float cooldownTimerSkill1;
     [SerializeField]
-    private float extraAttackTime; //Tiempo que ralentiza los ataques, equilibrado
+    private float extraAttackTime; //Tiempo que ralentiza los ataques
 
 
 
     [SerializeField]
     private float costeSkill2;
+    [SerializeField]
+    private GameObject skill2Prefab;
+    [SerializeField]
+    private float damageSkill2;
+    [SerializeField]
+    private float cooldownSkill2;
+    private float cooldownTimerSkill2;
+    [SerializeField]
+    private float durationSkill2;
+    private float durationTimerSkill2;
+    private bool skill2Active;
+    [SerializeField]
+    private Collider2D skill2Collider;
 
+    private List<Transform> enemiesSkill2;
+
+    private RaycastHit2D hit;
 
 
 
@@ -136,15 +163,36 @@ public class PlayerController : MonoBehaviour
         //cooldown de la skill 1
         if (boost == true)
         {
-            cooldownSkill1 -= Time.deltaTime;
+            durationTimerSkill1 -= Time.deltaTime;
+            if (durationTimerSkill1 <= 0)
+            { 
+                boost = false;
+            }
+
         }
+        if (boost == false)
+        { 
+            cooldownTimerSkill1 -= Time.deltaTime;
+        }
+
     }
 
     private void FixedUpdate()
     {
         if (canMove == true)
         {
+            if (transform.position.y > maxY)
+            {
+                transform.position = new Vector2(transform.position.x, maxY);
+            }
+            else if (transform.position.y < minY)
+            {
+                transform.position = new Vector2(transform.position.x, minY);
+            }
+
             rb.linearVelocity = new Vector2(moveInputX * speed, moveInputY * speed);
+
+            
         }
         else
         { 
@@ -154,15 +202,35 @@ public class PlayerController : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
+        if (skill2Collider.IsTouching(other))
+        {
+            if (other.tag == "Enemy")
+            {
+                enemiesSkill2.Add(other.transform);
+            }
+        }
+    }
 
+    private void OnTriggerExit2D(Collider2D other)
+    {
+        if (skill2Collider.IsTouching(other))
+        {
+            if (other.tag == "Enemy")
+            {
+                enemiesSkill2.Remove(other.transform);
+            }
+        }
     }
 
 
 
     public void OnMove(InputValue value)
     {
+        
         moveInputX = value.Get<Vector2>().x;
         moveInputY = value.Get<Vector2>().y;
+
+
     }
 
     public void OnAttack(InputValue value)
@@ -245,8 +313,9 @@ public class PlayerController : MonoBehaviour
     {
         if (value.isPressed)
         {
-            if (cooldownSkill1 > 0)
+            if (cooldownTimerSkill1 > 0)
             {
+
                 Debug.Log("Skill1 en cooldown");
                 return;
             }
@@ -263,9 +332,10 @@ public class PlayerController : MonoBehaviour
             else 
             {
                 currentAq -= costeSkill1;
+                durationTimerSkill1 = durationSkill1;
+                cooldownTimerSkill1 = cooldownSkill1;
                 boost = true;
                 Debug.Log("Skill1");
-                
             }
 
 
@@ -276,7 +346,30 @@ public class PlayerController : MonoBehaviour
     {
         if (value.isPressed)
         {
-            Debug.Log("Skill2");
+            if (cooldownTimerSkill2 > 0)
+            {
+                Debug.Log("Skill2 en cooldown");
+                return;
+            }
+            else if (skill2Active == true)//
+            {
+                Debug.Log("Ya tienes el boost activo");
+                return;
+            }
+            else if (currentAq < costeSkill2)
+            {
+                Debug.Log("No tienes suficiente Aq");
+                return;
+            }
+            else
+            {
+                currentAq -= costeSkill2;
+                durationTimerSkill2 = durationSkill2;
+                cooldownTimerSkill2 = cooldownSkill2;
+                skill2Active = true;
+                
+                Debug.Log("Skill2");
+            }
         }
     }
 
