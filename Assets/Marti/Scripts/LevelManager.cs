@@ -7,8 +7,10 @@ public class LevelManager : MonoBehaviour
 
     [Header("Enemies")]
     [SerializeField] private EnemyController[] enemiesList;
-    [HideInInspector] public float enemiesAttacking;
-    public float maxEnemiesAttacking;
+    [HideInInspector] public float meleeEnemiesAttacking;
+    [HideInInspector] public float rangedEnemiesAttacking;
+    public float maxMeleeEnemiesAttacking;
+    public float maxRangedEnemiesAttacking;
 
     void Start()
     {
