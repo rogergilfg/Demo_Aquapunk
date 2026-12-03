@@ -9,9 +9,11 @@ public class DialogueTrigger : MonoBehaviour
     [SerializeField] private TextMeshProUGUI speakerText;
     [SerializeField] private TextMeshProUGUI dialogueText;
     [SerializeField] private Image speakerImage;
-    [SerializeField] private string[] speakersNames; //El 0 siempre tiene que ser Karl(el prota)
+    [SerializeField] private string[] speakersNames; //El 0 que sea siempre Karl(el prota)
     [SerializeField] private Sprite[] speakersSprites;
     [SerializeField] private DialogueLine[] dialogueLines; //ID = 0, lo dice el prota. ID = 1, lo dice el NPC
+    [SerializeField] private GameObject arrowImage;
+    [SerializeField] private GameObject interactUI;
     private int dialogueStep;
     private bool inDialogue;
     private bool inTrigger;
@@ -20,7 +22,6 @@ public class DialogueTrigger : MonoBehaviour
     private bool isTyping;
     [SerializeField] private float shortPause = 0.15f; // , ; :
     [SerializeField] private float longPause = 0.35f;  // . ! ?
-    [SerializeField] private GameObject arrowImage;
     [SerializeField] private bool avanzarDialogo; //Temporal
 
     private void OnTriggerEnter2D(Collider2D other)
@@ -28,6 +29,7 @@ public class DialogueTrigger : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             Debug.Log("Tamos dentro");
+            interactUI.SetActive(true);
             inTrigger = true;
         }
     }
@@ -37,6 +39,7 @@ public class DialogueTrigger : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             Debug.Log("Tamos fuera");
+            interactUI.SetActive(false);
             inTrigger = false;
         }
     }
