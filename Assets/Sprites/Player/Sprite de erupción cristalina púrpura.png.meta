@@ -1,0 +1,1113 @@
+fileFormatVersion: 2
+guid: 09661ab1942f9b34e97ced0b39f09388
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1487957638073310330
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_0"
+  - first:
+      213: -5202682732259251294
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_1"
+  - first:
+      213: 9087539881612231870
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_2"
+  - first:
+      213: 7420699302779406186
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_3"
+  - first:
+      213: -615021735901519250
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_4"
+  - first:
+      213: 5655637421017231562
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_5"
+  - first:
+      213: -7652755294256203898
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_6"
+  - first:
+      213: -2267637595981343671
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_7"
+  - first:
+      213: 1235539953361626382
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_8"
+  - first:
+      213: 4440222637183891567
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_9"
+  - first:
+      213: -3614178465075341071
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_10"
+  - first:
+      213: -5628449245936345261
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_11"
+  - first:
+      213: 9199054061876919065
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_12"
+  - first:
+      213: 265076466203097057
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_13"
+  - first:
+      213: 6468146190642220131
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_14"
+  - first:
+      213: 5534464331192967821
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_15"
+  - first:
+      213: -4452985124392463734
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_16"
+  - first:
+      213: 5009908569478244845
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_17"
+  - first:
+      213: -7533985415770446053
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_18"
+  - first:
+      213: -3414585474965289073
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_19"
+  - first:
+      213: -1857988696661163234
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_20"
+  - first:
+      213: -5093020115980164942
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_21"
+  - first:
+      213: 8278744255897889686
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_22"
+  - first:
+      213: 4433190889667732718
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_23"
+  - first:
+      213: -5352361488691204524
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_24"
+  - first:
+      213: -794047184561538484
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_25"
+  - first:
+      213: 8087564504903238721
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_26"
+  - first:
+      213: -6674031281575198779
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_27"
+  - first:
+      213: 6019014821639755988
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_28"
+  - first:
+      213: 5149153648618486054
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_29"
+  - first:
+      213: 9042248546768434783
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_30"
+  - first:
+      213: -129534109287437646
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_31"
+  - first:
+      213: -6502045255764745065
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_32"
+  - first:
+      213: -682832311330073545
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_33"
+  - first:
+      213: -4889734624781330835
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_34"
+  - first:
+      213: -4989972303919511593
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_35"
+  - first:
+      213: 7200144878851618397
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_36"
+  - first:
+      213: 9206608349931674606
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_37"
+  - first:
+      213: 30468991877024700
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_38"
+  - first:
+      213: 7340927836595656922
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_39"
+  - first:
+      213: -1776745701736967249
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_40"
+  - first:
+      213: -624297475983878945
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_41"
+  - first:
+      213: 1675585762113432701
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_42"
+  - first:
+      213: -4103323901520599988
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_43"
+  - first:
+      213: 8724820401321276080
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_44"
+  - first:
+      213: 7362356081911197074
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_45"
+  - first:
+      213: 5307773320241614715
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_46"
+  - first:
+      213: 7385950749220479510
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_47"
+  - first:
+      213: 6353630419163337546
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_48"
+  - first:
+      213: -9049517033743319289
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_49"
+  - first:
+      213: -867992614201149952
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_50"
+  - first:
+      213: -6499923037816551555
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_51"
+  - first:
+      213: 1470808643545943082
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_52"
+  - first:
+      213: -6359879738074168854
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_53"
+  - first:
+      213: -3371961887297739
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_54"
+  - first:
+      213: -6136118353910259099
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_55"
+  - first:
+      213: -3571826399878423086
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_56"
+  - first:
+      213: 112638222827206026
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_57"
+  - first:
+      213: 171176454697291029
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_58"
+  - first:
+      213: -2273645050588260143
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_59"
+  - first:
+      213: -1714390597232928091
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_60"
+  - first:
+      213: -442617976471243381
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_61"
+  - first:
+      213: -3265021125542185814
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_62"
+  - first:
+      213: 8968304925576173290
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_63"
+  - first:
+      213: 7728897184346256065
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_64"
+  - first:
+      213: 8889293804251754051
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_65"
+  - first:
+      213: 4670759728102373778
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_66"
+  - first:
+      213: -4522802679290532929
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_67"
+  - first:
+      213: 9025418318278931626
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_68"
+  - first:
+      213: 2545937949516254768
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_69"
+  - first:
+      213: -378185728431706594
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_70"
+  - first:
+      213: 9055588930574391176
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_71"
+  - first:
+      213: -7566852103081145691
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_72"
+  - first:
+      213: -3924495430499939755
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_73"
+  - first:
+      213: 1267373190682293414
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_74"
+  - first:
+      213: 6483309173706349404
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_75"
+  - first:
+      213: 9044041748360833018
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_76"
+  - first:
+      213: 4798856032040481535
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_77"
+  - first:
+      213: 6853419083424164646
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_78"
+  - first:
+      213: -1505020038667094580
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_79"
+  - first:
+      213: -6706550399707753869
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_80"
+  - first:
+      213: 6741306869394806150
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_81"
+  - first:
+      213: -7378859877956208029
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_82"
+  - first:
+      213: 407437011842602021
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_83"
+  - first:
+      213: 1448187842008964063
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_84"
+  - first:
+      213: -922052114970042615
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_85"
+  - first:
+      213: 3638491811571650924
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_86"
+  - first:
+      213: -8400357398834704126
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_87"
+  - first:
+      213: -4693568701703641926
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_88"
+  - first:
+      213: -2783253700918086523
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_89"
+  - first:
+      213: -1604505140056830687
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_90"
+  - first:
+      213: -2378365679305453517
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_91"
+  - first:
+      213: 6335014518646933645
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_92"
+  - first:
+      213: -5728443804214049778
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_93"
+  - first:
+      213: 4690123909319038487
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_94"
+  - first:
+      213: -7089601187928330037
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_95"
+  - first:
+      213: 2231074961091486058
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_96"
+  - first:
+      213: -4545359871446828471
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_97"
+  - first:
+      213: -5573576213360699922
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_98"
+  - first:
+      213: -2778174789780635449
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_99"
+  - first:
+      213: -2290501429656126184
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_100"
+  - first:
+      213: -7238035005389312236
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_101"
+  - first:
+      213: -7520503715387698732
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_102"
+  - first:
+      213: -6819414803118173750
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_103"
+  - first:
+      213: -2088372211820645146
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_104"
+  - first:
+      213: -9151279410986541026
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_105"
+  - first:
+      213: 7093703624816702708
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_106"
+  - first:
+      213: -8636667774793824522
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_107"
+  - first:
+      213: -8470929824429961782
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_108"
+  - first:
+      213: 487372131915649586
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_109"
+  - first:
+      213: -7351448759794185353
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_110"
+  - first:
+      213: 5692136411609016509
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_111"
+  - first:
+      213: 5911645077004453021
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_112"
+  - first:
+      213: -6730640811624738908
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_113"
+  - first:
+      213: -3243170593596791795
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_114"
+  - first:
+      213: 221827393219807147
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_115"
+  - first:
+      213: 658639636172189129
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_116"
+  - first:
+      213: -2018955578814370701
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_117"
+  - first:
+      213: 7042682165403069920
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_118"
+  - first:
+      213: 7979781140677118935
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_119"
+  - first:
+      213: 4948272503369537634
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_120"
+  - first:
+      213: 2924455664124963350
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_121"
+  - first:
+      213: -6174475636808965339
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_122"
+  - first:
+      213: -1361119646394859117
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_123"
+  - first:
+      213: -813186376332523952
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_124"
+  - first:
+      213: -1792545505971778295
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_125"
+  - first:
+      213: -3708855659878769014
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_126"
+  - first:
+      213: -4447625501354116859
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_127"
+  - first:
+      213: 2193538346640400528
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_128"
+  - first:
+      213: 3005341169882471620
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_129"
+  - first:
+      213: 2555777410813173453
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_130"
+  - first:
+      213: -3072292160800414026
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_131"
+  - first:
+      213: -7758145106859908741
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_132"
+  - first:
+      213: 5810273679346046493
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_133"
+  - first:
+      213: -2207575377139941584
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_134"
+  - first:
+      213: 6377256508187136288
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_135"
+  - first:
+      213: -5496528768271754986
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_136"
+  - first:
+      213: -1420284640882779888
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_137"
+  - first:
+      213: 584504008008399355
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_138"
+  - first:
+      213: 8358667683429207752
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_139"
+  - first:
+      213: -3218062465949539566
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_140"
+  - first:
+      213: -251878979565845481
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_141"
+  - first:
+      213: -507754707902324753
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_142"
+  - first:
+      213: -1118977603247667420
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_143"
+  - first:
+      213: -5395374858582616673
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_144"
+  - first:
+      213: -1414200381063044899
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_145"
+  - first:
+      213: 5982468887050271872
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_146"
+  - first:
+      213: -454579036100571697
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_147"
+  - first:
+      213: 7876433260937308799
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_148"
+  - first:
+      213: -418233209242764284
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_149"
+  - first:
+      213: -7484021913334387092
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_150"
+  - first:
+      213: -7951566621037935232
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_151"
+  - first:
+      213: 4214285880419545005
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_152"
+  - first:
+      213: 7791089580137086292
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_153"
+  - first:
+      213: 2757061313221740874
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_154"
+  - first:
+      213: 5567941084680194866
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_155"
+  - first:
+      213: 6865025538019349085
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_156"
+  - first:
+      213: -1751678601493137828
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_157"
+  - first:
+      213: 7808396100581133877
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_158"
+  - first:
+      213: 5019717692104950424
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_159"
+  - first:
+      213: 5764728186068890525
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_160"
+  - first:
+      213: -8629643095611071666
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_161"
+  - first:
+      213: -2227187498275329178
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_162"
+  - first:
+      213: -2059469256393911513
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_163"
+  - first:
+      213: -5686745136656582874
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_164"
+  - first:
+      213: -1712556051486241530
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_165"
+  - first:
+      213: 6796510138008392640
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_166"
+  - first:
+      213: -3427342057557612627
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_167"
+  - first:
+      213: 4260519012167571452
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_168"
+  - first:
+      213: -8871995910256344312
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_169"
+  - first:
+      213: -7546194912023624094
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_170"
+  - first:
+      213: -7879591297426681612
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_171"
+  - first:
+      213: 55783556191707168
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_172"
+  - first:
+      213: 6193814911850818331
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_173"
+  - first:
+      213: 3767546964246241973
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_174"
+  - first:
+      213: -2148604460536856052
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_175"
+  - first:
+      213: -5027060054313029829
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_176"
+  - first:
+      213: 8382790376385390762
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_177"
+  - first:
+      213: -1943393738316565675
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_178"
+  - first:
+      213: -4933859395711620529
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_179"
+  - first:
+      213: -7709430367844015936
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_180"
+  - first:
+      213: -5302233428742070382
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_181"
+  - first:
+      213: 8586864136814836221
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_182"
+  - first:
+      213: 2074099657169259782
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_183"
+  - first:
+      213: -5574232190555507886
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_184"
+  - first:
+      213: -1792755514775150575
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_185"
+  - first:
+      213: -3643957241260501073
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_186"
+  - first:
+      213: -2792430374542870031
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_187"
+  - first:
+      213: -2350000435250369521
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_188"
+  - first:
+      213: 936648630544653983
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_189"
+  - first:
+      213: -4473540635245548382
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_190"
+  - first:
+      213: 1637463280569636044
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_191"
+  - first:
+      213: -7124077476847463079
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_192"
+  - first:
+      213: 272191657191214128
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_193"
+  - first:
+      213: 8797903217282933823
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_194"
+  - first:
+      213: 4194213135223371238
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_195"
+  - first:
+      213: 1236814023059691318
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_196"
+  - first:
+      213: -8260099335851412156
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_197"
+  - first:
+      213: -1181530952028601603
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_198"
+  - first:
+      213: 745460522307304444
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_199"
+  - first:
+      213: 8112279955441294804
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_200"
+  - first:
+      213: 2925464799986242935
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_201"
+  - first:
+      213: -8160911828346109571
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_202"
+  - first:
+      213: 9172394855835033325
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_203"
+  - first:
+      213: -3440111008396081297
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_204"
+  - first:
+      213: -5752804962686808264
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_205"
+  - first:
+      213: -8585323787506554331
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_206"
+  - first:
+      213: -9099198569266083873
+    second: "Sprite de erupci\xF3n cristalina p\xFArpura_207"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Sprite de erupci\xF3n cristalina p\xFArpura_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 384
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683afc56966b95be0800000000000000
+      internalID: -1487957638073310330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de erupci\xF3n cristalina p\xFArpura_1"
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 768
+        width: 384
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2abe0a8be9b5cc7b0800000000000000
+      internalID: -5202682732259251294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de erupci\xF3n cristalina p\xFArpura_2"
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 384
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb441bddf5d6d1e70800000000000000
+      internalID: 9087539881612231870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de erupci\xF3n cristalina p\xFArpura_3"
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 768
+        width: 384
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67c72703be9bf660800000000000000
+      internalID: 7420699302779406186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de erupci\xF3n cristalina p\xFArpura_4"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 384
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62227e5df00777f0800000000000000
+      internalID: -615021735901519250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de erupci\xF3n cristalina p\xFArpura_5"
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 512
+        width: 384
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac07322054cdc7e40800000000000000
+      internalID: 5655637421017231562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de erupci\xF3n cristalina p\xFArpura_6"
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 384
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6877edc1b93fbc590800000000000000
+      internalID: -7652755294256203898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de erupci\xF3n cristalina p\xFArpura_7"
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 512
+        width: 384
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9441634fe9bb780e0800000000000000
+      internalID: -2267637595981343671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de erupci\xF3n cristalina p\xFArpura_8"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 384
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e052ce99a05852110800000000000000
+      internalID: 1235539953361626382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de erupci\xF3n cristalina p\xFArpura_9"
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 384
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f687ef496f6de9d30800000000000000
+      internalID: 4440222637183891567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de erupci\xF3n cristalina p\xFArpura_10"
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 384
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f85152b5dbd7ddc0800000000000000
+      internalID: -3614178465075341071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de erupci\xF3n cristalina p\xFArpura_11"
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 256
+        width: 384
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f16ab4b3bb3e1b0800000000000000
+      internalID: -5628449245936345261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de erupci\xF3n cristalina p\xFArpura_12"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 384
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91bb9cb3eea99af70800000000000000
+      internalID: 9199054061876919065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de erupci\xF3n cristalina p\xFArpura_13"
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 384
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7f95e34adbda300800000000000000
+      internalID: 265076466203097057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de erupci\xF3n cristalina p\xFArpura_14"
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 384
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c8680d0b873c950800000000000000
+      internalID: 6468146190642220131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de erupci\xF3n cristalina p\xFArpura_15"
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 384
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82a3d28cfd5ecc40800000000000000
+      internalID: 5534464331192967821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1cbabea6ba726b54aadc31a99a2f4254
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":384.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "Sprite de erupci\xF3n cristalina p\xFArpura_0": -1487957638073310330
+      "Sprite de erupci\xF3n cristalina p\xFArpura_1": -5202682732259251294
+      "Sprite de erupci\xF3n cristalina p\xFArpura_10": -3614178465075341071
+      "Sprite de erupci\xF3n cristalina p\xFArpura_11": -5628449245936345261
+      "Sprite de erupci\xF3n cristalina p\xFArpura_12": 9199054061876919065
+      "Sprite de erupci\xF3n cristalina p\xFArpura_13": 265076466203097057
+      "Sprite de erupci\xF3n cristalina p\xFArpura_14": 6468146190642220131
+      "Sprite de erupci\xF3n cristalina p\xFArpura_15": 5534464331192967821
+      "Sprite de erupci\xF3n cristalina p\xFArpura_2": 9087539881612231870
+      "Sprite de erupci\xF3n cristalina p\xFArpura_3": 7420699302779406186
+      "Sprite de erupci\xF3n cristalina p\xFArpura_4": -615021735901519250
+      "Sprite de erupci\xF3n cristalina p\xFArpura_5": 5655637421017231562
+      "Sprite de erupci\xF3n cristalina p\xFArpura_6": -7652755294256203898
+      "Sprite de erupci\xF3n cristalina p\xFArpura_7": -2267637595981343671
+      "Sprite de erupci\xF3n cristalina p\xFArpura_8": 1235539953361626382
+      "Sprite de erupci\xF3n cristalina p\xFArpura_9": 4440222637183891567
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
