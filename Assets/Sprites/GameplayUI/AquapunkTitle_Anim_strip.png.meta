@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: 2b39d3087409cce468db7aefdf35b353
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2096078446181807847
+    second: AquapunkTitle_Anim_strip_0
+  - first:
+      213: -3129088989444983730
+    second: AquapunkTitle_Anim_strip_1
+  - first:
+      213: 5998525024822582592
+    second: AquapunkTitle_Anim_strip_2
+  - first:
+      213: -4578563768714403464
+    second: AquapunkTitle_Anim_strip_3
+  - first:
+      213: -1466490939562718072
+    second: AquapunkTitle_Anim_strip_4
+  - first:
+      213: 12770209870362190
+    second: AquapunkTitle_Anim_strip_5
+  - first:
+      213: -4702618697200962583
+    second: AquapunkTitle_Anim_strip_6
+  - first:
+      213: 5591730004619068839
+    second: AquapunkTitle_Anim_strip_7
+  - first:
+      213: -3994527072015097249
+    second: AquapunkTitle_Anim_strip_8
+  - first:
+      213: 1354005869094612759
+    second: AquapunkTitle_Anim_strip_9
+  - first:
+      213: -2979315830181394360
+    second: AquapunkTitle_Anim_strip_10
+  - first:
+      213: -2020180060202237639
+    second: AquapunkTitle_Anim_strip_11
+  - first:
+      213: 2299300485014818601
+    second: AquapunkTitle_Anim_strip_12
+  - first:
+      213: 7987704672664659009
+    second: AquapunkTitle_Anim_strip_13
+  - first:
+      213: 4705600252652341292
+    second: AquapunkTitle_Anim_strip_14
+  - first:
+      213: -5128051201716518492
+    second: AquapunkTitle_Anim_strip_15
+  - first:
+      213: 3663240357876925634
+    second: AquapunkTitle_Anim_strip_16
+  - first:
+      213: 894777945925823401
+    second: AquapunkTitle_Anim_strip_17
+  - first:
+      213: 3859600330809274895
+    second: AquapunkTitle_Anim_strip_18
+  - first:
+      213: -8572008494018316983
+    second: AquapunkTitle_Anim_strip_19
+  - first:
+      213: 5708349286590218807
+    second: AquapunkTitle_Anim_strip_20
+  - first:
+      213: -1866140686523911484
+    second: AquapunkTitle_Anim_strip_21
+  - first:
+      213: 6417177998247639097
+    second: AquapunkTitle_Anim_strip_22
+  - first:
+      213: 9217063220442026201
+    second: AquapunkTitle_Anim_strip_23
+  - first:
+      213: -2249152994851141139
+    second: AquapunkTitle_Anim_strip_24
+  - first:
+      213: -8110003285296076681
+    second: AquapunkTitle_Anim_strip_25
+  - first:
+      213: -8060830529400321792
+    second: AquapunkTitle_Anim_strip_26
+  - first:
+      213: 3874276324470725046
+    second: AquapunkTitle_Anim_strip_27
+  - first:
+      213: -2018050408283104666
+    second: AquapunkTitle_Anim_strip_28
+  - first:
+      213: -706753525864452330
+    second: AquapunkTitle_Anim_strip_29
+  - first:
+      213: -2342102658112000948
+    second: AquapunkTitle_Anim_strip_30
+  - first:
+      213: -6754603238476671217
+    second: AquapunkTitle_Anim_strip_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AquapunkTitle_Anim_strip_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 103
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9190bf932cb39e2e0800000000000000
+      internalID: -2096078446181807847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkTitle_Anim_strip_1
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 0
+        width: 103
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44bb89842e3394d0800000000000000
+      internalID: -3129088989444983730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkTitle_Anim_strip_2
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 0
+        width: 103
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d57d08aba0f3350800000000000000
+      internalID: 5998525024822582592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkTitle_Anim_strip_3
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 0
+        width: 103
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871ed48b28ca570c0800000000000000
+      internalID: -4578563768714403464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkTitle_Anim_strip_4
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 0
+        width: 103
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c0901a24af5abe0800000000000000
+      internalID: -1466490939562718072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkTitle_Anim_strip_5
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 0
+        width: 103
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46b70f207e5d2000800000000000000
+      internalID: 12770209870362190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkTitle_Anim_strip_6
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 0
+        width: 103
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3f93fd531fcbeb0800000000000000
+      internalID: -4702618697200962583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkTitle_Anim_strip_7
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 0
+        width: 103
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5863d10d0d99d40800000000000000
+      internalID: 5591730004619068839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkTitle_Anim_strip_8
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 0
+        width: 103
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52ebdabac69098c0800000000000000
+      internalID: -3994527072015097249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkTitle_Anim_strip_9
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 0
+        width: 103
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71fad230a256ac210800000000000000
+      internalID: 1354005869094612759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkTitle_Anim_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 0
+        width: 103
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848075c990857a6d0800000000000000
+      internalID: -2979315830181394360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkTitle_Anim_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 0
+        width: 103
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 931815940f0e6f3e0800000000000000
+      internalID: -2020180060202237639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkTitle_Anim_strip_12
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 0
+        width: 103
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f0131eb91c8ef10800000000000000
+      internalID: 2299300485014818601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkTitle_Anim_strip_13
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 0
+        width: 103
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144a7e044170ade60800000000000000
+      internalID: 7987704672664659009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkTitle_Anim_strip_14
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 0
+        width: 103
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28c45a9f76ad4140800000000000000
+      internalID: 4705600252652341292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkTitle_Anim_strip_15
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 0
+        width: 103
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a10ca30a9085d8b0800000000000000
+      internalID: -5128051201716518492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2df96719de117c94ba252cf417466de3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":16.0,"y":1.0},"gridSpriteSize":{"x":103.0,"y":40.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      AquapunkTitle_Anim_strip_0: -2096078446181807847
+      AquapunkTitle_Anim_strip_1: -3129088989444983730
+      AquapunkTitle_Anim_strip_10: -2979315830181394360
+      AquapunkTitle_Anim_strip_11: -2020180060202237639
+      AquapunkTitle_Anim_strip_12: 2299300485014818601
+      AquapunkTitle_Anim_strip_13: 7987704672664659009
+      AquapunkTitle_Anim_strip_14: 4705600252652341292
+      AquapunkTitle_Anim_strip_15: -5128051201716518492
+      AquapunkTitle_Anim_strip_2: 5998525024822582592
+      AquapunkTitle_Anim_strip_3: -4578563768714403464
+      AquapunkTitle_Anim_strip_4: -1466490939562718072
+      AquapunkTitle_Anim_strip_5: 12770209870362190
+      AquapunkTitle_Anim_strip_6: -4702618697200962583
+      AquapunkTitle_Anim_strip_7: 5591730004619068839
+      AquapunkTitle_Anim_strip_8: -3994527072015097249
+      AquapunkTitle_Anim_strip_9: 1354005869094612759
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

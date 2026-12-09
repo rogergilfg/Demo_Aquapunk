@@ -7431,10 +7431,10 @@ TextureImporter:
       name: SpriteSheet_333
       rect:
         serializedVersion: 2
-        x: 690
-        y: 395
+        x: 692
+        y: 391
         width: 15
-        height: 14
+        height: 15
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -12007,10 +12007,10 @@ TextureImporter:
       name: SpriteSheet_541
       rect:
         serializedVersion: 2
-        x: 525
-        y: 339
-        width: 15
-        height: 14
+        x: 521
+        y: 340
+        width: 24
+        height: 15
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -18521,8 +18521,8 @@ TextureImporter:
         serializedVersion: 2
         x: 163
         y: 241
-        width: 15
-        height: 14
+        width: 12
+        height: 11
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -27036,7 +27036,7 @@ TextureImporter:
         x: 165
         y: 119
         width: 15
-        height: 18
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
