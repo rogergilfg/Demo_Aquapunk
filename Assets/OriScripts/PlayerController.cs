@@ -1,6 +1,5 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
-using System.Collections;
 using System.Collections.Generic;
 
 public class PlayerController : MonoBehaviour
@@ -92,10 +91,10 @@ public class PlayerController : MonoBehaviour
     private bool skill2Active;
     [SerializeField]
     private Collider2D skill2Collider;
-
+    [SerializeField]
     private List<Transform> enemiesSkill2;
-
-    private RaycastHit2D hit;
+    [SerializeField]
+    private int maxEnemigosSkill2 = 1;
 
 
 
@@ -175,6 +174,21 @@ public class PlayerController : MonoBehaviour
             cooldownTimerSkill1 -= Time.deltaTime;
         }
 
+        //cooldown skill2
+        if (cooldownTimerSkill2 > 0)
+        {
+            cooldownTimerSkill2 -= Time.deltaTime;
+        }
+
+        if (skill2Active == true)
+        {
+            durationTimerSkill2 -= Time.deltaTime;
+            if (durationTimerSkill2 <= 0)
+            {
+                skill2Active = false;
+            }
+        }
+
     }
 
     private void FixedUpdate()
@@ -204,22 +218,21 @@ public class PlayerController : MonoBehaviour
     {
         if (skill2Collider.IsTouching(other))
         {
-            if (other.tag == "Enemy")
+            if (!enemiesSkill2.Contains(other.transform) && other.tag == "Enemy")
             {
                 enemiesSkill2.Add(other.transform);
             }
+
         }
     }
 
     private void OnTriggerExit2D(Collider2D other)
     {
-        if (skill2Collider.IsTouching(other))
+        if (enemiesSkill2.Contains(other.transform) && other.tag == "Enemy")
         {
-            if (other.tag == "Enemy")
-            {
-                enemiesSkill2.Remove(other.transform);
-            }
+            enemiesSkill2.Remove(other.transform);
         }
+
     }
 
 
@@ -336,44 +349,77 @@ public class PlayerController : MonoBehaviour
                 cooldownTimerSkill1 = cooldownSkill1;
                 boost = true;
                 Debug.Log("Skill1");
-            }
 
+
+            }
 
         }
     }
 
     private void OnSkill2(InputValue value)
     {
-        if (value.isPressed)
+        if (value.isPressed && skill2Active == false)
         {
             if (cooldownTimerSkill2 > 0)
             {
                 Debug.Log("Skill2 en cooldown");
                 return;
             }
-            else if (skill2Active == true)//
-            {
-                Debug.Log("Ya tienes el boost activo");
-                return;
-            }
-            else if (currentAq < costeSkill2)
+            if (currentAq < costeSkill2)
             {
                 Debug.Log("No tienes suficiente Aq");
                 return;
             }
-            else
+
+            Transform objetivo = GetEnemigoMasCercano();
+
+            if (objetivo == null)
             {
-                currentAq -= costeSkill2;
-                durationTimerSkill2 = durationSkill2;
-                cooldownTimerSkill2 = cooldownSkill2;
-                skill2Active = true;
-                
-                Debug.Log("Skill2");
+                Debug.Log("No hay enemigos al alcance");
+                return; 
             }
+
+            currentAq -= costeSkill2;
+            durationTimerSkill2 = durationSkill2;
+            cooldownTimerSkill2 = cooldownSkill2;
+            skill2Active = true;
+
+            GameObject efecto = Instantiate(skill2Prefab, objetivo.position, Quaternion.identity, objetivo);
+            
+            Destroy(efecto, durationSkill2);
+
+
         }
     }
 
-   
+    private Transform GetEnemigoMasCercano()
+    {
+        Transform masCercano = null;
+        float menorDistancia = Mathf.Infinity;
+
+        for (int i = enemiesSkill2.Count - 1; i >= 0; i--)
+        {
+            Transform enemigo = enemiesSkill2[i];
+
+            if (enemigo == null)
+            {
+                enemiesSkill2.RemoveAt(i);
+                continue;
+            }
+
+            float distancia = Vector2.Distance(transform.position, enemigo.position);
+
+            if (distancia < menorDistancia)
+            {
+                menorDistancia = distancia;
+                masCercano = enemigo;
+            }
+        }
+
+        return masCercano;
+    }
+
+
 }
 
 
