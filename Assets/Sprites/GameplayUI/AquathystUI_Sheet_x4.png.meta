@@ -1,0 +1,563 @@
+fileFormatVersion: 2
+guid: a62dc2b393ab74e47b4652c074b475e5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8504866560642053291
+    second: AquathystUI_Sheet_x4_0
+  - first:
+      213: 638859634370090715
+    second: AquathystUI_Sheet_x4_1
+  - first:
+      213: -7158758879893282576
+    second: AquathystUI_Sheet_x4_2
+  - first:
+      213: -5095912038873466998
+    second: AquathystUI_Sheet_x4_3
+  - first:
+      213: 8457223456112744590
+    second: AquathystUI_Sheet_x4_4
+  - first:
+      213: 1284296308607747321
+    second: AquathystUI_Sheet_x4_5
+  - first:
+      213: -3008176529851144455
+    second: AquathystUI_Sheet_x4_6
+  - first:
+      213: -2177624273944181466
+    second: AquathystUI_Sheet_x4_7
+  - first:
+      213: 1106473956421288985
+    second: AquathystUI_Sheet_x4_8
+  - first:
+      213: 6705143126078199920
+    second: AquathystUI_Sheet_x4_9
+  - first:
+      213: 564485432248879258
+    second: AquathystUI_Sheet_x4_10
+  - first:
+      213: 6184763484257439522
+    second: AquathystUI_Sheet_x4_11
+  - first:
+      213: 6713904545967477986
+    second: AquathystUI_Sheet_x4_12
+  - first:
+      213: 3343776496263797320
+    second: AquathystUI_Sheet_x4_13
+  - first:
+      213: -9025414313078199035
+    second: AquathystUI_Sheet_x4_14
+  - first:
+      213: -6536118389884519103
+    second: AquathystUI_Sheet_x4_15
+  - first:
+      213: 3373155195014756068
+    second: AquathystUI_Sheet_x4_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AquathystUI_Sheet_x4_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 352
+        width: 192
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4fa21831b570670800000000000000
+      internalID: 8504866560642053291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquathystUI_Sheet_x4_1
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 352
+        width: 192
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd617ffd37fadd800800000000000000
+      internalID: 638859634370090715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquathystUI_Sheet_x4_2
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 352
+        width: 192
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0a94b3abaf6ac90800000000000000
+      internalID: -7158758879893282576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquathystUI_Sheet_x4_3
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 352
+        width: 192
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a877f4cfffea749b0800000000000000
+      internalID: -5095912038873466998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquathystUI_Sheet_x4_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8893bfcce71e5570800000000000000
+      internalID: 8457223456112744590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquathystUI_Sheet_x4_5
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f409ec20bcb2d110800000000000000
+      internalID: 1284296308607747321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquathystUI_Sheet_x4_6
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f62e84526fc046d0800000000000000
+      internalID: -3008176529851144455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquathystUI_Sheet_x4_7
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 280
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6250a49a24687c1e0800000000000000
+      internalID: -2177624273944181466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquathystUI_Sheet_x4_8
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 272
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 12, y: 12, z: 12, w: 12}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91446b5733cfa5f00800000000000000
+      internalID: 1106473956421288985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquathystUI_Sheet_x4_9
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 272
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 16, y: 16, z: 16, w: 16}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0781b06d5247d0d50800000000000000
+      internalID: 6705143126078199920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquathystUI_Sheet_x4_10
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 320
+        width: 160
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98c316828475d700800000000000000
+      internalID: 564485432248879258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquathystUI_Sheet_x4_11
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 200
+        width: 376
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22fc8f2ee91b4d550800000000000000
+      internalID: 6184763484257439522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquathystUI_Sheet_x4_12
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 208
+        width: 152
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4954edc949c2d50800000000000000
+      internalID: 6713904545967477986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquathystUI_Sheet_x4_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 28, y: 16, z: 28, w: 28}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a9a1cd10b776e20800000000000000
+      internalID: 3343776496263797320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquathystUI_Sheet_x4_14
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 64
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 29, y: 16, z: 27, w: 28}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d6f3e30894fb280800000000000000
+      internalID: -9025414313078199035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquathystUI_Sheet_x4_15
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 36, y: 24, z: 36, w: 36}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14df80944fa0b45a0800000000000000
+      internalID: -6536118389884519103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquathystUI_Sheet_x4_16
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 0
+        width: 320
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 44, y: 44, z: 44, w: 44}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e63e1337cadfce20800000000000000
+      internalID: 3373155195014756068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5dd2422bd90a04645884bd9f5770b50e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      AquathystUI_Sheet_x4_0: 8504866560642053291
+      AquathystUI_Sheet_x4_1: 638859634370090715
+      AquathystUI_Sheet_x4_10: 564485432248879258
+      AquathystUI_Sheet_x4_11: 6184763484257439522
+      AquathystUI_Sheet_x4_12: 6713904545967477986
+      AquathystUI_Sheet_x4_13: 3343776496263797320
+      AquathystUI_Sheet_x4_14: -9025414313078199035
+      AquathystUI_Sheet_x4_15: -6536118389884519103
+      AquathystUI_Sheet_x4_16: 3373155195014756068
+      AquathystUI_Sheet_x4_2: -7158758879893282576
+      AquathystUI_Sheet_x4_3: -5095912038873466998
+      AquathystUI_Sheet_x4_4: 8457223456112744590
+      AquathystUI_Sheet_x4_5: 1284296308607747321
+      AquathystUI_Sheet_x4_6: -3008176529851144455
+      AquathystUI_Sheet_x4_7: -2177624273944181466
+      AquathystUI_Sheet_x4_8: 1106473956421288985
+      AquathystUI_Sheet_x4_9: 6705143126078199920
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
