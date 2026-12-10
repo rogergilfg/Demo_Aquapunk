@@ -4,6 +4,7 @@ public class CameraController : MonoBehaviour
 {
     [HideInInspector] public Transform target;
     [SerializeField] float smoothTime;
+    //[SerializeField] private Vector3 offset;
     private Vector3 camVelocity;
     
     private void Start()

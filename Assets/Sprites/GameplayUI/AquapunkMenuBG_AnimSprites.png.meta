@@ -1,0 +1,1308 @@
+fileFormatVersion: 2
+guid: 7f46d9386bbaba045b6d4367ae867413
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6139872495846109338
+    second: AquapunkMenuBG_AnimSprites_0
+  - first:
+      213: -538692935793928748
+    second: AquapunkMenuBG_AnimSprites_1
+  - first:
+      213: 1259026434476601872
+    second: AquapunkMenuBG_AnimSprites_2
+  - first:
+      213: 3920487667241602689
+    second: AquapunkMenuBG_AnimSprites_3
+  - first:
+      213: 8075780652616181963
+    second: AquapunkMenuBG_AnimSprites_4
+  - first:
+      213: -4180987014806568463
+    second: AquapunkMenuBG_AnimSprites_5
+  - first:
+      213: 929294863268425757
+    second: AquapunkMenuBG_AnimSprites_6
+  - first:
+      213: -8777480028693716873
+    second: AquapunkMenuBG_AnimSprites_7
+  - first:
+      213: 332918751472928982
+    second: AquapunkMenuBG_AnimSprites_8
+  - first:
+      213: 1423957253200515839
+    second: AquapunkMenuBG_AnimSprites_9
+  - first:
+      213: 3837261834929993164
+    second: AquapunkMenuBG_AnimSprites_10
+  - first:
+      213: -1994301574865525521
+    second: AquapunkMenuBG_AnimSprites_11
+  - first:
+      213: -1024305696635551141
+    second: AquapunkMenuBG_AnimSprites_12
+  - first:
+      213: -5041046770066041530
+    second: AquapunkMenuBG_AnimSprites_13
+  - first:
+      213: 8022882277876825760
+    second: AquapunkMenuBG_AnimSprites_14
+  - first:
+      213: 807909781322833214
+    second: AquapunkMenuBG_AnimSprites_15
+  - first:
+      213: -8353690515019416935
+    second: AquapunkMenuBG_AnimSprites_16
+  - first:
+      213: 435384989273283752
+    second: AquapunkMenuBG_AnimSprites_17
+  - first:
+      213: 738308958854480558
+    second: AquapunkMenuBG_AnimSprites_18
+  - first:
+      213: 3632181005469138101
+    second: AquapunkMenuBG_AnimSprites_19
+  - first:
+      213: -6844212576264338883
+    second: AquapunkMenuBG_AnimSprites_20
+  - first:
+      213: -3815980145448026723
+    second: AquapunkMenuBG_AnimSprites_21
+  - first:
+      213: -8476590101814837013
+    second: AquapunkMenuBG_AnimSprites_22
+  - first:
+      213: -8955453554064379626
+    second: AquapunkMenuBG_AnimSprites_23
+  - first:
+      213: -4395117808010880834
+    second: AquapunkMenuBG_AnimSprites_24
+  - first:
+      213: -8644208701949823119
+    second: AquapunkMenuBG_AnimSprites_25
+  - first:
+      213: -2880617939319697047
+    second: AquapunkMenuBG_AnimSprites_26
+  - first:
+      213: 8902050843564037516
+    second: AquapunkMenuBG_AnimSprites_27
+  - first:
+      213: -7776161449221822594
+    second: AquapunkMenuBG_AnimSprites_28
+  - first:
+      213: -6582396682354532482
+    second: AquapunkMenuBG_AnimSprites_29
+  - first:
+      213: -3831449634151336082
+    second: AquapunkMenuBG_AnimSprites_30
+  - first:
+      213: 2176512396504394586
+    second: AquapunkMenuBG_AnimSprites_31
+  - first:
+      213: -4577405374469232663
+    second: AquapunkMenuBG_AnimSprites_32
+  - first:
+      213: 152771402184073671
+    second: AquapunkMenuBG_AnimSprites_33
+  - first:
+      213: 4930328272737045584
+    second: AquapunkMenuBG_AnimSprites_34
+  - first:
+      213: -7162917118447112838
+    second: AquapunkMenuBG_AnimSprites_35
+  - first:
+      213: -11285976451362304
+    second: AquapunkMenuBG_AnimSprites_36
+  - first:
+      213: -7177693915057074864
+    second: AquapunkMenuBG_AnimSprites_37
+  - first:
+      213: -8045334521201564606
+    second: AquapunkMenuBG_AnimSprites_38
+  - first:
+      213: 2017123413902402802
+    second: AquapunkMenuBG_AnimSprites_39
+  - first:
+      213: 5570887192234035626
+    second: AquapunkMenuBG_AnimSprites_40
+  - first:
+      213: 4731733872701731303
+    second: AquapunkMenuBG_AnimSprites_41
+  - first:
+      213: -6093985857687695720
+    second: AquapunkMenuBG_AnimSprites_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_0
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 86
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66fc6e6de7acacaa0800000000000000
+      internalID: -6139872495846109338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_1
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 86
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d59df601ad2688f0800000000000000
+      internalID: -538692935793928748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_2
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 86
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012fdcd1fd5f87110800000000000000
+      internalID: 1259026434476601872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_3
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 94
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e4c3003ce586630800000000000000
+      internalID: 3920487667241602689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_4
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 94
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8e82b57bfe21070800000000000000
+      internalID: 8075780652616181963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_5
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 94
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f10feb36762af5c0800000000000000
+      internalID: -4180987014806568463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_6
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 97
+        width: 9
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10b5b821c485ec00800000000000000
+      internalID: 929294863268425757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_7
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 97
+        width: 8
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77020a24b60203680800000000000000
+      internalID: -8777480028693716873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_8
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 97
+        width: 9
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d84c9037d3ce9400800000000000000
+      internalID: 332918751472928982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_9
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 97
+        width: 8
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff29b5cc399e2c310800000000000000
+      internalID: 1423957253200515839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_10
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 23
+        width: 9
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc57a25ee41b04530800000000000000
+      internalID: 3837261834929993164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_11
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 23
+        width: 8
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4632fa841d254e0800000000000000
+      internalID: -1994301574865525521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_12
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 23
+        width: 9
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5201aa556fe8c1f0800000000000000
+      internalID: -1024305696635551141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_13
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 23
+        width: 8
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6455516dbaa9a0ab0800000000000000
+      internalID: -5041046770066041530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_14
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 36
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aeff97bce0075f60800000000000000
+      internalID: 8022882277876825760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_15
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 36
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d9f466aa5463b00800000000000000
+      internalID: 807909781322833214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_16
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 36
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ab7b08cbab11c80800000000000000
+      internalID: -8353690515019416935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_17
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 43
+        width: 8
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8acdb2a475cca0600800000000000000
+      internalID: 435384989273283752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_18
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 43
+        width: 7
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2820b16100f3a00800000000000000
+      internalID: 738308958854480558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_19
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 43
+        width: 8
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bcb8ee5169186230800000000000000
+      internalID: 3632181005469138101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_20
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 43
+        width: 7
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32c0809ce87401a0800000000000000
+      internalID: -6844212576264338883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_21
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 43
+        width: 8
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d70a0964aea0bc0800000000000000
+      internalID: -3815980145448026723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_22
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 43
+        width: 7
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be00cba963a1d5a80800000000000000
+      internalID: -8476590101814837013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_23
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 43
+        width: 8
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611bb7bc076d7b380800000000000000
+      internalID: -8955453554064379626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_24
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 43
+        width: 7
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb89483d3a76103c0800000000000000
+      internalID: -4395117808010880834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_25
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 57
+        width: 6
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177b0fb0cf9990880800000000000000
+      internalID: -8644208701949823119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_26
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 57
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9615b311f3df508d0800000000000000
+      internalID: -2880617939319697047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_27
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 57
+        width: 6
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85d91fb3107a8b70800000000000000
+      internalID: 8902050843564037516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_28
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 57
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77eb0f9c56851490800000000000000
+      internalID: -7776161449221822594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_29
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 57
+        width: 6
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f5c89a711a6a4a0800000000000000
+      internalID: -6582396682354532482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_30
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 57
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e67fb9d8bd4f3dac0800000000000000
+      internalID: -3831449634151336082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_31
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 57
+        width: 6
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5be0e23e76843e10800000000000000
+      internalID: 2176512396504394586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_32
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 57
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e72cc5601ac970c0800000000000000
+      internalID: -4577405374469232663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_33
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 64
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c12507e7c0ce1200800000000000000
+      internalID: 152771402184073671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_34
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 3
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c8e8a217b0c6440800000000000000
+      internalID: 4930328272737045584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_35
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 3
+        width: 41
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d256fd4d4389c90800000000000000
+      internalID: -7162917118447112838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_36
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 2
+        width: 41
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0025ca6d677e7dff0800000000000000
+      internalID: -11285976451362304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_37
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 9
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d4a8ec965b36c90800000000000000
+      internalID: -7177693915057074864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_38
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 8
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244e79401ea395090800000000000000
+      internalID: -8045334521201564606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_39
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 11
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4a6c9ce034efb10800000000000000
+      internalID: 2017123413902402802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_40
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 10
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa902e0b264cf4d40800000000000000
+      internalID: 5570887192234035626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_41
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 13
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1f11e23ee7aa140800000000000000
+      internalID: 4731733872701731303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_42
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 15
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e45465620dd6ba0800000000000000
+      internalID: -6093985857687695720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_43
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 94
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36ab8adee51bbfc4ebd67f7ebd313b38
+      internalID: -1104630364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_44
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 36
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0caf5c8fdca89a64eab28e057a86d77c
+      internalID: 510774268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AquapunkMenuBG_AnimSprites_45
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 86
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50f57e582313f0048a83c298ebf2ea08
+      internalID: 1914845261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 98bb45ead8f928746b4682cb393c657c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":47.0,"y":1.0},"gridSpriteSize":{"x":13.0,"y":155.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      AquapunkMenuBG_AnimSprites_0: -6139872495846109338
+      AquapunkMenuBG_AnimSprites_1: -538692935793928748
+      AquapunkMenuBG_AnimSprites_10: 3837261834929993164
+      AquapunkMenuBG_AnimSprites_11: -1994301574865525521
+      AquapunkMenuBG_AnimSprites_12: -1024305696635551141
+      AquapunkMenuBG_AnimSprites_13: -5041046770066041530
+      AquapunkMenuBG_AnimSprites_14: 8022882277876825760
+      AquapunkMenuBG_AnimSprites_15: 807909781322833214
+      AquapunkMenuBG_AnimSprites_16: -8353690515019416935
+      AquapunkMenuBG_AnimSprites_17: 435384989273283752
+      AquapunkMenuBG_AnimSprites_18: 738308958854480558
+      AquapunkMenuBG_AnimSprites_19: 3632181005469138101
+      AquapunkMenuBG_AnimSprites_2: 1259026434476601872
+      AquapunkMenuBG_AnimSprites_20: -6844212576264338883
+      AquapunkMenuBG_AnimSprites_21: -3815980145448026723
+      AquapunkMenuBG_AnimSprites_22: -8476590101814837013
+      AquapunkMenuBG_AnimSprites_23: -8955453554064379626
+      AquapunkMenuBG_AnimSprites_24: -4395117808010880834
+      AquapunkMenuBG_AnimSprites_25: -8644208701949823119
+      AquapunkMenuBG_AnimSprites_26: -2880617939319697047
+      AquapunkMenuBG_AnimSprites_27: 8902050843564037516
+      AquapunkMenuBG_AnimSprites_28: -7776161449221822594
+      AquapunkMenuBG_AnimSprites_29: -6582396682354532482
+      AquapunkMenuBG_AnimSprites_3: 3920487667241602689
+      AquapunkMenuBG_AnimSprites_30: -3831449634151336082
+      AquapunkMenuBG_AnimSprites_31: 2176512396504394586
+      AquapunkMenuBG_AnimSprites_32: -4577405374469232663
+      AquapunkMenuBG_AnimSprites_33: 152771402184073671
+      AquapunkMenuBG_AnimSprites_34: 4930328272737045584
+      AquapunkMenuBG_AnimSprites_35: -7162917118447112838
+      AquapunkMenuBG_AnimSprites_36: -11285976451362304
+      AquapunkMenuBG_AnimSprites_37: -7177693915057074864
+      AquapunkMenuBG_AnimSprites_38: -8045334521201564606
+      AquapunkMenuBG_AnimSprites_39: 2017123413902402802
+      AquapunkMenuBG_AnimSprites_4: 8075780652616181963
+      AquapunkMenuBG_AnimSprites_40: 5570887192234035626
+      AquapunkMenuBG_AnimSprites_41: 4731733872701731303
+      AquapunkMenuBG_AnimSprites_42: -6093985857687695720
+      AquapunkMenuBG_AnimSprites_43: -1104630364
+      AquapunkMenuBG_AnimSprites_44: 510774268
+      AquapunkMenuBG_AnimSprites_45: 1914845261
+      AquapunkMenuBG_AnimSprites_5: -4180987014806568463
+      AquapunkMenuBG_AnimSprites_6: 929294863268425757
+      AquapunkMenuBG_AnimSprites_7: -8777480028693716873
+      AquapunkMenuBG_AnimSprites_8: 332918751472928982
+      AquapunkMenuBG_AnimSprites_9: 1423957253200515839
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

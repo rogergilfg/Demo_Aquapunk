@@ -31,6 +31,8 @@ public class EnemyController : MonoBehaviour
     [SerializeField] private float minY;
     [SerializeField] private Collider2D detectionCollider;
     [SerializeField] private Collider2D attackCollider;
+    private bool canMove;
+    [SerializeField] private float stunTime;
 
     [Header("Combat")]
     [SerializeField] private float attackTime; //Duración de la animación de ataque
@@ -56,6 +58,7 @@ public class EnemyController : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         lM = FindAnyObjectByType<LevelManager>();
         attackColliderObject.SetActive(false);
+        canMove = true;
     }
 
     // Update is called once per frame
@@ -109,7 +112,7 @@ public class EnemyController : MonoBehaviour
 
             if (!isRanged)
             {
-                if (lM.meleeEnemiesAttacking <  lM.maxMeleeEnemiesAttacking && attacking == false)
+                if (lM.meleeEnemiesAttacking <  lM.maxMeleeEnemiesAttacking && attacking == false && canMove == true)
                 {
                     StartCoroutine(AttackCoroutine());
                     //Debug.Log(lM.meleeEnemiesAttacking);
@@ -118,7 +121,7 @@ public class EnemyController : MonoBehaviour
             }
             else if (isRanged)
             {
-                if(lM.rangedEnemiesAttacking < lM.maxRangedEnemiesAttacking && attacking == false)
+                if(lM.rangedEnemiesAttacking < lM.maxRangedEnemiesAttacking && attacking == false && canMove == true)
                 {
                     StartCoroutine(AttackCoroutine());
                 }
@@ -185,7 +188,7 @@ public class EnemyController : MonoBehaviour
         while (true)
         {
             //Si no está atacando, se mueve hacia el player
-            if (!attacking)
+            if (!attacking && canMove)
             {
                 Vector2 toPlayer = (Vector2)player.transform.position - rb.position;
                 float distance = toPlayer.magnitude; 
@@ -326,6 +329,20 @@ public class EnemyController : MonoBehaviour
         rb.linearVelocity = Vector2.zero;
         yield return new WaitForSeconds(waitAfterRetreat);
         repositioning = false;
+    }
+
+    public void GetStunned()
+    {
+        StopAllCoroutines();
+        canMove = false;
+        attacking = false;
+        repositioning = false;
+        Invoke("StopStun", stunTime);
+    }
+
+    public void StopStun()
+    {
+        canMove = true;
     }
 
     //Visualizar collider de ataque
