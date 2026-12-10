@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using System.Collections.Generic;
+using UnityEngine.InputSystem.Processors;
 
 public class PlayerController : MonoBehaviour
 {
@@ -14,6 +15,8 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     private float maxAq;
     public bool canMove;
+
+    private bool isDead;
     
 
     [Header("Movement")]
@@ -32,6 +35,8 @@ public class PlayerController : MonoBehaviour
     [Header("Attack")]
     [SerializeField]
     private GameObject attackCollider; //Provisional
+    [SerializeField]
+    private Collider2D attackTrigger;
 
     [SerializeField] 
     private float comboWindow = 0.35f;      //Tiempo en el que puedes encadenar el siguiente
@@ -100,6 +105,7 @@ public class PlayerController : MonoBehaviour
 
     [Header("Other")]
     private Rigidbody2D rb;
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -224,6 +230,16 @@ public class PlayerController : MonoBehaviour
             }
 
         }
+
+        if (attackTrigger.IsTouching(other))
+        {
+            if (other.tag == "Enemy")
+            {
+                other.GetComponent<EnemyController>().TakeDamage(currentDamage);
+                Debug.Log("pegaenemi");
+
+            }
+        }
     }
 
     private void OnTriggerExit2D(Collider2D other)
@@ -268,6 +284,7 @@ public class PlayerController : MonoBehaviour
 
                             attackTimer = timerAttack1;
                             Debug.Log("Attack1");
+                            
 
                         }
                         else if (boost == true)
@@ -385,7 +402,9 @@ public class PlayerController : MonoBehaviour
             skill2Active = true;
 
             GameObject efecto = Instantiate(skill2Prefab, objetivo.position, Quaternion.identity, objetivo);
-            
+
+            objetivo.GetComponent<EnemyController>().TakeDamage(damageSkill2);
+
             Destroy(efecto, durationSkill2);
 
 
@@ -419,7 +438,18 @@ public class PlayerController : MonoBehaviour
         return masCercano;
     }
 
-
+    private void TakeDamage(float _damage)
+    {
+        if (currentHealth > _damage)
+        {
+            currentHealth -= _damage;
+        }
+        else
+        {
+            isDead = true;
+        }
+        
+    }
 }
 
 
