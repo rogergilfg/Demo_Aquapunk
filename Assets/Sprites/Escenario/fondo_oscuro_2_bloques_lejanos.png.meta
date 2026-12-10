@@ -1,0 +1,483 @@
+fileFormatVersion: 2
+guid: 5de4589292ca59748aafb2b34e58d7f5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7702266015303050337
+    second: fondo_oscuro_2_bloques_lejanos_0
+  - first:
+      213: 4229572559876145556
+    second: fondo_oscuro_2_bloques_lejanos_1
+  - first:
+      213: 2267372704875326223
+    second: fondo_oscuro_2_bloques_lejanos_2
+  - first:
+      213: 2197672672594801354
+    second: fondo_oscuro_2_bloques_lejanos_3
+  - first:
+      213: -3432514740607953915
+    second: fondo_oscuro_2_bloques_lejanos_4
+  - first:
+      213: 1426829392934270069
+    second: fondo_oscuro_2_bloques_lejanos_5
+  - first:
+      213: -3752883560957600991
+    second: fondo_oscuro_2_bloques_lejanos_6
+  - first:
+      213: -8724483115562440883
+    second: fondo_oscuro_2_bloques_lejanos_7
+  - first:
+      213: -8498987145471186320
+    second: fondo_oscuro_2_bloques_lejanos_8
+  - first:
+      213: 2621404524325147920
+    second: fondo_oscuro_2_bloques_lejanos_9
+  - first:
+      213: -4245005850049617838
+    second: fondo_oscuro_2_bloques_lejanos_10
+  - first:
+      213: 5346301862216911678
+    second: fondo_oscuro_2_bloques_lejanos_11
+  - first:
+      213: 1530325588158596005
+    second: fondo_oscuro_2_bloques_lejanos_12
+  - first:
+      213: 6107096084228586330
+    second: fondo_oscuro_2_bloques_lejanos_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fondo_oscuro_2_bloques_lejanos_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 178
+        height: 961
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b5c401edd0c1590800000000000000
+      internalID: -7702266015303050337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_oscuro_2_bloques_lejanos_1
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 0
+        width: 155
+        height: 808
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491482f75d572ba30800000000000000
+      internalID: 4229572559876145556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_oscuro_2_bloques_lejanos_2
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 0
+        width: 128
+        height: 955
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ba2874673577f10800000000000000
+      internalID: 2267372704875326223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_oscuro_2_bloques_lejanos_3
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 0
+        width: 158
+        height: 814
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2b896e6a3bf7e10800000000000000
+      internalID: 2197672672594801354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_oscuro_2_bloques_lejanos_4
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 0
+        width: 227
+        height: 940
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50455c797024d50d0800000000000000
+      internalID: -3432514740607953915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_oscuro_2_bloques_lejanos_5
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 0
+        width: 164
+        height: 805
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574fee0f5cd1dc310800000000000000
+      internalID: 1426829392934270069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_oscuro_2_bloques_lejanos_6
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 0
+        width: 146
+        height: 814
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b18b1f8441bebc0800000000000000
+      internalID: -3752883560957600991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_oscuro_2_bloques_lejanos_7
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 0
+        width: 128
+        height: 952
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d47e108a4d86ce680800000000000000
+      internalID: -8724483115562440883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_oscuro_2_bloques_lejanos_8
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 0
+        width: 158
+        height: 793
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a249388388d0a80800000000000000
+      internalID: -8498987145471186320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_oscuro_2_bloques_lejanos_9
+      rect:
+        serializedVersion: 2
+        x: 1694
+        y: 0
+        width: 125
+        height: 895
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015900da689116420800000000000000
+      internalID: 2621404524325147920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_oscuro_2_bloques_lejanos_10
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 0
+        width: 137
+        height: 985
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250665e9ba5b615c0800000000000000
+      internalID: -4245005850049617838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_oscuro_2_bloques_lejanos_11
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 0
+        width: 425
+        height: 796
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3bc27fb731e13a40800000000000000
+      internalID: 5346301862216911678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_oscuro_2_bloques_lejanos_12
+      rect:
+        serializedVersion: 2
+        x: 2420
+        y: 0
+        width: 125
+        height: 916
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a342e0b30fcc3510800000000000000
+      internalID: 1530325588158596005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fondo_oscuro_2_bloques_lejanos_13
+      rect:
+        serializedVersion: 2
+        x: 2582
+        y: 0
+        width: 257
+        height: 949
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5bbf952883c0c450800000000000000
+      internalID: 6107096084228586330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fondo_oscuro_2_bloques_lejanos_0: -7702266015303050337
+      fondo_oscuro_2_bloques_lejanos_1: 4229572559876145556
+      fondo_oscuro_2_bloques_lejanos_10: -4245005850049617838
+      fondo_oscuro_2_bloques_lejanos_11: 5346301862216911678
+      fondo_oscuro_2_bloques_lejanos_12: 1530325588158596005
+      fondo_oscuro_2_bloques_lejanos_13: 6107096084228586330
+      fondo_oscuro_2_bloques_lejanos_2: 2267372704875326223
+      fondo_oscuro_2_bloques_lejanos_3: 2197672672594801354
+      fondo_oscuro_2_bloques_lejanos_4: -3432514740607953915
+      fondo_oscuro_2_bloques_lejanos_5: 1426829392934270069
+      fondo_oscuro_2_bloques_lejanos_6: -3752883560957600991
+      fondo_oscuro_2_bloques_lejanos_7: -8724483115562440883
+      fondo_oscuro_2_bloques_lejanos_8: -8498987145471186320
+      fondo_oscuro_2_bloques_lejanos_9: 2621404524325147920
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

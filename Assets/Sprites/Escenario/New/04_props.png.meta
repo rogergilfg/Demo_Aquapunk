@@ -1,0 +1,769 @@
+fileFormatVersion: 2
+guid: 03f10d349ada88a4190d600b8cbf59f6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1410550612409632693
+    second: 04_props_0
+  - first:
+      213: -1999614610059150743
+    second: 04_props_1
+  - first:
+      213: 6742540790562402390
+    second: 04_props_2
+  - first:
+      213: 2309716884222812196
+    second: 04_props_3
+  - first:
+      213: 532020863291841086
+    second: 04_props_4
+  - first:
+      213: -4372015476688387253
+    second: 04_props_5
+  - first:
+      213: 6249846803089885776
+    second: 04_props_6
+  - first:
+      213: -5522715745595920589
+    second: 04_props_7
+  - first:
+      213: 5147702246468947263
+    second: 04_props_8
+  - first:
+      213: -7940243580389613408
+    second: 04_props_9
+  - first:
+      213: 5440774635854715306
+    second: 04_props_10
+  - first:
+      213: 403810017068936594
+    second: 04_props_11
+  - first:
+      213: -6614594288154846444
+    second: 04_props_12
+  - first:
+      213: 6099981372106550218
+    second: 04_props_13
+  - first:
+      213: -5036927346700611534
+    second: 04_props_14
+  - first:
+      213: 7005599165826104950
+    second: 04_props_15
+  - first:
+      213: 5541610981648593627
+    second: 04_props_16
+  - first:
+      213: 3678020508756678460
+    second: 04_props_17
+  - first:
+      213: 1146002371987295020
+    second: 04_props_18
+  - first:
+      213: -4230699880692694537
+    second: 04_props_19
+  - first:
+      213: 7086139908086272910
+    second: 04_props_20
+  - first:
+      213: 5836573674894541535
+    second: 04_props_21
+  - first:
+      213: -7909491701617913000
+    second: 04_props_22
+  - first:
+      213: -5592257409718187526
+    second: 04_props_23
+  - first:
+      213: 2706430609295368002
+    second: 04_props_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 120
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 04_props_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 855
+        width: 705
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b7c26efe48439310800000000000000
+      internalID: 1410550612409632693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_1
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 879
+        width: 718
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a3eb74b11ff34e0800000000000000
+      internalID: -1999614610059150743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_2
+      rect:
+        serializedVersion: 2
+        x: 2039
+        y: 759
+        width: 521
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650bd012021529d50800000000000000
+      internalID: 6742540790562402390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_3
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 719
+        width: 642
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 420a2dfc443cd0020800000000000000
+      internalID: 2309716884222812196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 399
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a5b99082e126700800000000000000
+      internalID: 532020863291841086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_5
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 395
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b438a7f761b7353c0800000000000000
+      internalID: -4372015476688387253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_6
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 391
+        width: 70
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a88c6ed8aebb650800000000000000
+      internalID: 6249846803089885776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_7
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 395
+        width: 206
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f6c4c3a4f5b53b0800000000000000
+      internalID: -5522715745595920589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_8
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 391
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d03426bef407740800000000000000
+      internalID: 5147702246468947263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_9
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 395
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a02dc868869ec190800000000000000
+      internalID: -7940243580389613408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_10
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 399
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9531174b3818b40800000000000000
+      internalID: 5440774635854715306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_11
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 399
+        width: 138
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d6320321f9a9500800000000000000
+      internalID: 403810017068936594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_12
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 391
+        width: 74
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41bd3316a8d3434a0800000000000000
+      internalID: -6614594288154846444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_13
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 387
+        width: 42
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb29e42dbc77a450800000000000000
+      internalID: 6099981372106550218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_14
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 399
+        width: 106
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2309574d34d391ab0800000000000000
+      internalID: -5036927346700611534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_15
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 391
+        width: 178
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e76d5f253e83160800000000000000
+      internalID: 7005599165826104950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_16
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 399
+        width: 58
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd2719cb3d1c7ec40800000000000000
+      internalID: 5541610981648593627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_17
+      rect:
+        serializedVersion: 2
+        x: 1515
+        y: 395
+        width: 70
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c371b0d6a24fa0330800000000000000
+      internalID: 3678020508756678460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_18
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 399
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2bce06e51b67ef00800000000000000
+      internalID: 1146002371987295020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_19
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 391
+        width: 182
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1460cafd88945c0800000000000000
+      internalID: -4230699880692694537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_20
+      rect:
+        serializedVersion: 2
+        x: 1935
+        y: 391
+        width: 146
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e839332d3b6075260800000000000000
+      internalID: 7086139908086272910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_21
+      rect:
+        serializedVersion: 2
+        x: 2135
+        y: 391
+        width: 106
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd24c7575dcaff050800000000000000
+      internalID: 5836573674894541535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_22
+      rect:
+        serializedVersion: 2
+        x: 2295
+        y: 391
+        width: 54
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8531a232437db3290800000000000000
+      internalID: -7909491701617913000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_23
+      rect:
+        serializedVersion: 2
+        x: 2359
+        y: 399
+        width: 42
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af98331d38f4462b0800000000000000
+      internalID: -5592257409718187526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_24
+      rect:
+        serializedVersion: 2
+        x: 2447
+        y: 395
+        width: 78
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f5b44cc4c2f8520800000000000000
+      internalID: 2706430609295368002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      04_props_0: 1410550612409632693
+      04_props_1: -1999614610059150743
+      04_props_10: 5440774635854715306
+      04_props_11: 403810017068936594
+      04_props_12: -6614594288154846444
+      04_props_13: 6099981372106550218
+      04_props_14: -5036927346700611534
+      04_props_15: 7005599165826104950
+      04_props_16: 5541610981648593627
+      04_props_17: 3678020508756678460
+      04_props_18: 1146002371987295020
+      04_props_19: -4230699880692694537
+      04_props_2: 6742540790562402390
+      04_props_20: 7086139908086272910
+      04_props_21: 5836573674894541535
+      04_props_22: -7909491701617913000
+      04_props_23: -5592257409718187526
+      04_props_24: 2706430609295368002
+      04_props_3: 2309716884222812196
+      04_props_4: 532020863291841086
+      04_props_5: -4372015476688387253
+      04_props_6: 6249846803089885776
+      04_props_7: -5522715745595920589
+      04_props_8: 5147702246468947263
+      04_props_9: -7940243580389613408
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

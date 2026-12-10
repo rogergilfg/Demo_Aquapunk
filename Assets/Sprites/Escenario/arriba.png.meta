@@ -1,0 +1,254 @@
+fileFormatVersion: 2
+guid: 03c5b8e3e82736746ac9158c7d1688b3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5789084907827338293
+    second: fondo_oscuro_4_calle_y_cables_0
+  - first:
+      213: 346275256302968370
+    second: fondo_oscuro_4_calle_y_cables_1
+  - first:
+      213: -6149556791456433197
+    second: fondo_oscuro_4_calle_y_cables_2
+  - first:
+      213: -7515230618248045766
+    second: fondo_oscuro_4_calle_y_cables_3
+  - first:
+      213: -7853746879288368678
+    second: fondo_oscuro_4_calle_y_cables_4
+  - first:
+      213: 7693194055173848217
+    second: fondo_oscuro_4_calle_y_cables_5
+  - first:
+      213: -5003157038247255215
+    second: fondo_oscuro_4_calle_y_cables_6
+  - first:
+      213: 5123516950433867226
+    second: fondo_oscuro_4_calle_y_cables_7
+  - first:
+      213: 292771873412553699
+    second: fondo_oscuro_4_calle_y_cables_8
+  - first:
+      213: 7556059229549927180
+    second: fondo_oscuro_4_calle_y_cables_9
+  - first:
+      213: 5343167108483430164
+    second: fondo_oscuro_4_calle_y_cables_10
+  - first:
+      213: -8063280849927842399
+    second: fondo_oscuro_4_calle_y_cables_11
+  - first:
+      213: -8975918707769167948
+    second: fondo_oscuro_4_calle_y_cables_12
+  - first:
+      213: 139786943141517265
+    second: fondo_oscuro_4_calle_y_cables_13
+  - first:
+      213: 5783540276592150100
+    second: fondo_oscuro_4_calle_y_cables_14
+  - first:
+      213: -5754505233402574123
+    second: fondo_oscuro_4_calle_y_cables_15
+  - first:
+      213: -3833416707445741439
+    second: fondo_oscuro_4_calle_y_cables_16
+  - first:
+      213: -3772305764862508825
+    second: fondo_oscuro_4_calle_y_cables_17
+  - first:
+      213: 5998390423698582816
+    second: fondo_oscuro_4_calle_y_cables_18
+  - first:
+      213: 7431762511097157508
+    second: fondo_oscuro_4_calle_y_cables_19
+  - first:
+      213: 5805447548517185692
+    second: fondo_oscuro_4_calle_y_cables_20
+  - first:
+      213: -2858814572055432836
+    second: fondo_oscuro_4_calle_y_cables_21
+  - first:
+      213: -7868317655180418016
+    second: fondo_oscuro_4_calle_y_cables_22
+  - first:
+      213: 7677336057614781744
+    second: fondo_oscuro_4_calle_y_cables_23
+  - first:
+      213: -8769926175799292160
+    second: fondo_oscuro_4_calle_y_cables_24
+  - first:
+      213: 973411558477883851
+    second: fondo_oscuro_4_calle_y_cables_25
+  - first:
+      213: -8100649704549627548
+    second: fondo_oscuro_4_calle_y_cables_26
+  - first:
+      213: -8279390191740882682
+    second: fondo_oscuro_4_calle_y_cables_27
+  - first:
+      213: -1266663412588193034
+    second: fondo_oscuro_4_calle_y_cables_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: arriba_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 751
+        width: 2880
+        height: 327
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1f89951374dddf48b174a022e4e6fa5
+      internalID: -185114921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arriba_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 376
+        width: 2880
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e93be0587333c0408deb1e3912dcbf6
+      internalID: 376576556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":2.0},"gridSpriteSize":{"x":2880.0,"y":540.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":72.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      arriba_0: -185114921
+      arriba_1: 376576556
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
