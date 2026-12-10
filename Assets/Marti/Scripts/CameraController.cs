@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class CameraController : MonoBehaviour
 {
-    public Transform target;
+    [HideInInspector] public Transform target;
     [SerializeField] float smoothTime;
     private Vector3 camVelocity;
     
