@@ -26,7 +26,7 @@ Transform:
   m_GameObject: {fileID: 203238083295536949}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 10.07, y: 0.99, z: 0}
+  m_LocalPosition: {x: 7.18, y: 0.99, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -62,7 +62,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -76,7 +76,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 10, y: 9}
+  m_Size: {x: 12, y: 10}
   m_EdgeRadius: 0
 --- !u!1 &3517119790663195762
 GameObject:
@@ -275,14 +275,14 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4702156711657789196}
-  - component: {fileID: 7651071927306471821}
+  - component: {fileID: 1027146479353822880}
   m_Layer: 0
   m_Name: AttackHitbox
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &4702156711657789196
 RectTransform:
   m_ObjectHideFlags: 0
@@ -303,13 +303,16 @@ RectTransform:
   m_AnchoredPosition: {x: 1.49, y: 0.1}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!65 &7651071927306471821
-BoxCollider:
+--- !u!61 &1027146479353822880
+BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7135581161605327698}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -318,12 +321,34 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
   m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
 --- !u!1 &7405481946560603079
 GameObject:
   m_ObjectHideFlags: 0
@@ -449,6 +474,7 @@ MonoBehaviour:
   maxY: 10
   minY: -10
   attackCollider: {fileID: 7135581161605327698}
+  attackTrigger: {fileID: 0}
   comboWindow: 0.35
   endCooldown: 0.3
   damage: 10
@@ -463,11 +489,14 @@ MonoBehaviour:
   durationSkill1: 20
   cooldownSkill1: 30
   extraAttackTime: 0.1
-  costeSkill2: 0
-  skill2Prefab: {fileID: 0}
-  damageSkill2: 0
-  cooldownSkill2: 0
-  durationSkill2: 0
+  costeSkill2: 10
+  skill2Prefab: {fileID: 1961560982145938702, guid: 42464368ba20a3e4fa59b30ed138177f, type: 3}
+  damageSkill2: 10
+  cooldownSkill2: 30
+  durationSkill2: 1
+  skill2Collider: {fileID: 2598572135176446189}
+  enemiesSkill2: []
+  maxEnemigosSkill2: 1
 --- !u!114 &6618251001905829968
 MonoBehaviour:
   m_ObjectHideFlags: 0
