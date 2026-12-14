@@ -61,6 +61,9 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     private float timerAttack3;
 
+    [Header("Bloqueo")]
+
+
     [Header("Skills")]
     [SerializeField]
     private float costeSkill1;
