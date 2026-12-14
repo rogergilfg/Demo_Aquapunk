@@ -22,7 +22,7 @@ public class DialogueTrigger : MonoBehaviour
     private bool isTyping;
     [SerializeField] private float shortPause = 0.15f; // , ; :
     [SerializeField] private float longPause = 0.35f;  // . ! ?
-    [SerializeField] private bool avanzarDialogo; //Temporal
+    private PlayerController player;
 
     private void OnTriggerEnter2D(Collider2D other)
     {
@@ -31,6 +31,8 @@ public class DialogueTrigger : MonoBehaviour
             Debug.Log("Tamos dentro");
             interactUI.SetActive(true);
             inTrigger = true;
+            player = other.GetComponent<PlayerController>();
+            player.currentDialogue = this;
         }
     }
 
@@ -41,28 +43,26 @@ public class DialogueTrigger : MonoBehaviour
             Debug.Log("Tamos fuera");
             interactUI.SetActive(false);
             inTrigger = false;
+            player.currentDialogue = null;
         }
     }
 
-    void Update()
+    //Lo llama el PlayerController cuando se pulsa el botón de interactuar
+    public void Interact()
     {
         if (inTrigger)
         {
-            if (avanzarDialogo)
+            if (!inDialogue)
             {
-                if (!inDialogue)
-                {
-                    StartDialogue();
-                }
-                else if (isTyping)
-                {
-                    CompleteLine();
-                }
-                else
-                {
-                    ContinueDialogue();
-                }
-                avanzarDialogo = false;
+                StartDialogue();
+            }
+            else if (isTyping)
+            {
+                CompleteLine();
+            }
+            else
+            {
+                ContinueDialogue();
             }
         }
     }
@@ -70,8 +70,10 @@ public class DialogueTrigger : MonoBehaviour
     public void StartDialogue()
     {
         dialogueUI.SetActive(true);
+        interactUI.SetActive(false);
         dialogueStep = 0;
         inDialogue = true;
+        player.inDialogue = true;
         ShowDialogue();
     }
 
@@ -82,8 +84,10 @@ public class DialogueTrigger : MonoBehaviour
         {
             dialogueStep = 0;
             inDialogue = false;
+            player.inDialogue = false;
             arrowImage.SetActive(false);
             dialogueUI.SetActive(false);
+            interactUI.SetActive(true);
         }
         else
         {

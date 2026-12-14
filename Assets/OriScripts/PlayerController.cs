@@ -105,6 +105,8 @@ public class PlayerController : MonoBehaviour
 
     [Header("Other")]
     private Rigidbody2D rb;
+    [HideInInspector] public DialogueTrigger currentDialogue; //El NPC que tenemos al lado
+    [HideInInspector] public bool inDialogue;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -117,7 +119,7 @@ public class PlayerController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (combo == 0)
+        if (combo == 0 && inDialogue == false)
         {
             //player mira a donde camina
             if (moveInputX > 0)
@@ -199,7 +201,7 @@ public class PlayerController : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (canMove == true)
+        if (canMove == true && inDialogue == false)
         {
             if (transform.position.y > maxY)
             {
@@ -262,9 +264,17 @@ public class PlayerController : MonoBehaviour
 
     }
 
+    public void OnInteract(InputValue value)
+    {
+        if (value.isPressed && currentDialogue != null)
+        {
+            currentDialogue.Interact();
+        }
+    }
+
     public void OnAttack(InputValue value)
     {
-        if (value.isPressed)
+        if (value.isPressed && inDialogue == false)
         {
             //Tiempos Provisionales, se tendrá que ver con la animación
                
@@ -341,7 +351,7 @@ public class PlayerController : MonoBehaviour
 
     private void OnSkill1(InputValue value)
     {
-        if (value.isPressed)
+        if (value.isPressed && inDialogue == false)
         {
             if (cooldownTimerSkill1 > 0)
             {
@@ -375,7 +385,7 @@ public class PlayerController : MonoBehaviour
 
     private void OnSkill2(InputValue value)
     {
-        if (value.isPressed && skill2Active == false)
+        if (value.isPressed && skill2Active == false && inDialogue == false)
         {
             if (cooldownTimerSkill2 > 0)
             {
