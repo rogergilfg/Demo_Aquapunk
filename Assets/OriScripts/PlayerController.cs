@@ -2,6 +2,8 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using System.Collections.Generic;
 using UnityEngine.InputSystem.Processors;
+using UnityEditor.Experimental.GraphView;
+using System.Collections;
 
 public class PlayerController : MonoBehaviour
 {
@@ -32,7 +34,7 @@ public class PlayerController : MonoBehaviour
     private float moveInputX;
     private float moveInputY;
 
-    [Header("Attack")]
+    [Header("Attack")]  ////////////////////////////////////////////////////////////////
     [SerializeField]
     private GameObject attackCollider; //Provisional
     [SerializeField]
@@ -61,10 +63,16 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     private float timerAttack3;
 
-    [Header("Bloqueo")]
+    [Header("Bloqueo")] /////////////////////////////////////////////////
+    private bool isBlocking;
+    [SerializeField]
+    private float blockIndex;
+    public bool isParrying;
+    private Coroutine parryCoroutine;
+    [SerializeField]
+    private float parryWindow;
 
-
-    [Header("Skills")]
+    [Header("Skills")]  /////////////////////////////////////////////////////////////////
     [SerializeField]
     private float costeSkill1;
     //
@@ -82,7 +90,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     private float extraAttackTime; //Tiempo que ralentiza los ataques
 
-
+    //Skill 2
 
     [SerializeField]
     private float costeSkill2;
@@ -106,7 +114,7 @@ public class PlayerController : MonoBehaviour
 
 
 
-    [Header("Other")]
+    [Header("Other")]       ///////////////////////////////////////////////////////////////////////////////
     private Rigidbody2D rb;
     [HideInInspector] public DialogueTrigger currentDialogue; //El NPC que tenemos al lado
     [HideInInspector] public bool inDialogue;
@@ -267,17 +275,17 @@ public class PlayerController : MonoBehaviour
 
     }
 
-    public void OnInteract(InputValue value)
+    public void OnInteract(InputAction.CallbackContext context)
     {
-        if (value.isPressed && currentDialogue != null)
+        if (context.started && currentDialogue != null)
         {
             currentDialogue.Interact();
         }
     }
 
-    public void OnAttack(InputValue value)
+    public void OnAttack(InputAction.CallbackContext context)
     {
-        if (value.isPressed && inDialogue == false)
+        if (context.started && inDialogue == false)
         {
             //Tiempos Provisionales, se tendrá que ver con la animación
                
@@ -352,9 +360,9 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    private void OnSkill1(InputValue value)
+    private void OnSkill1(InputAction.CallbackContext context)
     {
-        if (value.isPressed && inDialogue == false)
+        if (context.started && inDialogue == false)
         {
             if (cooldownTimerSkill1 > 0)
             {
@@ -386,9 +394,9 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    private void OnSkill2(InputValue value)
+    private void OnSkill2(InputAction.CallbackContext context)
     {
-        if (value.isPressed && skill2Active == false && inDialogue == false)
+        if (context.started && skill2Active == false && inDialogue == false)
         {
             if (cooldownTimerSkill2 > 0)
             {
@@ -424,6 +432,26 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    private void OnBlock(InputAction.CallbackContext context)
+    {
+        if (context.started)
+        {
+            parryCoroutine = StartCoroutine(ParryCoroutine());
+        }
+        else if (context.canceled)
+        {
+            if (parryCoroutine != null)
+            { 
+                StopCoroutine(parryCoroutine);
+                parryCoroutine = null;
+            }
+            
+            isParrying = false;
+            isBlocking = false;
+        }
+
+    }
+
     private Transform GetEnemigoMasCercano()
     {
         Transform masCercano = null;
@@ -451,8 +479,15 @@ public class PlayerController : MonoBehaviour
         return masCercano;
     }
 
-    private void TakeDamage(float _damage)
+        public void TakeDamage(float _damage)
     {
+        float damage = _damage;
+
+        if (isBlocking == true)
+        {
+            damage *= blockIndex;
+        }
+
         if (currentHealth > _damage)
         {
             currentHealth -= _damage;
@@ -461,7 +496,19 @@ public class PlayerController : MonoBehaviour
         {
             isDead = true;
         }
-        
+
+
+    }
+
+    IEnumerator ParryCoroutine()
+    {
+        isParrying = true;
+
+        yield return new WaitForSeconds(parryWindow);
+
+        isParrying = false;
+        isBlocking = true;
+
     }
 }
 

@@ -161,7 +161,15 @@ public class EnemyController : MonoBehaviour
         {
             if(other.gameObject.tag == "Player")
             {
-                Debug.Log("Ahí te di mamarracho");
+                if (player.GetComponent<PlayerController>().isParrying == true)
+                {
+                    GetStunned();
+
+                }
+                else
+                {
+                    player.GetComponent<PlayerController>().TakeDamage(damage);
+                }
             }
         }
     }
@@ -311,6 +319,8 @@ public class EnemyController : MonoBehaviour
         attackColliderObject.SetActive(false);
         rb.linearVelocity = Vector2.zero;
         GetComponent<Collider2D>().isTrigger = true;
+
+        Destroy(gameObject);
     }
 
     private IEnumerator RetreatCoroutine()
