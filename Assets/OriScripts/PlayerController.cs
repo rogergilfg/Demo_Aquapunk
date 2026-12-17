@@ -2,7 +2,6 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using System.Collections.Generic;
 using UnityEngine.InputSystem.Processors;
-using UnityEditor.Experimental.GraphView;
 using System.Collections;
 
 public class PlayerController : MonoBehaviour
@@ -21,7 +20,7 @@ public class PlayerController : MonoBehaviour
     private bool isDead;
     
 
-    [Header("Movement")]
+    [Header("Movement")]    ////////////////////////////////////////////////////////////////
     [SerializeField]
     private float speed;
 
@@ -119,10 +118,12 @@ public class PlayerController : MonoBehaviour
     [HideInInspector] public DialogueTrigger currentDialogue; //El NPC que tenemos al lado
     [HideInInspector] public bool inDialogue;
 
+    private PlayerInput playerInput;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        playerInput = GetComponent<PlayerInput>();
         rb = GetComponent<Rigidbody2D>();
         canMove = true;
     }
@@ -130,6 +131,8 @@ public class PlayerController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+
+
         if (combo == 0 && inDialogue == false)
         {
             //player mira a donde camina
@@ -214,6 +217,10 @@ public class PlayerController : MonoBehaviour
     {
         if (canMove == true && inDialogue == false)
         {
+            Vector2 directionInput = playerInput.actions["Move"].ReadValue<Vector2>();
+            moveInputX = directionInput.x;
+            moveInputY = directionInput.y;
+
             if (transform.position.y > maxY)
             {
                 transform.position = new Vector2(transform.position.x, maxY);
@@ -249,7 +256,6 @@ public class PlayerController : MonoBehaviour
             if (other.tag == "Enemy")
             {
                 other.GetComponent<EnemyController>().TakeDamage(currentDamage);
-                Debug.Log("pegaenemi");
 
             }
         }
@@ -264,16 +270,6 @@ public class PlayerController : MonoBehaviour
 
     }
 
-
-
-    public void OnMove(InputValue value)
-    {
-        
-        moveInputX = value.Get<Vector2>().x;
-        moveInputY = value.Get<Vector2>().y;
-
-
-    }
 
     public void OnInteract(InputAction.CallbackContext context)
     {
@@ -360,7 +356,7 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    private void OnSkill1(InputAction.CallbackContext context)
+    public void OnSkill1(InputAction.CallbackContext context)
     {
         if (context.started && inDialogue == false)
         {
@@ -394,7 +390,7 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    private void OnSkill2(InputAction.CallbackContext context)
+    public void OnSkill2(InputAction.CallbackContext context)
     {
         if (context.started && skill2Active == false && inDialogue == false)
         {
@@ -432,7 +428,7 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    private void OnBlock(InputAction.CallbackContext context)
+    public void OnBlock(InputAction.CallbackContext context)
     {
         if (context.started)
         {
@@ -452,14 +448,22 @@ public class PlayerController : MonoBehaviour
 
     }
 
+    public void OnPause(InputAction.CallbackContext context)
+    { 
+    }
+
     private Transform GetEnemigoMasCercano()
     {
         Transform masCercano = null;
         float menorDistancia = Mathf.Infinity;
 
+
+
         for (int i = enemiesSkill2.Count - 1; i >= 0; i--)
         {
+
             Transform enemigo = enemiesSkill2[i];
+
 
             if (enemigo == null)
             {
@@ -510,6 +514,7 @@ public class PlayerController : MonoBehaviour
         isBlocking = true;
 
     }
+
 }
 
 
