@@ -51,10 +51,12 @@ public class EnemyController : MonoBehaviour
     private Coroutine followCoroutine;
     private float distanceToPlayer;
     private LevelManager lM;
+    private Animator animator;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        animator = GetComponentInChildren<Animator>();
         rb = GetComponent<Rigidbody2D>();
         lM = FindAnyObjectByType<LevelManager>();
         attackColliderObject.SetActive(false);
@@ -108,6 +110,8 @@ public class EnemyController : MonoBehaviour
             {
                 StopCoroutine(followCoroutine);
                 followCoroutine = null;
+                animator.SetBool("isRunning", false);
+                animator.SetBool("isWalking", false);
             }
 
             if (!isRanged)
@@ -202,10 +206,14 @@ public class EnemyController : MonoBehaviour
                     if(distanceToPlayer <= slowingDistance)
                     {
                         rb.linearVelocity = toPlayer.normalized * walkSpeed;
+                        animator.SetBool("isWalking", true);
+                        animator.SetBool("isRunning", false);
                     }
                     else
                     {
                         rb.linearVelocity = toPlayer.normalized * runSpeed;
+                        animator.SetBool("isRunning", true);
+                        animator.SetBool("isWalking", false);
                     }
                 }
             }
@@ -316,6 +324,8 @@ public class EnemyController : MonoBehaviour
     private IEnumerator RetreatCoroutine()
     {
         repositioning = true;
+        animator.SetBool("isWalking", true);
+        animator.SetBool("isRunning", false);
 
         float timer = 0;
         while(distanceToPlayer < slowingDistance && timer < maxRetreatTime)
@@ -329,6 +339,8 @@ public class EnemyController : MonoBehaviour
         rb.linearVelocity = Vector2.zero;
         yield return new WaitForSeconds(waitAfterRetreat);
         repositioning = false;
+        animator.SetBool("isWalking", false);
+        animator.SetBool("isRunning", false);
     }
 
     public void GetStunned()
