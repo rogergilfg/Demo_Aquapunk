@@ -1,0 +1,769 @@
+fileFormatVersion: 2
+guid: ca29874b5c234ed38c941af50d9b9b3f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1410550612409632693
+    second: 04_props_ricos_0
+  - first:
+      213: -1999614610059150743
+    second: 04_props_ricos_1
+  - first:
+      213: 6742540790562402390
+    second: 04_props_ricos_2
+  - first:
+      213: 2309716884222812196
+    second: 04_props_ricos_3
+  - first:
+      213: 532020863291841086
+    second: 04_props_ricos_4
+  - first:
+      213: -4372015476688387253
+    second: 04_props_ricos_5
+  - first:
+      213: 6249846803089885776
+    second: 04_props_ricos_6
+  - first:
+      213: -5522715745595920589
+    second: 04_props_ricos_7
+  - first:
+      213: 5147702246468947263
+    second: 04_props_ricos_8
+  - first:
+      213: -7940243580389613408
+    second: 04_props_ricos_9
+  - first:
+      213: 5440774635854715306
+    second: 04_props_ricos_10
+  - first:
+      213: 403810017068936594
+    second: 04_props_ricos_11
+  - first:
+      213: -6614594288154846444
+    second: 04_props_ricos_12
+  - first:
+      213: 6099981372106550218
+    second: 04_props_ricos_13
+  - first:
+      213: -5036927346700611534
+    second: 04_props_ricos_14
+  - first:
+      213: 7005599165826104950
+    second: 04_props_ricos_15
+  - first:
+      213: 5541610981648593627
+    second: 04_props_ricos_16
+  - first:
+      213: 3678020508756678460
+    second: 04_props_ricos_17
+  - first:
+      213: 1146002371987295020
+    second: 04_props_ricos_18
+  - first:
+      213: -4230699880692694537
+    second: 04_props_ricos_19
+  - first:
+      213: 7086139908086272910
+    second: 04_props_ricos_20
+  - first:
+      213: 5836573674894541535
+    second: 04_props_ricos_21
+  - first:
+      213: -7909491701617913000
+    second: 04_props_ricos_22
+  - first:
+      213: -5592257409718187526
+    second: 04_props_ricos_23
+  - first:
+      213: 2706430609295368002
+    second: 04_props_ricos_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 120
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 04_props_ricos_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 855
+        width: 705
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f35710b6b34d08be6a8c0de860608f
+      internalID: 1410550612409632693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_1
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 879
+        width: 718
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c88c7e83e664bca802755bcdb351747
+      internalID: -1999614610059150743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_2
+      rect:
+        serializedVersion: 2
+        x: 2039
+        y: 759
+        width: 521
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7216f2ac8c2a495aa563c291bcdccc2f
+      internalID: 6742540790562402390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_3
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 719
+        width: 642
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6030d74531d642aab07e5a70348c32ec
+      internalID: 2309716884222812196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 399
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe12fcb519fe4f5c9933456d3b62394c
+      internalID: 532020863291841086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_5
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 395
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 024cb1cd7f0647c7910ae6544d8dade4
+      internalID: -4372015476688387253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_6
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 391
+        width: 70
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7fa68eda144eb394c6a001fd91d883
+      internalID: 6249846803089885776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_7
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 395
+        width: 206
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b9b3871263543738838692d62d3b118
+      internalID: -5522715745595920589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_8
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 391
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e15e3272a544bc9ed982872116ee26
+      internalID: 5147702246468947263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_9
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 395
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d59ba41d174486a43c35562560a5e8
+      internalID: -7940243580389613408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_10
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 399
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b813ab73c81e46e9b112135c445a567a
+      internalID: 5440774635854715306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_11
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 399
+        width: 138
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84728eb58acb41a9b9f642f0d81dfd4b
+      internalID: 403810017068936594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_12
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 391
+        width: 74
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2af14bbc3d64bb58edf7a7e88fb4c95
+      internalID: -6614594288154846444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_13
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 387
+        width: 42
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d122a6a00c5b47fa94300fabd126edd2
+      internalID: 6099981372106550218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_14
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 399
+        width: 106
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9c9ee1b6ab43ca96094c49693602eb
+      internalID: -5036927346700611534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_15
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 391
+        width: 178
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfd398d75ac45d9a559018faf1b3eba
+      internalID: 7005599165826104950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_16
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 399
+        width: 58
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 920e8f5b8ae1478eb87eb5c287dd7a51
+      internalID: 5541610981648593627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_17
+      rect:
+        serializedVersion: 2
+        x: 1515
+        y: 395
+        width: 70
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae55005ab0143bb9efc55d6f39bacec
+      internalID: 3678020508756678460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_18
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 399
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3df2a3a88024035be71b1293348a4cd
+      internalID: 1146002371987295020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_19
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 391
+        width: 182
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3384740254fb42b3bb3fe122c13d8fce
+      internalID: -4230699880692694537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_20
+      rect:
+        serializedVersion: 2
+        x: 1935
+        y: 391
+        width: 146
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ae6ac632ae47a2abe44feee3adaa40
+      internalID: 7086139908086272910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_21
+      rect:
+        serializedVersion: 2
+        x: 2135
+        y: 391
+        width: 106
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b251f65744844ae7a8b8f0f3260d3fc2
+      internalID: 5836573674894541535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_22
+      rect:
+        serializedVersion: 2
+        x: 2295
+        y: 391
+        width: 54
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbbfd02c6d9f43d19cc0a896c19493d9
+      internalID: -7909491701617913000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_23
+      rect:
+        serializedVersion: 2
+        x: 2359
+        y: 399
+        width: 42
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e6ae00ef484affa04b463ec83b5498
+      internalID: -5592257409718187526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_props_ricos_24
+      rect:
+        serializedVersion: 2
+        x: 2447
+        y: 395
+        width: 78
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d58d3d9341f498a8f795d8f48097831
+      internalID: 2706430609295368002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      04_props_ricos_0: 1410550612409632693
+      04_props_ricos_1: -1999614610059150743
+      04_props_ricos_10: 5440774635854715306
+      04_props_ricos_11: 403810017068936594
+      04_props_ricos_12: -6614594288154846444
+      04_props_ricos_13: 6099981372106550218
+      04_props_ricos_14: -5036927346700611534
+      04_props_ricos_15: 7005599165826104950
+      04_props_ricos_16: 5541610981648593627
+      04_props_ricos_17: 3678020508756678460
+      04_props_ricos_18: 1146002371987295020
+      04_props_ricos_19: -4230699880692694537
+      04_props_ricos_2: 6742540790562402390
+      04_props_ricos_20: 7086139908086272910
+      04_props_ricos_21: 5836573674894541535
+      04_props_ricos_22: -7909491701617913000
+      04_props_ricos_23: -5592257409718187526
+      04_props_ricos_24: 2706430609295368002
+      04_props_ricos_3: 2309716884222812196
+      04_props_ricos_4: 532020863291841086
+      04_props_ricos_5: -4372015476688387253
+      04_props_ricos_6: 6249846803089885776
+      04_props_ricos_7: -5522715745595920589
+      04_props_ricos_8: 5147702246468947263
+      04_props_ricos_9: -7940243580389613408
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

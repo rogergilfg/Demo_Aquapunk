@@ -5,6 +5,8 @@ using UnityEngine.UI;
 
 public class LevelManager : MonoBehaviour
 {
+
+    [SerializeField] private Transform CamTarget;
     private PlayerController player;
     private CameraController camController;
 
@@ -44,7 +46,7 @@ public class LevelManager : MonoBehaviour
 
     public void SetCamOnPlayer()
     {
-        camController.SetTarget(player.transform);
+        camController.SetTarget(CamTarget);
     }
 
     public void UpdateLifeBar(float life, float maxLife)
