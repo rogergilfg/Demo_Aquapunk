@@ -80,13 +80,29 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
+      propertyPath: hitTime
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       propertyPath: isRanged
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
+      propertyPath: maxHealth
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
+      propertyPath: attackTime
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       propertyPath: projectile
       value: 
       objectReference: {fileID: 5961954611257097886, guid: 5b45673ede74c654c8a9c250a7e70ff3, type: 3}
+    - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
+      propertyPath: currentHealth
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       propertyPath: projectileSpawn
       value: 
@@ -149,6 +165,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8438654656673776976, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7061541905065525244}
+    - targetCorrespondingSourceObject: {fileID: 8438654656673776976, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1663622116045914837}
   m_SourcePrefab: {fileID: 100100000, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
 --- !u!4 &6990322856385032758 stripped
 Transform:
@@ -182,3 +201,15 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1663622116045914837
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7356713333771733268}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 148dea9507d11454498afba08fbe024a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyAnimationScript

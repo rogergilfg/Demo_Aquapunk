@@ -6,6 +6,7 @@ public class EnemyProjectile : MonoBehaviour
     [SerializeField] private float damage;
     [SerializeField] private float timeToDespawn;
     private Rigidbody2D rb;
+    private bool returnToEnemy;
 
     void Start()
     {
@@ -16,10 +17,36 @@ public class EnemyProjectile : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("Player"))
+        if (!returnToEnemy)
         {
-            Debug.Log("Pum");
-            Destroy(gameObject);
+            if (other.CompareTag("Player"))
+            {
+                PlayerController player = other.GetComponent<PlayerController>();
+                /*
+                 * if(player.parry)
+                 * {
+                 *     Vector2 oppositeVelocity = -rb.linearVelocity;
+                 *     rb.linearVelocity = oppositeVelocity;
+                 *     returnToEnemy = true;
+                 * }
+                 * else
+                 * {
+                 *     player.TakeDamage();
+                 *     Destroy(gameObject);
+                 * }
+                 */
+                //player.TakeDamage(damage);
+                Debug.Log("Pum");
+                Destroy(gameObject);
+            }
+        }
+        else
+        {
+            if (other.CompareTag("Enemy"))
+            {
+                other.GetComponent<EnemyController>().TakeDamage(damage);
+                Destroy(gameObject);
+            }
         }
     }
 }

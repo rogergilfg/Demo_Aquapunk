@@ -26,13 +26,16 @@ public class EnemyController : MonoBehaviour
     [SerializeField]
     private float slowingDistance;
     [SerializeField]
+    private float retreatingDistance;
+    [SerializeField]
     private float updateInterval = 0.3f;
     [SerializeField] private float maxY;
     [SerializeField] private float minY;
     [SerializeField] private Collider2D detectionCollider;
     [SerializeField] private Collider2D attackCollider;
     private bool canMove;
-    [SerializeField] private float stunTime;
+    public float stunTime;
+    [SerializeField] private float hitTime;
 
     [Header("Combat")]
     [SerializeField] private float attackTime; //Duración de la animación de ataque
@@ -42,6 +45,9 @@ public class EnemyController : MonoBehaviour
     private bool repositioning;
     [SerializeField] private GameObject projectile;
     [SerializeField] private Transform projectileSpawn;
+    [SerializeField] private GameObject swooshSprite;
+    private int lastAttackAnimationIndex;
+    private bool isDead;
 
     [Header("Other")]
     private Rigidbody2D rb;
@@ -239,9 +245,10 @@ public class EnemyController : MonoBehaviour
         }
     }
 
-    private IEnumerator AttackCoroutine() //Mientras no tengamos enemigos con animaciones, se tendría que sustituir por animation events
+    private IEnumerator AttackCoroutine()
     {
         attacking = true;
+
         if (!isRanged)
         {
             lM.meleeEnemiesAttacking += 1;
@@ -250,10 +257,22 @@ public class EnemyController : MonoBehaviour
         {
             lM.rangedEnemiesAttacking += 1;
         }
-        Attack(); //Se tendria que activar la animación
+
+        if (!isRanged)
+        {
+            int randomAttack = Random.Range(1, 4);
+            animator.SetTrigger("Attack" + randomAttack);
+            lastAttackAnimationIndex = randomAttack;
+        }
+        else if (isRanged)
+        {
+            animator.SetTrigger("Attack");
+        }
+
         yield return new WaitForSeconds(attackTime);
-        Attack(); //Se tendría que quitar cuando esté puesta la animación
+
         attacking = false;
+
         if (!isRanged)
         {
             lM.meleeEnemiesAttacking -= 1;
@@ -264,40 +283,49 @@ public class EnemyController : MonoBehaviour
             lM.rangedEnemiesAttacking -= 1;
         }
     }
-
-    public void Attack() //Se tendría que llamar en Animation Event
+    public void AttackEvent() //Se llama por animation Event
     {
         if (!isRanged)
         {
-           if(attackColliderObject.activeSelf == false)
+            if(attackColliderObject.activeSelf == false)
             {
                 attackColliderObject.SetActive(true);
+                if(lastAttackAnimationIndex < 3)
+                {
+                    swooshSprite.SetActive(true);
+                }
             }
             else
             {
                 attackColliderObject.SetActive(false);
+                swooshSprite.SetActive(false);
             }
         }
         else if (isRanged)
         {
             Instantiate(projectile, projectileSpawn.position, projectileSpawn.rotation);
         }
- 
     }
 
     public void TakeDamage(float _damage)
     {
+        if (isDead)
+        {
+            return;
+        }
+
         currentHealth -= _damage;
         if (currentHealth <= 0)
         {
-            //Animación de muelto
+            animator.SetTrigger("Death");
             Debug.Log("enemigo muelto");
             Die();
 
         }
         else
         {
-            //Animación de hit
+            animator.SetTrigger("Hit");
+            GetStunned(hitTime);
             Debug.Log("enemigo golpeado");
         }
     }
@@ -318,7 +346,7 @@ public class EnemyController : MonoBehaviour
         }
         attackColliderObject.SetActive(false);
         rb.linearVelocity = Vector2.zero;
-        GetComponent<Collider2D>().isTrigger = true;
+        isDead = true;
     }
 
     private IEnumerator RetreatCoroutine()
@@ -328,7 +356,7 @@ public class EnemyController : MonoBehaviour
         animator.SetBool("isRunning", false);
 
         float timer = 0;
-        while(distanceToPlayer < slowingDistance && timer < maxRetreatTime)
+        while(distanceToPlayer < retreatingDistance && timer < maxRetreatTime)
         {
             Vector2 direction = (selfPos - playerPos).normalized;
             rb.linearVelocity = direction * walkSpeed;
@@ -337,24 +365,56 @@ public class EnemyController : MonoBehaviour
         }
 
         rb.linearVelocity = Vector2.zero;
-        yield return new WaitForSeconds(waitAfterRetreat);
-        repositioning = false;
         animator.SetBool("isWalking", false);
         animator.SetBool("isRunning", false);
+        yield return new WaitForSeconds(waitAfterRetreat);
+        repositioning = false;
     }
 
-    public void GetStunned()
+    public void GetStunned(float _stunTime)
     {
         StopAllCoroutines();
+        CancelInvoke(nameof(StopStun));
+
+        followCoroutine = null;
+
+        if (attacking)
+        {
+            if (!isRanged) lM.meleeEnemiesAttacking--;
+            else lM.rangedEnemiesAttacking--;
+        }
+
         canMove = false;
         attacking = false;
         repositioning = false;
-        Invoke("StopStun", stunTime);
+        attackColliderObject.SetActive(false);
+        rb.linearVelocity = Vector2.zero;
+        animator.SetBool("isWalking", false);
+        animator.SetBool("isRunning", false);
+        if (isRanged)
+        {
+            animator.ResetTrigger("Attack");
+        }
+        else
+        {
+            animator.ResetTrigger("Attack1");
+            animator.ResetTrigger("Attack2");
+            animator.ResetTrigger("Attack3");
+        }
+        Invoke("StopStun", _stunTime);
     }
 
     public void StopStun()
     {
         canMove = true;
+        if (followCoroutine == null)
+        {
+            followCoroutine = StartCoroutine(FollowingPlayerCoroutine());
+        }
+        if (isRanged)
+        {
+            StartCoroutine(AimToPlayerCoroutine());
+        }
     }
 
     //Visualizar collider de ataque
