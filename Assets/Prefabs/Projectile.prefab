@@ -48,7 +48,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyProjectile
   speed: 10
-  damage: 0
+  damage: 2
   timeToDespawn: 5
 --- !u!61 &5534679885748840989
 BoxCollider2D:

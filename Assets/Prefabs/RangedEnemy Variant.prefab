@@ -89,7 +89,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       propertyPath: maxHealth
-      value: 20
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       propertyPath: attackTime
@@ -101,7 +101,7 @@ PrefabInstance:
       objectReference: {fileID: 5961954611257097886, guid: 5b45673ede74c654c8a9c250a7e70ff3, type: 3}
     - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       propertyPath: currentHealth
-      value: 20
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       propertyPath: projectileSpawn

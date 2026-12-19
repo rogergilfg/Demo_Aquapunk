@@ -172,6 +172,15 @@ public class EnemyController : MonoBehaviour
             if(other.gameObject.tag == "Player")
             {
                 Debug.Log("Ahí te di mamarracho");
+                PlayerController playerController = other.gameObject.GetComponent<PlayerController>();
+                if (playerController.isParrying)
+                {
+                    GetStunned(stunTime);
+                }
+                else
+                {
+                    playerController.TakeDamage(damage);
+                }
             }
         }
     }
@@ -389,6 +398,7 @@ public class EnemyController : MonoBehaviour
         repositioning = false;
         attackColliderObject.SetActive(false);
         rb.linearVelocity = Vector2.zero;
+        animator.SetBool("isStunned", true);
         animator.SetBool("isWalking", false);
         animator.SetBool("isRunning", false);
         if (isRanged)
@@ -407,6 +417,7 @@ public class EnemyController : MonoBehaviour
     public void StopStun()
     {
         canMove = true;
+        animator.SetBool("isStunned", false);
         if (followCoroutine == null)
         {
             followCoroutine = StartCoroutine(FollowingPlayerCoroutine());

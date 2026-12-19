@@ -7,10 +7,12 @@ public class EnemyProjectile : MonoBehaviour
     [SerializeField] private float timeToDespawn;
     private Rigidbody2D rb;
     private bool returnToEnemy;
+    private SpriteRenderer sprite;
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        sprite = GetComponentInChildren<SpriteRenderer>();
         rb.linearVelocity = transform.right * speed;
         Destroy(gameObject, timeToDespawn);
     }
@@ -22,22 +24,19 @@ public class EnemyProjectile : MonoBehaviour
             if (other.CompareTag("Player"))
             {
                 PlayerController player = other.GetComponent<PlayerController>();
-                /*
-                 * if(player.parry)
-                 * {
-                 *     Vector2 oppositeVelocity = -rb.linearVelocity;
-                 *     rb.linearVelocity = oppositeVelocity;
-                 *     returnToEnemy = true;
-                 * }
-                 * else
-                 * {
-                 *     player.TakeDamage();
-                 *     Destroy(gameObject);
-                 * }
-                 */
-                //player.TakeDamage(damage);
-                Debug.Log("Pum");
-                Destroy(gameObject);
+
+                if(player.isParrying)
+                {
+                    Vector2 oppositeVelocity = -rb.linearVelocity;
+                    sprite.flipX = true;
+                    rb.linearVelocity = oppositeVelocity;
+                    returnToEnemy = true;
+                }
+                else
+                {
+                    player.TakeDamage(damage);
+                    Destroy(gameObject);
+                }
             }
         }
         else

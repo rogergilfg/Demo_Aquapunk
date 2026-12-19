@@ -117,22 +117,23 @@ public class PlayerController : MonoBehaviour
     private Rigidbody2D rb;
     [HideInInspector] public DialogueTrigger currentDialogue; //El NPC que tenemos al lado
     [HideInInspector] public bool inDialogue;
-
+    private Animator animator;
     private PlayerInput playerInput;
+    private LevelManager lM;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         playerInput = GetComponent<PlayerInput>();
         rb = GetComponent<Rigidbody2D>();
+        animator = GetComponentInChildren<Animator>();
+        lM = FindAnyObjectByType<LevelManager>();
         canMove = true;
     }
 
     // Update is called once per frame
     void Update()
     {
-
-
         if (combo == 0 && inDialogue == false)
         {
             //player mira a donde camina
@@ -154,7 +155,7 @@ public class PlayerController : MonoBehaviour
 
             if (attackTimer <= 0f)
             {
-                attackCollider.SetActive(false);
+                //attackCollider.SetActive(false); //Cambiarlo por animation event
 
                 if (combo >= 3)
                 {
@@ -177,6 +178,7 @@ public class PlayerController : MonoBehaviour
                 combo = 0;          // se acabó el tiempo: reinicia el combo
                 canAttack = true;
                 canMove = true;
+                animator.SetInteger("Combo", 0);
             }
         }
 
@@ -231,12 +233,19 @@ public class PlayerController : MonoBehaviour
             }
 
             rb.linearVelocity = new Vector2(moveInputX * speed, moveInputY * speed);
-
-            
+            if(directionInput == Vector2.zero)
+            {
+                animator.SetBool("isWalking", false);
+            }
+            else
+            {
+                animator.SetBool("isWalking", true);
+            }
         }
         else
         { 
             rb.linearVelocity = Vector2.zero;
+            animator.SetBool("isWalking", false);
         }
     }
 
@@ -248,7 +257,6 @@ public class PlayerController : MonoBehaviour
             {
                 enemiesSkill2.Add(other.transform);
             }
-
         }
 
         if (attackTrigger.IsTouching(other))
@@ -256,7 +264,6 @@ public class PlayerController : MonoBehaviour
             if (other.tag == "Enemy")
             {
                 other.GetComponent<EnemyController>().TakeDamage(currentDamage);
-
             }
         }
     }
@@ -267,9 +274,7 @@ public class PlayerController : MonoBehaviour
         {
             enemiesSkill2.Remove(other.transform);
         }
-
     }
-
 
     public void OnInteract(InputAction.CallbackContext context)
     {
@@ -286,8 +291,7 @@ public class PlayerController : MonoBehaviour
             //Tiempos Provisionales, se tendrá que ver con la animación
                
             if (canAttack == true)
-            { 
-                
+            {  
                 canAttack = false;
                 canMove = false;
                 combo++;
@@ -298,20 +302,15 @@ public class PlayerController : MonoBehaviour
                     currentDamage = damage + 3;
                         if (boost == false)
                         {
-
                             attackTimer = timerAttack1;
                             Debug.Log("Attack1");
-                            
-
                         }
                         else if (boost == true)
                         {
                             currentDamage += damageBoost;
                             attackTimer = timerAttack1 + extraAttackTime;
                             Debug.Log("Attack1Boosted");
-
                         }
-
                         break;
 
                 case 2:
@@ -329,10 +328,9 @@ public class PlayerController : MonoBehaviour
                             Debug.Log("Attack2Boosted");
 
                         }
-
                         break;
 
-                    case 3:
+                case 3:
                     currentDamage = damage + 10;
                         if (boost == false)
                         {
@@ -347,13 +345,24 @@ public class PlayerController : MonoBehaviour
                             Debug.Log("Attack3Boosted");
 
                         }
-
                         break;
                 }
-                attackCollider.SetActive(true);
 
+                animator.SetInteger("Combo", combo);
+                animator.SetTrigger("Attack");
+                //attackCollider.SetActive(true); //Animation Event
             }
         }
+    }
+
+    public void StartAttackEvent()
+    {
+        attackCollider.SetActive(true);
+    }
+
+    public void EndAttackEvent()
+    {
+        attackCollider.SetActive(false);
     }
 
     public void OnSkill1(InputAction.CallbackContext context)
@@ -362,7 +371,6 @@ public class PlayerController : MonoBehaviour
         {
             if (cooldownTimerSkill1 > 0)
             {
-
                 Debug.Log("Skill1 en cooldown");
                 return;
             }
@@ -383,10 +391,8 @@ public class PlayerController : MonoBehaviour
                 cooldownTimerSkill1 = cooldownSkill1;
                 boost = true;
                 Debug.Log("Skill1");
-
-
+                lM.UpdateAquathystBar(currentAq, maxAq);
             }
-
         }
     }
 
@@ -422,9 +428,9 @@ public class PlayerController : MonoBehaviour
 
             objetivo.GetComponent<EnemyController>().TakeDamage(damageSkill2);
 
+            lM.UpdateAquathystBar(currentAq, maxAq);
+
             Destroy(efecto, durationSkill2);
-
-
         }
     }
 
@@ -445,11 +451,11 @@ public class PlayerController : MonoBehaviour
             isParrying = false;
             isBlocking = false;
         }
-
     }
 
     public void OnPause(InputAction.CallbackContext context)
-    { 
+    {
+        lM.PauseGame();
     }
 
     private Transform GetEnemigoMasCercano()
@@ -457,13 +463,9 @@ public class PlayerController : MonoBehaviour
         Transform masCercano = null;
         float menorDistancia = Mathf.Infinity;
 
-
-
         for (int i = enemiesSkill2.Count - 1; i >= 0; i--)
         {
-
             Transform enemigo = enemiesSkill2[i];
-
 
             if (enemigo == null)
             {
@@ -492,16 +494,21 @@ public class PlayerController : MonoBehaviour
             damage *= blockIndex;
         }
 
-        if (currentHealth > _damage)
+        currentHealth -= damage;
+
+        if(currentHealth <= 0)
         {
-            currentHealth -= _damage;
+            isDead = true;
+            animator.SetTrigger("Death");
         }
         else
         {
-            isDead = true;
+            animator.SetTrigger("Hit");
         }
 
-
+        attackCollider.SetActive(false);
+        animator.ResetTrigger("Attack");
+        lM.UpdateLifeBar(currentHealth, maxHealth);
     }
 
     IEnumerator ParryCoroutine()
@@ -512,7 +519,6 @@ public class PlayerController : MonoBehaviour
 
         isParrying = false;
         isBlocking = true;
-
     }
 
 }
