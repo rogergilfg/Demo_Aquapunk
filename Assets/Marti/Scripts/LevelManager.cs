@@ -1,5 +1,7 @@
+using System.Xml.Serialization;
 using UnityEditor;
 using UnityEngine;
+using UnityEngine.Rendering;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
@@ -19,9 +21,13 @@ public class LevelManager : MonoBehaviour
 
     [Header("UI")]
     [SerializeField] private Image lifeBar;
+    [SerializeField] private Image emptyLifeBar;
     [SerializeField] private Image aquathystBar;
     [SerializeField] private GameObject pausePanel;
     [SerializeField] private GameObject controlsPanel;
+
+    [Header("CheckPoints")]
+    [SerializeField] private Transform[] checkpoints;
 
     //Temporal
     [SerializeField] private bool pause;
@@ -33,6 +39,11 @@ public class LevelManager : MonoBehaviour
         camController = FindAnyObjectByType<CameraController>();
         SetCamOnPlayer();
         enemiesList = FindObjectsByType<EnemyController>();
+
+        if(CheckPointManager.instance.lastCheckpointIndex > 0)
+        {
+            RepositionPlayer(CheckPointManager.instance.lastCheckpointIndex - 1);
+        }
     }
 
     void Update()
@@ -57,6 +68,21 @@ public class LevelManager : MonoBehaviour
     public void UpdateAquathystBar(float aquathyst, float maxAquathyst)
     {
         aquathystBar.fillAmount = aquathyst / maxAquathyst;
+    }
+
+    public void UpdateEmptyBar(float emptyLife, float maxEmptyLife)
+    {
+        emptyLifeBar.fillAmount = emptyLife / maxEmptyLife;
+    }
+
+    public void RepositionPlayer(int _checkpointID)
+    {
+        player.transform.position = checkpoints[_checkpointID].position;
+    }
+
+    public void RespawnOnDeath()
+    {
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 
     public void PauseGame()

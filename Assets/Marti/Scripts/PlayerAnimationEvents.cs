@@ -17,4 +17,9 @@ public class PlayerAnimationEvents : MonoBehaviour
     {
         player.EndAttackEvent();
     }
+
+    public void Death()
+    {
+        player.RespawnEvent();  
+    }
 }

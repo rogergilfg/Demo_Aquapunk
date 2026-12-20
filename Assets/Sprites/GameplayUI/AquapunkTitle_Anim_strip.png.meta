@@ -546,6 +546,28 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: AquapunkTitle_Anim_strip_16
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 31
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc6d6b13f07f82c43b055d9a0beadd1a
+      internalID: 1128804583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -570,6 +592,7 @@ TextureImporter:
       AquapunkTitle_Anim_strip_13: 7987704672664659009
       AquapunkTitle_Anim_strip_14: 4705600252652341292
       AquapunkTitle_Anim_strip_15: -5128051201716518492
+      AquapunkTitle_Anim_strip_16: 1128804583
       AquapunkTitle_Anim_strip_2: 5998525024822582592
       AquapunkTitle_Anim_strip_3: -4578563768714403464
       AquapunkTitle_Anim_strip_4: -1466490939562718072

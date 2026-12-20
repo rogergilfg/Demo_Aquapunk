@@ -15,4 +15,9 @@ public class EnemyAnimationScript : MonoBehaviour
     {
         enemy.AttackEvent();
     }
+
+    public void DeathParticles()
+    {
+        enemy.StartAquathystParticles();
+    }
 }

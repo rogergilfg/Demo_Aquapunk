@@ -12,6 +12,10 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     private float maxHealth;
     [SerializeField]
+    private float currentExtraHealth;
+    [SerializeField]
+    private float maxExtraHealth;
+    [SerializeField]
     private float currentAq;    //Aq = mana, lo he puesto por aquatista
     [SerializeField]
     private float maxAq;
@@ -111,7 +115,10 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     private int maxEnemigosSkill2 = 1;
 
-
+    [Header("Modo agotado")]
+    [SerializeField] private float exhaustedDuration = 30f; // Segundos para recuperar toda la Aquatista
+    private bool isExhausted;
+    private Coroutine exhaustedCoroutine;
 
     [Header("Other")]       ///////////////////////////////////////////////////////////////////////////////
     private Rigidbody2D rb;
@@ -367,7 +374,7 @@ public class PlayerController : MonoBehaviour
 
     public void OnSkill1(InputAction.CallbackContext context)
     {
-        if (context.started && inDialogue == false)
+        if (context.started && inDialogue == false && !isExhausted && !isDead)
         {
             if (cooldownTimerSkill1 > 0)
             {
@@ -398,7 +405,7 @@ public class PlayerController : MonoBehaviour
 
     public void OnSkill2(InputAction.CallbackContext context)
     {
-        if (context.started && skill2Active == false && inDialogue == false)
+        if (context.started && skill2Active == false && inDialogue == false && !isExhausted && !isDead)
         {
             if (cooldownTimerSkill2 > 0)
             {
@@ -485,8 +492,13 @@ public class PlayerController : MonoBehaviour
         return masCercano;
     }
 
-        public void TakeDamage(float _damage)
+    public void TakeDamage(float _damage)
     {
+        if (isDead)
+        {
+            return;
+        }
+
         float damage = _damage;
 
         if (isBlocking == true)
@@ -494,12 +506,38 @@ public class PlayerController : MonoBehaviour
             damage *= blockIndex;
         }
 
-        currentHealth -= damage;
+        bool dies = false;
 
-        if(currentHealth <= 0)
+        if (isExhausted)
         {
-            isDead = true;
-            animator.SetTrigger("Death");
+            currentExtraHealth -= damage;
+            if(currentExtraHealth <= 0)
+            {
+                dies = true;
+            }
+            lM.UpdateEmptyBar(currentExtraHealth, maxExtraHealth);
+        }
+        else
+        {
+            currentHealth -= damage;
+            if (currentHealth <= 0)
+            {
+                currentHealth = 0;
+                if (currentExtraHealth > 0f)
+                {
+                    EnterExhaustedMode();
+                }
+                else
+                {
+                    dies = true;
+                }
+            }
+            lM.UpdateLifeBar(currentHealth, maxHealth);
+        }
+
+        if (dies)
+        {
+            Die();
         }
         else
         {
@@ -508,7 +546,6 @@ public class PlayerController : MonoBehaviour
 
         attackCollider.SetActive(false);
         animator.ResetTrigger("Attack");
-        lM.UpdateLifeBar(currentHealth, maxHealth);
     }
 
     IEnumerator ParryCoroutine()
@@ -519,6 +556,77 @@ public class PlayerController : MonoBehaviour
 
         isParrying = false;
         isBlocking = true;
+    }
+
+    public void RecoverAq(float _aqAmount)
+    {
+        currentAq += _aqAmount;
+        if(currentAq >= maxAq)
+        {
+            currentAq = maxAq;
+            if (isExhausted)
+            {
+                ExitExhaustedMode();
+            }
+        }
+        lM.UpdateAquathystBar(currentAq, maxAq);
+    }
+
+    private void EnterExhaustedMode()
+    {
+        isExhausted = true;
+        boost = false;      // Se cancela el boost de la skill 1 si estaba activo
+        currentAq = 0f;
+        lM.UpdateAquathystBar(currentAq, maxAq);
+
+        exhaustedCoroutine = StartCoroutine(ExhaustedCoroutine());
+    }
+
+    private IEnumerator ExhaustedCoroutine()
+    {
+        float timer = 0f;
+
+        while (timer < exhaustedDuration)
+        {
+            timer += Time.deltaTime;
+            currentAq = Mathf.Lerp(0f, maxAq, timer / exhaustedDuration);
+            lM.UpdateAquathystBar(currentAq, maxAq);
+            yield return null;
+        }
+
+        ExitExhaustedMode();
+    }
+
+    private void ExitExhaustedMode()
+    {
+        isExhausted = false;
+        exhaustedCoroutine = null;
+
+        currentAq = maxAq;
+        currentHealth = maxHealth;
+        currentExtraHealth = maxExtraHealth;
+
+        lM.UpdateAquathystBar(currentAq, maxAq);
+        lM.UpdateLifeBar(currentHealth, maxHealth);
+        lM.UpdateEmptyBar(currentExtraHealth, maxExtraHealth);
+    }
+
+    private void Die()
+    {
+        isDead = true;
+
+        if (exhaustedCoroutine != null)
+        {
+            StopCoroutine(exhaustedCoroutine);
+            exhaustedCoroutine = null;
+        }
+
+        animator.SetTrigger("Death");
+    }
+
+    public void RespawnEvent() //Llamado por Animation Event al morir
+    {
+        lM.RespawnOnDeath();
     }
 
 }

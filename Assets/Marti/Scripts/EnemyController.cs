@@ -47,7 +47,6 @@ public class EnemyController : MonoBehaviour
     [SerializeField] private Transform projectileSpawn;
     [SerializeField] private GameObject swooshSprite;
     private int lastAttackAnimationIndex;
-    private bool isDead;
 
     [Header("Other")]
     private Rigidbody2D rb;
@@ -58,6 +57,9 @@ public class EnemyController : MonoBehaviour
     private float distanceToPlayer;
     private LevelManager lM;
     private Animator animator;
+    [SerializeField] private GameObject[] aquathystParticles;
+    private int currentAqParticle;
+    [SerializeField] private float timeParticles;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -318,7 +320,7 @@ public class EnemyController : MonoBehaviour
 
     public void TakeDamage(float _damage)
     {
-        if (isDead)
+        if (death)
         {
             return;
         }
@@ -326,10 +328,9 @@ public class EnemyController : MonoBehaviour
         currentHealth -= _damage;
         if (currentHealth <= 0)
         {
-            animator.SetTrigger("Death");
             Debug.Log("enemigo muelto");
             Die();
-
+            animator.SetTrigger("Death");
         }
         else
         {
@@ -342,6 +343,8 @@ public class EnemyController : MonoBehaviour
     private void Die()
     {
         death = true;
+        canMove = false;
+        CancelInvoke(nameof(StopStun));
         StopAllCoroutines();
         if (attacking)
         {
@@ -355,7 +358,10 @@ public class EnemyController : MonoBehaviour
         }
         attackColliderObject.SetActive(false);
         rb.linearVelocity = Vector2.zero;
-        isDead = true;
+        animator.SetBool("isStunned", false);
+        animator.SetBool("isWalking", false);
+        animator.SetBool("isRunning", false);
+        animator.ResetTrigger("Hit");
     }
 
     private IEnumerator RetreatCoroutine()
@@ -428,6 +434,17 @@ public class EnemyController : MonoBehaviour
         }
     }
 
+    public void StartAquathystParticles()
+    {
+        aquathystParticles[currentAqParticle].SetActive(true);
+
+        if(currentAqParticle < aquathystParticles.Length - 1)
+        {
+            currentAqParticle++;
+            Invoke("StartAquathystParticles", timeParticles);
+        }
+    }
+
     //Visualizar collider de ataque
     private void OnDrawGizmos()
     {
@@ -439,7 +456,6 @@ public class EnemyController : MonoBehaviour
 
         BoxCollider2D col = attackColliderObject.GetComponent<BoxCollider2D>();
         Gizmos.DrawWireCube(col.offset, col.size);
-
     }
 
 
