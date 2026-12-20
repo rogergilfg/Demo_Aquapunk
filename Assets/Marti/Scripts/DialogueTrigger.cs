@@ -5,6 +5,14 @@ using UnityEngine.UI;
 
 public class DialogueTrigger : MonoBehaviour
 {
+    [Header("Opciones del diálogo")]
+    [Tooltip("Si es true, el diálogo empieza al entrar el jugador y el objeto se desactiva al terminar.")]
+    public bool startsOnContact;
+    [Tooltip("Si es true, al terminar el diálogo se inicia el combate del CombatManager asignado.")]
+    public bool hasCombat;
+    [SerializeField] private CombatManager combatManager;
+
+    [Header("UI")]
     [SerializeField] private GameObject dialogueUI;
     [SerializeField] private TextMeshProUGUI speakerText;
     [SerializeField] private TextMeshProUGUI dialogueText;
@@ -29,10 +37,18 @@ public class DialogueTrigger : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             Debug.Log("Tamos dentro");
-            interactUI.SetActive(true);
             inTrigger = true;
             player = other.GetComponent<PlayerController>();
-            player.currentDialogue = this;
+            player.currentDialogue = this; // Necesario también con startsOnContact para poder avanzar el diálogo
+
+            if (startsOnContact)
+            {
+                if (!inDialogue) StartDialogue();
+            }
+            else
+            {
+                interactUI.SetActive(true);
+            }
         }
     }
 
@@ -43,7 +59,7 @@ public class DialogueTrigger : MonoBehaviour
             Debug.Log("Tamos fuera");
             interactUI.SetActive(false);
             inTrigger = false;
-            player.currentDialogue = null;
+            if (player != null) player.currentDialogue = null;
         }
     }
 
@@ -80,14 +96,9 @@ public class DialogueTrigger : MonoBehaviour
     public void ContinueDialogue()
     {
         dialogueStep += 1;
-        if(dialogueStep >= dialogueLines.Length)
+        if (dialogueStep >= dialogueLines.Length)
         {
-            dialogueStep = 0;
-            inDialogue = false;
-            player.inDialogue = false;
-            arrowImage.SetActive(false);
-            dialogueUI.SetActive(false);
-            interactUI.SetActive(true);
+            EndDialogue();
         }
         else
         {
@@ -95,11 +106,42 @@ public class DialogueTrigger : MonoBehaviour
         }
     }
 
+    private void EndDialogue()
+    {
+        dialogueStep = 0;
+        inDialogue = false;
+        player.inDialogue = false;
+        arrowImage.SetActive(false);
+        dialogueUI.SetActive(false);
+
+        if (startsOnContact)
+        {
+            // Al desactivar el objeto no se llamará a OnTriggerExit2D, así que limpiamos aquí
+            interactUI.SetActive(false);
+            inTrigger = false;
+            player.currentDialogue = null;
+        }
+        else
+        {
+            interactUI.SetActive(true);
+        }
+
+        if (hasCombat && combatManager != null)
+        {
+            combatManager.StartCombat();
+        }
+
+        if (startsOnContact)
+        {
+            gameObject.SetActive(false);
+        }
+    }
+
     private void ShowDialogue()
     {
         speakerText.text = speakersNames[dialogueLines[dialogueStep].speakerID];
         dialogueText.text = dialogueLines[dialogueStep].text;
-        speakerImage.sprite = speakersSprites[dialogueLines[dialogueStep].speakerID]; 
+        speakerImage.sprite = speakersSprites[dialogueLines[dialogueStep].speakerID];
         arrowImage.SetActive(false);
 
         if (typingCoroutine != null) StopCoroutine(typingCoroutine);

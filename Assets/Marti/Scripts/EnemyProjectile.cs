@@ -4,10 +4,14 @@ public class EnemyProjectile : MonoBehaviour
 {
     [SerializeField] private float speed;
     [SerializeField] private float damage;
+    [SerializeField] private float damageToEnemy;
     [SerializeField] private float timeToDespawn;
     private Rigidbody2D rb;
     private bool returnToEnemy;
     private SpriteRenderer sprite;
+
+    [Header("Audio")]
+    [SerializeField] private AudioClip attackParried;
 
     void Start()
     {
@@ -31,6 +35,8 @@ public class EnemyProjectile : MonoBehaviour
                     sprite.flipX = true;
                     rb.linearVelocity = oppositeVelocity;
                     returnToEnemy = true;
+
+                    AudioManager.instance.PlaySFX(attackParried, transform.position, 0.5f);
                 }
                 else
                 {
@@ -43,8 +49,11 @@ public class EnemyProjectile : MonoBehaviour
         {
             if (other.CompareTag("Enemy"))
             {
-                other.GetComponent<EnemyController>().TakeDamage(damage);
-                Destroy(gameObject);
+                if (!other.GetComponent<EnemyController>().death)
+                {
+                    other.GetComponent<EnemyController>().TakeDamage(damageToEnemy);
+                    Destroy(gameObject);
+                }
             }
         }
     }

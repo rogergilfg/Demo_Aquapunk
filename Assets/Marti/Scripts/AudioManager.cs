@@ -6,6 +6,7 @@ public class AudioManager : MonoBehaviour
     public static AudioManager instance;
     private AudioSource musicSource;
     private AudioSource ambienceSource;
+    private AudioSource heartBeatSource;
     [SerializeField] private GameObject sfxSource;
     public float fadeDuration;
     private Coroutine musicFadeRoutine;
@@ -24,6 +25,11 @@ public class AudioManager : MonoBehaviour
 
         musicSource = gameObject.AddComponent<AudioSource>();
         ambienceSource = gameObject.AddComponent<AudioSource>();
+        heartBeatSource = gameObject.AddComponent<AudioSource>();
+
+        musicSource.loop = true;
+        ambienceSource.loop = true;
+        heartBeatSource.loop = true;
     }
 
 
@@ -58,6 +64,18 @@ public class AudioManager : MonoBehaviour
         sfxClone.GetComponent<AudioSource>().volume = volume;
         sfxClone.GetComponent<AudioSource>().Play();
         Destroy(sfxClone, _sfx.length);
+    }
+
+    public void PlayHeartBeat(AudioClip _heartBeat, float volume = 1)
+    {
+        heartBeatSource.clip = _heartBeat;
+        heartBeatSource.volume = volume;
+        heartBeatSource.Play();
+    }
+
+    public void StopHeartBeat()
+    {
+        heartBeatSource.Stop();
     }
 
     public void StopMusic()

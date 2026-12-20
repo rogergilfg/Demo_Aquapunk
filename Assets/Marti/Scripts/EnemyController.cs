@@ -10,7 +10,7 @@ public class EnemyController : MonoBehaviour
     private float currentHealth;
     [SerializeField]
     private float maxHealth;
-    private bool death;
+    public bool death;
     [SerializeField] private float damage;
     [SerializeField] private bool isRanged;
 
@@ -48,10 +48,14 @@ public class EnemyController : MonoBehaviour
     [SerializeField] private GameObject swooshSprite;
     private int lastAttackAnimationIndex;
 
+    [Header("Audio")]
+    [SerializeField] private AudioClip attackParried;
+    [SerializeField] private AudioClip attackSound;
+
     [Header("Other")]
+    public GameObject player;
     private Rigidbody2D rb;
-    private GameObject player;
-    [HideInInspector] public bool playerDetected;
+    private bool playerDetected;
     private bool attacking;
     private Coroutine followCoroutine;
     private float distanceToPlayer;
@@ -164,7 +168,6 @@ public class EnemyController : MonoBehaviour
                 Debug.Log("Player detected");
                 player = other.gameObject;
                 DetectPlayer();
-                playerDetected = true;
             }
         }
 
@@ -178,6 +181,7 @@ public class EnemyController : MonoBehaviour
                 if (playerController.isParrying)
                 {
                     GetStunned(stunTime);
+                    AudioManager.instance.PlaySFX(attackParried, transform.position, 0.5f);
                 }
                 else
                 {
@@ -187,8 +191,9 @@ public class EnemyController : MonoBehaviour
         }
     }
 
-    private void DetectPlayer()
+    public void DetectPlayer()
     {
+        playerDetected = true;
         followCoroutine = StartCoroutine(FollowingPlayerCoroutine());
         StartCoroutine(AimToPlayerCoroutine());
     }
@@ -316,6 +321,8 @@ public class EnemyController : MonoBehaviour
         {
             Instantiate(projectile, projectileSpawn.position, projectileSpawn.rotation);
         }
+
+        AudioManager.instance.PlaySFX(attackSound, transform.position);
     }
 
     public void TakeDamage(float _damage)

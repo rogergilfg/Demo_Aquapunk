@@ -3,7 +3,7 @@ using UnityEngine;
 public class EnemyAnimationScript : MonoBehaviour
 {
     //Script necesario en el Sprite del enemy para llamar a las funciones dentro de EnemyController desde AnimationEvents
-
+    [SerializeField] private AudioClip swordDraw;
     EnemyController enemy;
 
     void Start()
@@ -19,5 +19,10 @@ public class EnemyAnimationScript : MonoBehaviour
     public void DeathParticles()
     {
         enemy.StartAquathystParticles();
+    }
+
+    public void PlaySwordDraw()
+    {
+        AudioManager.instance.PlaySFX(swordDraw, transform.position, 0.1f);
     }
 }

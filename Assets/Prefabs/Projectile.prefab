@@ -49,7 +49,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyProjectile
   speed: 10
   damage: 2
+  damageToEnemy: 30
   timeToDespawn: 5
+  attackParried: {fileID: 8300000, guid: 3d92bbaad2b8b5f45b2d6ff5330ba471, type: 3}
 --- !u!61 &5534679885748840989
 BoxCollider2D:
   m_ObjectHideFlags: 0

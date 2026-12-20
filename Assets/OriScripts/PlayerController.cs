@@ -67,6 +67,7 @@ public class PlayerController : MonoBehaviour
     private float timerAttack3;
 
     [Header("Bloqueo")] /////////////////////////////////////////////////
+    [SerializeField]
     private bool isBlocking;
     [SerializeField]
     private float blockIndex;
@@ -115,10 +116,20 @@ public class PlayerController : MonoBehaviour
     [SerializeField]
     private int maxEnemigosSkill2 = 1;
 
-    [Header("Modo agotado")]
+    [Header("Exhausted Mode")]
     [SerializeField] private float exhaustedDuration = 30f; // Segundos para recuperar toda la Aquatista
     private bool isExhausted;
     private Coroutine exhaustedCoroutine;
+
+    [Header("Audio")]
+    [SerializeField] private AudioClip heartBeat;
+    [SerializeField] private AudioClip shatterGlass;
+    [SerializeField] private AudioClip powerUp;
+    [SerializeField] private AudioClip errorSkill;
+    [SerializeField] private AudioClip skill2Sound;
+    [SerializeField] private AudioClip deathSound;
+    [SerializeField] private AudioClip getAq;
+    [SerializeField] private AudioClip hitBlockedSound;
 
     [Header("Other")]       ///////////////////////////////////////////////////////////////////////////////
     private Rigidbody2D rb;
@@ -333,7 +344,6 @@ public class PlayerController : MonoBehaviour
                             currentDamage += damageBoost;
                             attackTimer = timerAttack2 + extraAttackTime;
                             Debug.Log("Attack2Boosted");
-
                         }
                         break;
 
@@ -389,6 +399,7 @@ public class PlayerController : MonoBehaviour
             else if (currentAq < costeSkill1)
             {
                 Debug.Log("No tienes suficiente Aq");
+                AudioManager.instance.PlaySFX(errorSkill, transform.position, 0.7f);
                 return;
             }
             else 
@@ -399,6 +410,8 @@ public class PlayerController : MonoBehaviour
                 boost = true;
                 Debug.Log("Skill1");
                 lM.UpdateAquathystBar(currentAq, maxAq);
+
+                AudioManager.instance.PlaySFX(powerUp, transform.position, 0.7f);
             }
         }
     }
@@ -415,6 +428,7 @@ public class PlayerController : MonoBehaviour
             if (currentAq < costeSkill2)
             {
                 Debug.Log("No tienes suficiente Aq");
+                AudioManager.instance.PlaySFX(errorSkill, transform.position, 0.7f);
                 return;
             }
 
@@ -437,6 +451,8 @@ public class PlayerController : MonoBehaviour
 
             lM.UpdateAquathystBar(currentAq, maxAq);
 
+            AudioManager.instance.PlaySFX(skill2Sound, efecto.transform.position, 0.7f);
+
             Destroy(efecto, durationSkill2);
         }
     }
@@ -446,6 +462,7 @@ public class PlayerController : MonoBehaviour
         if (context.started)
         {
             parryCoroutine = StartCoroutine(ParryCoroutine());
+            animator.SetBool("isBlocking", true);
         }
         else if (context.canceled)
         {
@@ -457,6 +474,8 @@ public class PlayerController : MonoBehaviour
             
             isParrying = false;
             isBlocking = false;
+
+            animator.SetBool("isBlocking", false);
         }
     }
 
@@ -477,6 +496,11 @@ public class PlayerController : MonoBehaviour
             if (enemigo == null)
             {
                 enemiesSkill2.RemoveAt(i);
+                continue;
+            }
+
+            if (enemigo.GetComponent<EnemyController>().death)
+            {
                 continue;
             }
 
@@ -504,6 +528,8 @@ public class PlayerController : MonoBehaviour
         if (isBlocking == true)
         {
             damage *= blockIndex;
+
+            AudioManager.instance.PlaySFX(hitBlockedSound, transform.position, 0.6f);
         }
 
         bool dies = false;
@@ -541,7 +567,14 @@ public class PlayerController : MonoBehaviour
         }
         else
         {
-            animator.SetTrigger("Hit");
+            if(!isParrying && !isBlocking)
+            {
+                animator.SetTrigger("Hit");
+            }
+            else
+            {
+                animator.ResetTrigger("Hit");
+            }
         }
 
         attackCollider.SetActive(false);
@@ -560,6 +593,11 @@ public class PlayerController : MonoBehaviour
 
     public void RecoverAq(float _aqAmount)
     {
+        if(currentAq >= maxAq)
+        {
+            return;
+        }
+
         currentAq += _aqAmount;
         if(currentAq >= maxAq)
         {
@@ -569,6 +607,8 @@ public class PlayerController : MonoBehaviour
                 ExitExhaustedMode();
             }
         }
+
+        AudioManager.instance.PlaySFX(getAq, transform.position);
         lM.UpdateAquathystBar(currentAq, maxAq);
     }
 
@@ -578,6 +618,9 @@ public class PlayerController : MonoBehaviour
         boost = false;      // Se cancela el boost de la skill 1 si estaba activo
         currentAq = 0f;
         lM.UpdateAquathystBar(currentAq, maxAq);
+
+        AudioManager.instance.PlaySFX(shatterGlass, transform.position);
+        AudioManager.instance.PlayHeartBeat(heartBeat);
 
         exhaustedCoroutine = StartCoroutine(ExhaustedCoroutine());
     }
@@ -606,6 +649,7 @@ public class PlayerController : MonoBehaviour
         currentHealth = maxHealth;
         currentExtraHealth = maxExtraHealth;
 
+        AudioManager.instance.StopHeartBeat();
         lM.UpdateAquathystBar(currentAq, maxAq);
         lM.UpdateLifeBar(currentHealth, maxHealth);
         lM.UpdateEmptyBar(currentExtraHealth, maxExtraHealth);
@@ -622,6 +666,9 @@ public class PlayerController : MonoBehaviour
         }
 
         animator.SetTrigger("Death");
+
+        AudioManager.instance.PlaySFX(deathSound, transform.position, 0.3f);
+        AudioManager.instance.StopHeartBeat();
     }
 
     public void RespawnEvent() //Llamado por Animation Event al morir

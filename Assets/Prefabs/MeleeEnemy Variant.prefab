@@ -585,9 +585,17 @@ PrefabInstance:
       value: 0.75
       objectReference: {fileID: 0}
     - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
+      propertyPath: attackSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 6378157aa6a7d8446828006f36a9ffb4, type: 3}
+    - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       propertyPath: swooshSprite
       value: 
       objectReference: {fileID: 7721688003675314842}
+    - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
+      propertyPath: attackParried
+      value: 
+      objectReference: {fileID: 8300000, guid: 3d92bbaad2b8b5f45b2d6ff5330ba471, type: 3}
     - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       propertyPath: currentHealth
       value: 80
@@ -737,3 +745,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 148dea9507d11454498afba08fbe024a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAnimationScript
+  swordDraw: {fileID: 8300000, guid: 704beb2976cb38945907b908f82ce3c1, type: 3}
