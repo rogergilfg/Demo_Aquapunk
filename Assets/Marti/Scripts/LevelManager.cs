@@ -26,6 +26,12 @@ public class LevelManager : MonoBehaviour
     [SerializeField] private GameObject pausePanel;
     [SerializeField] private GameObject controlsPanel;
 
+    [Header("Audio")]
+    [SerializeField] private AudioClip ambience;
+    [SerializeField] private float ambienceVolume = 0.2f;
+    [SerializeField] private AudioClip combatMusic;
+    [SerializeField] private float combatMusicVolume = 0.5f;
+
     [Header("CheckPoints")]
     [SerializeField] private Transform[] checkpoints;
 
@@ -44,6 +50,9 @@ public class LevelManager : MonoBehaviour
         {
             RepositionPlayer(CheckPointManager.instance.lastCheckpointIndex - 1);
         }
+
+        AudioManager.instance.PlayAmbience(ambience, ambienceVolume);
+        AudioManager.instance.StopMusic();
     }
 
     void Update()

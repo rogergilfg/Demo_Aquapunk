@@ -51,7 +51,7 @@ public class EnemyController : MonoBehaviour
     [Header("Other")]
     private Rigidbody2D rb;
     private GameObject player;
-    private bool playerDetected;
+    [HideInInspector] public bool playerDetected;
     private bool attacking;
     private Coroutine followCoroutine;
     private float distanceToPlayer;
@@ -338,6 +338,11 @@ public class EnemyController : MonoBehaviour
             GetStunned(hitTime);
             Debug.Log("enemigo golpeado");
         }
+
+        if (!isRanged)
+        {
+            swooshSprite.SetActive(false);
+        }
     }
 
     private void Die()
@@ -416,6 +421,7 @@ public class EnemyController : MonoBehaviour
             animator.ResetTrigger("Attack1");
             animator.ResetTrigger("Attack2");
             animator.ResetTrigger("Attack3");
+            swooshSprite.SetActive(false);
         }
         Invoke("StopStun", _stunTime);
     }
