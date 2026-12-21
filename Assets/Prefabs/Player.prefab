@@ -473,8 +473,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   currentHealth: 12
   maxHealth: 12
-  currentExtraHealth: 12
-  maxExtraHealth: 12
+  currentExtraHealth: 6
+  maxExtraHealth: 6
   currentAq: 20
   maxAq: 20
   canMove: 0
@@ -496,6 +496,7 @@ MonoBehaviour:
   blockIndex: 0.5
   isParrying: 0
   parryWindow: 0.2
+  timeStopParry: 0.4
   costeSkill1: 5
   damageBoost: 7
   durationSkill1: 20

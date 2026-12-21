@@ -473,7 +473,7 @@ PrefabInstance:
       objectReference: {fileID: 2500198461798013494, guid: 926c15c4e2f0a1b45bc66c8dea296ff1, type: 3}
     - target: {fileID: 4836315532873760876, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       propertyPath: m_SortingOrder
-      value: 13
+      value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 5299342889219422131, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       propertyPath: m_LocalScale.x
@@ -498,6 +498,14 @@ PrefabInstance:
     - target: {fileID: 5299342889219422131, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       propertyPath: m_ConstrainProportionsScale
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
+      propertyPath: maxY
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
+      propertyPath: minY
+      value: -2.67
       objectReference: {fileID: 0}
     - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       propertyPath: hitTime
@@ -624,6 +632,9 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 8358547697672840521}
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2590594527904476923, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3937820445635366429}
     - targetCorrespondingSourceObject: {fileID: 8438654656673776976, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7061541905065525244}
@@ -631,6 +642,24 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1663622116045914837}
   m_SourcePrefab: {fileID: 100100000, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
+--- !u!1 &3528560964414055103 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2590594527904476923, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
+  m_PrefabInstance: {fileID: 1370313094905236548}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &3937820445635366429
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3528560964414055103}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d1ab8eda1064fb2a7ebcd6f41cedefb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OrdenPorAltura
+  alturaPies: 1.47
 --- !u!4 &6990322856385032758 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8216476559410413170, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
@@ -675,3 +704,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 148dea9507d11454498afba08fbe024a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAnimationScript
+  swordDraw: {fileID: 0}
