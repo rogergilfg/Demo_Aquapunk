@@ -36,6 +36,7 @@ public class EnemyProjectile : MonoBehaviour
                     rb.linearVelocity = oppositeVelocity;
                     returnToEnemy = true;
 
+                    player.ParrySuccess();
                     AudioManager.instance.PlaySFX(attackParried, transform.position, 0.5f);
                 }
                 else

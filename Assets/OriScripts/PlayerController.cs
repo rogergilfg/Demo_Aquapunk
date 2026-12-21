@@ -75,6 +75,7 @@ public class PlayerController : MonoBehaviour
     private Coroutine parryCoroutine;
     [SerializeField]
     private float parryWindow;
+    [SerializeField] private float timeStopParry;
 
     [Header("Skills")]  /////////////////////////////////////////////////////////////////
     [SerializeField]
@@ -463,6 +464,7 @@ public class PlayerController : MonoBehaviour
         {
             parryCoroutine = StartCoroutine(ParryCoroutine());
             animator.SetBool("isBlocking", true);
+            canMove = false;
         }
         else if (context.canceled)
         {
@@ -474,6 +476,7 @@ public class PlayerController : MonoBehaviour
             
             isParrying = false;
             isBlocking = false;
+            canMove = true;
 
             animator.SetBool("isBlocking", false);
         }
@@ -665,8 +668,7 @@ public class PlayerController : MonoBehaviour
             exhaustedCoroutine = null;
         }
 
-        animator.SetTrigger("Death");
-
+        animator.SetBool("Death", true);
         AudioManager.instance.PlaySFX(deathSound, transform.position, 0.3f);
         AudioManager.instance.StopHeartBeat();
     }
@@ -676,6 +678,24 @@ public class PlayerController : MonoBehaviour
         lM.RespawnOnDeath();
     }
 
+    public void ParrySuccess()
+    {
+        if (isDead)
+        {
+            return;
+        }
+
+        animator.SetBool("Parry", true);
+        StartCoroutine(StopTimeCorroutine());
+    }
+
+    private IEnumerator StopTimeCorroutine()
+    {
+        Time.timeScale = 0;
+        yield return new WaitForSecondsRealtime(timeStopParry);
+        animator.SetBool("Parry", false);
+        Time.timeScale = 1;
+    }
 }
 
 

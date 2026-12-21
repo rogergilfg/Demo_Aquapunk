@@ -181,6 +181,7 @@ public class EnemyController : MonoBehaviour
                 if (playerController.isParrying)
                 {
                     GetStunned(stunTime);
+                    playerController.ParrySuccess();
                     AudioManager.instance.PlaySFX(attackParried, transform.position, 0.5f);
                 }
                 else

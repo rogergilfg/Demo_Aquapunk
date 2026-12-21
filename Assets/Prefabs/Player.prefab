@@ -78,6 +78,37 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 12, y: 10}
   m_EdgeRadius: 0
+--- !u!1 &1083041851488307120
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6311538847772302563}
+  m_Layer: 0
+  m_Name: EnemySpawnPosition (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6311538847772302563
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1083041851488307120}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -16, y: 1.21, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 9158856231372002606}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &3517119790663195762
 GameObject:
   m_ObjectHideFlags: 0
@@ -174,6 +205,37 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &5571664064033433348
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6051941968315667936}
+  m_Layer: 0
+  m_Name: EnemySpawnPosition
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6051941968315667936
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5571664064033433348}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -16, y: -0.54, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 9158856231372002606}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &6794319411711815594
 GameObject:
   m_ObjectHideFlags: 0
@@ -327,6 +389,10 @@ Transform:
   - {fileID: 4702156711657789196}
   - {fileID: 1850852924462252802}
   - {fileID: 414570626117280573}
+  - {fileID: 6051941968315667936}
+  - {fileID: 6311538847772302563}
+  - {fileID: 6678272580295614005}
+  - {fileID: 1729381527983307370}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &3582302896359122539
@@ -405,8 +471,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a87c79e55cb49fb449228078cef5e6e2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  currentHealth: 10
-  maxHealth: 10
+  currentHealth: 12
+  maxHealth: 12
+  currentExtraHealth: 12
+  maxExtraHealth: 12
   currentAq: 20
   maxAq: 20
   canMove: 0
@@ -415,31 +483,41 @@ MonoBehaviour:
   minY: -10
   attackCollider: {fileID: 7135581161605327698}
   attackTrigger: {fileID: 1027146479353822880}
-  comboWindow: 0.35
+  comboWindow: 0.5
   endCooldown: 0.3
   damage: 10
   currentDamage: 0
   attackTimer: 0
   comboTimer: 0
-  timerAttack1: 0.25
-  timerAttack2: 0.25
-  timerAttack3: 0.45
-  blockIndex: 0
+  timerAttack1: 0.35
+  timerAttack2: 0.35
+  timerAttack3: 0.35
+  isBlocking: 0
+  blockIndex: 0.5
   isParrying: 0
-  parryWindow: 0
+  parryWindow: 0.2
   costeSkill1: 5
   damageBoost: 7
   durationSkill1: 20
-  cooldownSkill1: 30
+  cooldownSkill1: 1
   extraAttackTime: 0.1
   costeSkill2: 10
   skill2Prefab: {fileID: 1961560982145938702, guid: 42464368ba20a3e4fa59b30ed138177f, type: 3}
-  damageSkill2: 10
-  cooldownSkill2: 30
+  damageSkill2: 30
+  cooldownSkill2: 1
   durationSkill2: 1
   skill2Collider: {fileID: 2598572135176446189}
   enemiesSkill2: []
   maxEnemigosSkill2: 1
+  exhaustedDuration: 20
+  heartBeat: {fileID: 8300000, guid: eceb72cc1aa08234f9dbf7e93028fd69, type: 3}
+  shatterGlass: {fileID: 8300000, guid: 2de42f72162bc71409d6a47a0934f940, type: 3}
+  powerUp: {fileID: 8300000, guid: 40eb4f7e9af008d449f6c4ebd8e10ea4, type: 3}
+  errorSkill: {fileID: 8300000, guid: 760c4a590c44a1049a5daa6deb149835, type: 3}
+  skill2Sound: {fileID: 8300000, guid: 8f3dbc6adc5196348a7816bf553a7d4b, type: 3}
+  deathSound: {fileID: 8300000, guid: 7082bafb549eb1348910d06953048421, type: 3}
+  getAq: {fileID: 8300000, guid: 76841467a7a8b284d9d8aab435c09a55, type: 3}
+  hitBlockedSound: {fileID: 8300000, guid: 548c1250a7142e346a5d10bb16ecde3b, type: 3}
   currentDialogue: {fileID: 0}
   inDialogue: 0
 --- !u!114 &6618251001905829968
@@ -679,7 +757,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 32767
+  m_SortingOrder: 13
   m_MaskInteraction: 0
   m_Sprite: {fileID: -6425118008663352511, guid: 1a78a9df71b73a94dbef7a722b68d881, type: 3}
   m_Color: {r: 0.45490196, g: 0.6509804, b: 0.74509805, a: 1}
@@ -726,3 +804,71 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eb2e51c3cbe2e20498457ee2abfe48ee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAnimationEvents
+  step1: {fileID: 8300000, guid: 1ea4f520281b4bf49a6fc0c2d3c91f5d, type: 3}
+  step2: {fileID: 8300000, guid: 14991f252f4e1d246a7b624de5133dbf, type: 3}
+  hitHurt: {fileID: 8300000, guid: 60d7aefb4da7f134bb90a7879ec724d5, type: 3}
+  punch1: {fileID: 8300000, guid: 70f23d9ebf856a64395e153fa4b02b66, type: 3}
+  punch2: {fileID: 8300000, guid: 4ebe8971154a7b94fbd465cac06f0efe, type: 3}
+  kick: {fileID: 8300000, guid: 0989acfb90a2ec24280d6c7b3e51e050, type: 3}
+--- !u!1 &7879068325851755257
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6678272580295614005}
+  m_Layer: 0
+  m_Name: EnemySpawnPosition (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6678272580295614005
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7879068325851755257}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 16, y: -0.54, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 9158856231372002606}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8116225753136070533
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1729381527983307370}
+  m_Layer: 0
+  m_Name: EnemySpawnPosition (3)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1729381527983307370
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8116225753136070533}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 16, y: 1.21, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 9158856231372002606}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
