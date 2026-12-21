@@ -54,6 +54,7 @@ public class EnemyController : MonoBehaviour
     [SerializeField] private AudioClip meleeHit;
     [SerializeField] private AudioClip rangedHit;
     [SerializeField] private AudioClip deathSound;
+    [SerializeField] private AudioClip alertSound;
 
     [Header("Other")]
     public GameObject player;
@@ -198,6 +199,7 @@ public class EnemyController : MonoBehaviour
     public void DetectPlayer()
     {
         playerDetected = true;
+        AudioManager.instance.PlaySFX(alertSound, transform.position, 0.2f);
         followCoroutine = StartCoroutine(FollowingPlayerCoroutine());
         StartCoroutine(AimToPlayerCoroutine());
     }
@@ -356,15 +358,18 @@ public class EnemyController : MonoBehaviour
         }
 
         AudioClip hitsound;
+        float hitVolume;
         if (isRanged)
         {
             hitsound = rangedHit;
+            hitVolume = 0.4f;
         }
         else
         {
             hitsound = meleeHit;
+            hitVolume = 0.1f;
         }
-        AudioManager.instance.PlaySFX(hitsound, transform.position, 0.5f);
+        AudioManager.instance.PlaySFX(hitsound, transform.position, hitVolume);
     }
 
     private void Die()

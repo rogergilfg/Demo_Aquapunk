@@ -597,6 +597,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 8300000, guid: 2e18267305503384abe5aec23bc2a60e, type: 3}
     - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
+      propertyPath: alertSound
+      value: 
+      objectReference: {fileID: 8300000, guid: aef5b0a0724c5174493a3ac68db19d28, type: 3}
+    - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       propertyPath: attackTime
       value: 0.75
       objectReference: {fileID: 0}
@@ -770,6 +774,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAnimationScript
   swordDraw: {fileID: 8300000, guid: 704beb2976cb38945907b908f82ce3c1, type: 3}
   gunPickUp: {fileID: 8300000, guid: 508b77f140c47324b9d58b076dcc659c, type: 3}
+  steps:
+  - {fileID: 8300000, guid: b8e2e49346f30b54c979d6c51fca1283, type: 3}
+  - {fileID: 8300000, guid: 197bb589bacbc734c8a690d6f355d37f, type: 3}
+  stepsVolume: 0.01
 --- !u!1 &6537491870179919517 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2590594527904476923, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
