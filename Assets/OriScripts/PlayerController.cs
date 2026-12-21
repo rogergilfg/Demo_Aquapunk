@@ -46,7 +46,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] 
     private float comboWindow = 0.35f;      //Tiempo en el que puedes encadenar el siguiente
     [SerializeField] 
-    private float endCooldown = 0.3f;       //Pausa al terminar el combo antes de poder atacar de nuevo
+    private float endCooldown = 0.35f;       //Pausa al terminar el combo antes de poder atacar de nuevo
 
     private int combo;
     private bool canAttack = true;
@@ -153,6 +153,12 @@ public class PlayerController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if(isDead)
+        {
+            canMove = false;
+        }
+
+
         if (combo == 0 && inDialogue == false)
         {
             //player mira a donde camina
@@ -308,7 +314,6 @@ public class PlayerController : MonoBehaviour
         if (context.started && inDialogue == false)
         {
             //Tiempos Provisionales, se tendrá que ver con la animación
-               
             if (canAttack == true)
             {  
                 canAttack = false;
@@ -445,6 +450,7 @@ public class PlayerController : MonoBehaviour
             durationTimerSkill2 = durationSkill2;
             cooldownTimerSkill2 = cooldownSkill2;
             skill2Active = true;
+            animator.SetTrigger("Distance");
 
             GameObject efecto = Instantiate(skill2Prefab, objetivo.position, Quaternion.identity, objetivo);
 
@@ -661,6 +667,7 @@ public class PlayerController : MonoBehaviour
     private void Die()
     {
         isDead = true;
+        canMove = false;
 
         if (exhaustedCoroutine != null)
         {
@@ -686,6 +693,8 @@ public class PlayerController : MonoBehaviour
         }
 
         animator.SetBool("Parry", true);
+
+        attackCollider.SetActive(false);
         StartCoroutine(StopTimeCorroutine());
     }
 
