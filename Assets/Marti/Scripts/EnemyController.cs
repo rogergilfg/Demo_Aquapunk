@@ -394,6 +394,10 @@ public class EnemyController : MonoBehaviour
         animator.SetBool("isWalking", false);
         animator.SetBool("isRunning", false);
         animator.ResetTrigger("Hit");
+        if (!isRanged)
+        {
+            swooshSprite.SetActive(false);
+        }
 
         AudioManager.instance.PlaySFX(deathSound, transform.position, 0.3f);
     }

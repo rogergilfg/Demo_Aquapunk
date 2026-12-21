@@ -1294,7 +1294,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 497c73bb69a78e7438f551a4714b8a72, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MenuFirstSelected
-  firstSelected: {fileID: 0}
+  firstSelected: {fileID: 314751792}
 --- !u!114 &92287878
 MonoBehaviour:
   m_ObjectHideFlags: 0
