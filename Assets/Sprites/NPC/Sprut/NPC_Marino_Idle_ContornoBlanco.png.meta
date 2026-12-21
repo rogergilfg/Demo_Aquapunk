@@ -1,25 +1,25 @@
 fileFormatVersion: 2
-guid: 37e75068655fb7649b9c13dbd0b36bba
+guid: e01dbc2c07c0fb144b45c20f89f4a6f5
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4049782319192772468
-    second: NPC_Marino_Idle_0
+      213: 8602881421986328424
+    second: NPC_Marino_Idle_ContornoBlanco_0
   - first:
-      213: 4990243368914798056
-    second: NPC_Marino_Idle_1
+      213: -1107073643586176864
+    second: NPC_Marino_Idle_ContornoBlanco_1
   - first:
-      213: 7788522555654812185
-    second: NPC_Marino_Idle_2
+      213: -2668412928616289045
+    second: NPC_Marino_Idle_ContornoBlanco_2
   - first:
-      213: -8516360996070773865
-    second: NPC_Marino_Idle_3
+      213: 9048998710857599949
+    second: NPC_Marino_Idle_ContornoBlanco_3
   - first:
-      213: -3835665962595130254
-    second: NPC_Marino_Idle_4
+      213: 3440983607066942378
+    second: NPC_Marino_Idle_ContornoBlanco_4
   - first:
-      213: 5098985227223451862
-    second: NPC_Marino_Idle_5
+      213: -5400170233629359436
+    second: NPC_Marino_Idle_ContornoBlanco_5
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -66,7 +66,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 22
+  spritePixelsToUnits: 25
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -117,7 +117,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: NPC_Marino_Idle_0
+      name: NPC_Marino_Idle_ContornoBlanco_0
       rect:
         serializedVersion: 2
         x: 0
@@ -132,14 +132,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c807bd6ff684cc7c0800000000000000
-      internalID: -4049782319192772468
+      spriteID: 86f6d42c213936770800000000000000
+      internalID: 8602881421986328424
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NPC_Marino_Idle_1
+      name: NPC_Marino_Idle_ContornoBlanco_1
       rect:
         serializedVersion: 2
         x: 48
@@ -154,14 +154,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8e54ae297e7e04540800000000000000
-      internalID: 4990243368914798056
+      spriteID: 0a839ddf262e2a0f0800000000000000
+      internalID: -1107073643586176864
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NPC_Marino_Idle_2
+      name: NPC_Marino_Idle_ContornoBlanco_2
       rect:
         serializedVersion: 2
         x: 96
@@ -176,14 +176,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9123ceebff3661c60800000000000000
-      internalID: 7788522555654812185
+      spriteID: bec24cb4494e7fad0800000000000000
+      internalID: -2668412928616289045
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NPC_Marino_Idle_3
+      name: NPC_Marino_Idle_ContornoBlanco_3
       rect:
         serializedVersion: 2
         x: 144
@@ -198,14 +198,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 79ba532bbcecfc980800000000000000
-      internalID: -8516360996070773865
+      spriteID: dcb82a54260849d70800000000000000
+      internalID: 9048998710857599949
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NPC_Marino_Idle_4
+      name: NPC_Marino_Idle_ContornoBlanco_4
       rect:
         serializedVersion: 2
         x: 192
@@ -220,14 +220,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 274e576112af4cac0800000000000000
-      internalID: -3835665962595130254
+      spriteID: aabda290c54d0cf20800000000000000
+      internalID: 3440983607066942378
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NPC_Marino_Idle_5
+      name: NPC_Marino_Idle_ContornoBlanco_5
       rect:
         serializedVersion: 2
         x: 240
@@ -242,8 +242,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6d84e9f6c0c33c640800000000000000
-      internalID: 5098985227223451862
+      spriteID: 4b242e9a8cdbe05b0800000000000000
+      internalID: -5400170233629359436
       vertices: []
       indices: 
       edges: []
@@ -252,7 +252,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 24061445bdbfd204e8297f8510325bc3
+    spriteID: 5933d8f2dca0be044b7799a9ef24ddbf
     internalID: 0
     vertices: []
     indices: 
@@ -264,12 +264,12 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":1.0},"gridSpriteSize":{"x":48.0,"y":74.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      NPC_Marino_Idle_0: -4049782319192772468
-      NPC_Marino_Idle_1: 4990243368914798056
-      NPC_Marino_Idle_2: 7788522555654812185
-      NPC_Marino_Idle_3: -8516360996070773865
-      NPC_Marino_Idle_4: -3835665962595130254
-      NPC_Marino_Idle_5: 5098985227223451862
+      NPC_Marino_Idle_ContornoBlanco_0: 8602881421986328424
+      NPC_Marino_Idle_ContornoBlanco_1: -1107073643586176864
+      NPC_Marino_Idle_ContornoBlanco_2: -2668412928616289045
+      NPC_Marino_Idle_ContornoBlanco_3: 9048998710857599949
+      NPC_Marino_Idle_ContornoBlanco_4: 3440983607066942378
+      NPC_Marino_Idle_ContornoBlanco_5: -5400170233629359436
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

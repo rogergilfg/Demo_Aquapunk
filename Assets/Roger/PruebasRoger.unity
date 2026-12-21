@@ -925,6 +925,239 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1001 &134357239
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1428476444553030840, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 5098985227223451862, guid: 366867c6036346bab4924ea7c5d0e90a, type: 3}
+    - target: {fileID: 1662660556323275188, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 154.29
+      objectReference: {fileID: 0}
+    - target: {fileID: 1662660556323275188, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -3.74
+      objectReference: {fileID: 0}
+    - target: {fileID: 1662660556323275188, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1662660556323275188, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1662660556323275188, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1662660556323275188, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1662660556323275188, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1662660556323275188, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1662660556323275188, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1662660556323275188, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2081792178486218940, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 6e6347ecc319080469400224a24f1d56, type: 2}
+    - target: {fileID: 3689816174231722606, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: m_Size.x
+      value: 3.2112732
+      objectReference: {fileID: 0}
+    - target: {fileID: 3689816174231722606, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: m_Size.y
+      value: 2.6775048
+      objectReference: {fileID: 0}
+    - target: {fileID: 3689816174231722606, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: m_Offset.x
+      value: 0.08415222
+      objectReference: {fileID: 0}
+    - target: {fileID: 3689816174231722606, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.34306562
+      objectReference: {fileID: 0}
+    - target: {fileID: 3689816174231722606, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 1.92
+      objectReference: {fileID: 0}
+    - target: {fileID: 3689816174231722606, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 2.96
+      objectReference: {fileID: 0}
+    - target: {fileID: 5410000000000000013, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: alturaPies
+      value: 1.79
+      objectReference: {fileID: 0}
+    - target: {fileID: 5592341631188742039, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: m_Name
+      value: MelaniaNPC
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.size
+      value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: speakersNames.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: speakersSprites.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: 'speakersNames.Array.data[1]'
+      value: Melania
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: 'speakersNames.Array.data[2]'
+      value: ???
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: 'speakersSprites.Array.data[0]'
+      value: 
+      objectReference: {fileID: 21300000, guid: bf7c7794ff0944b69aafbe746c14c86e, type: 3}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: 'speakersSprites.Array.data[1]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 35264a14af0a4bb38aebfaec095f0bfa, type: 3}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: 'speakersSprites.Array.data[2]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 35264a14af0a4bb38aebfaec095f0bfa, type: 3}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[0].text
+      value: Shhhhh...
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[1].text
+      value: "(Susurrando) \xBFQue ocurre?."
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[2].text
+      value: '(Susurrando) Escondete aqui conmigo, fugitivo. '
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[3].text
+      value: "(Susurrando) Repito, \xBFQue ocurre?."
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[4].text
+      value: "(Susurrando) \xA1\xBFComo que que ocurre?! \xBFTu est\xE1s viendo todo el lio que has montado?."
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[5].text
+      value: "(Susurrando) De repente tienes superpoderes y conviertes a todos los Anglers en enemigos definitivos de los humanos, \xBFTe parece normal?."
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[6].text
+      value: "(Susurrando) No lo hab\xEDa visto desde ese punto de vista..."
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[7].text
+      value: (Susurrando) Pues es la verdad. Desde que llegaste solo has generado problemas y ahora toda nuestra raza ha de cargar coin ellos, desde los que te apoyan hasta los que no.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[8].text
+      value: "(Susurrando) Sinceramente, no te falta raz\xF3n."
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[9].text
+      value: "(Susurrando) \xA1Pues claro que tengo raz\xF3n, soy la gran Melania!. "
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[10].text
+      value: "(Susurrando) \xBFQue haces aqui escondida, Melania?. "
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[11].text
+      value: '(Susurrando) Pues escondiendome de los humanos y los espiritus, el Guardian ha enviado a sus entes a buscarme. '
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[12].text
+      value: '(Susurrando) Bueno, dejame en paz y ves a seguir con tu cometido, "Heroe". '
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[13].text
+      value: "(Pensando) Que tia m\xE1s rara... "
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[0].speakerID
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[2].speakerID
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[3].speakerID
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[4].speakerID
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[5].speakerID
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[6].speakerID
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[7].speakerID
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[8].speakerID
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[9].speakerID
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[10].speakerID
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[11].speakerID
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[12].speakerID
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: dialogueLines.Array.data[13].speakerID
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 4014874aa106cc247bda272907c8041e, type: 3}
 --- !u!1 &141614621
 GameObject:
   m_ObjectHideFlags: 0
@@ -1181,7 +1414,7 @@ Transform:
   m_GameObject: {fileID: 168613146}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 136.25, y: 0.85, z: 0}
+  m_LocalPosition: {x: 134.32, y: 0.85, z: 0}
   m_LocalScale: {x: 1.675, y: 17.905312, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4431,12 +4664,16 @@ PrefabInstance:
       value: 0.45882353
       objectReference: {fileID: 0}
     - target: {fileID: 7066872958187466441, guid: e57c494b7c176f346a97537c3589f618, type: 3}
+      propertyPath: m_FlipX
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7066872958187466441, guid: e57c494b7c176f346a97537c3589f618, type: 3}
       propertyPath: m_Color.b
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7066872958187466441, guid: e57c494b7c176f346a97537c3589f618, type: 3}
       propertyPath: m_Color.g
-      value: 1
+      value: 0.88550174
       objectReference: {fileID: 0}
     - target: {fileID: 7066872958187466441, guid: e57c494b7c176f346a97537c3589f618, type: 3}
       propertyPath: m_Color.r
@@ -8053,12 +8290,20 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5592341631188742039, guid: 4014874aa106cc247bda272907c8041e, type: 3}
       propertyPath: m_Name
-      value: NPC_Marino
+      value: SprutNPC
       objectReference: {fileID: 0}
     - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
       propertyPath: 'speakersNames.Array.data[1]'
       value: Sprut
       objectReference: {fileID: 0}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: 'speakersSprites.Array.data[0]'
+      value: 
+      objectReference: {fileID: 21300000, guid: bf7c7794ff0944b69aafbe746c14c86e, type: 3}
+    - target: {fileID: 8313032256264462957, guid: 4014874aa106cc247bda272907c8041e, type: 3}
+      propertyPath: 'speakersSprites.Array.data[1]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 18caafb7e27848b9be5610143c2643ff, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8979,15 +9224,15 @@ PrefabInstance:
       objectReference: {fileID: -6425118008663352511, guid: 1a78a9df71b73a94dbef7a722b68d881, type: 3}
     - target: {fileID: 8110783676706558570, guid: 779f9e1f1a0f3134e9a6e0056b5da25b, type: 3}
       propertyPath: m_Color.b
-      value: 0.745283
+      value: 0.6784314
       objectReference: {fileID: 0}
     - target: {fileID: 8110783676706558570, guid: 779f9e1f1a0f3134e9a6e0056b5da25b, type: 3}
       propertyPath: m_Color.g
-      value: 0.6527657
+      value: 0.5921569
       objectReference: {fileID: 0}
     - target: {fileID: 8110783676706558570, guid: 779f9e1f1a0f3134e9a6e0056b5da25b, type: 3}
       propertyPath: m_Color.r
-      value: 0.45349768
+      value: 0.53333336
       objectReference: {fileID: 0}
     - target: {fileID: 8110783676706558570, guid: 779f9e1f1a0f3134e9a6e0056b5da25b, type: 3}
       propertyPath: m_SortingOrder
@@ -8995,7 +9240,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9158856231372002606, guid: 779f9e1f1a0f3134e9a6e0056b5da25b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 67.8
+      value: 63.2
       objectReference: {fileID: 0}
     - target: {fileID: 9158856231372002606, guid: 779f9e1f1a0f3134e9a6e0056b5da25b, type: 3}
       propertyPath: m_LocalPosition.y
@@ -9680,7 +9925,7 @@ SpriteRenderer:
   m_SortingOrder: 6
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 3041e67574f4427499a969157b6a620b, type: 3}
-  m_Color: {r: 0.84313726, g: 0.92156863, b: 1, a: 1}
+  m_Color: {r: 0.6611339, g: 0.7220764, b: 0.7830189, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -11607,6 +11852,7 @@ SceneRoots:
   - {fileID: 1354808139}
   - {fileID: 1022300147}
   - {fileID: 1520920026}
+  - {fileID: 134357239}
   - {fileID: 439634888}
   - {fileID: 947818021}
   - {fileID: 2113553188}
