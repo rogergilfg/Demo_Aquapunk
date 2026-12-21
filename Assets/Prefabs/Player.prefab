@@ -90,12 +90,12 @@ GameObject:
   - component: {fileID: 5253366902195312195}
   - component: {fileID: 8490640139949629724}
   m_Layer: 0
-  m_Name: Aura_Purple_v3_4x_7
+  m_Name: Aura
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &5932064016215472415
 Transform:
   m_ObjectHideFlags: 0
@@ -161,7 +161,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7519771380399428451, guid: dadfec5afd3571741b2f2fce7956bc4d, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 0.8117647}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.44705883}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -193,7 +193,7 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!1 &3517119790663195762
+--- !u!1 &5571664064033433348
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -201,42 +201,70 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 3478596771413139057}
-  - component: {fileID: 463035050675618079}
+  - component: {fileID: 6051941968315667936}
   m_Layer: 0
-  m_Name: Square
+  m_Name: EnemySpawnPosition
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!224 &3478596771413139057
-RectTransform:
+--- !u!4 &6051941968315667936
+Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3517119790663195762}
+  m_GameObject: {fileID: 5571664064033433348}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -16, y: -0.54, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 4702156711657789196}
+  m_Father: {fileID: 9158856231372002606}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 1, y: 1}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!212 &463035050675618079
+--- !u!1 &6592068758816111151
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4910420669603052627}
+  - component: {fileID: 1967232158848953405}
+  - component: {fileID: 3183451255416101822}
+  m_Layer: 0
+  m_Name: Aura (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &4910420669603052627
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6592068758816111151}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.06, y: 0.42, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 9158856231372002606}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &1967232158848953405
 SpriteRenderer:
   serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3517119790663195762}
+  m_GameObject: {fileID: 6592068758816111151}
   m_Enabled: 1
   m_CastShadows: 0
   m_ReceiveShadows: 0
@@ -276,50 +304,41 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 32767
+  m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0.9924528, g: 0.32769656, b: 0.32769656, a: 0.4392157}
+  m_Sprite: {fileID: 7519771380399428451, guid: dadfec5afd3571741b2f2fce7956bc4d, type: 3}
+  m_Color: {r: 1, g: 0, b: 0.16451883, a: 0.44705883}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 5.12, y: 5.12}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!1 &5571664064033433348
-GameObject:
+--- !u!95 &3183451255416101822
+Animator:
+  serializedVersion: 7
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 6051941968315667936}
-  m_Layer: 0
-  m_Name: EnemySpawnPosition
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &6051941968315667936
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5571664064033433348}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -16, y: -0.54, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 9158856231372002606}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_GameObject: {fileID: 6592068758816111151}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: ba82dbf86d4015c4b97f22c22e49feb1, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &6794319411711815594
 GameObject:
   m_ObjectHideFlags: 0
@@ -379,8 +398,7 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1.996408, y: 1.358212, z: 1.6364}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 3478596771413139057}
+  m_Children: []
   m_Father: {fileID: 9158856231372002606}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -476,6 +494,7 @@ Transform:
   - {fileID: 6051941968315667936}
   - {fileID: 6678272580295614005}
   - {fileID: 5932064016215472415}
+  - {fileID: 4910420669603052627}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &3582302896359122539
@@ -561,6 +580,7 @@ MonoBehaviour:
   currentAq: 20
   maxAq: 20
   canMove: 0
+  davidAura: {fileID: 6592068758816111151}
   speed: 5
   maxY: -1
   minY: -2.67
@@ -582,9 +602,10 @@ MonoBehaviour:
   timeStopParry: 0.4
   costeSkill1: 5
   damageBoost: 7
-  durationSkill1: 20
+  durationSkill1: 15
   cooldownSkill1: 1
   extraAttackTime: 0.1
+  auraSkill1: {fileID: 2620919328072847554}
   costeSkill2: 10
   skill2Prefab: {fileID: 1961560982145938702, guid: 42464368ba20a3e4fa59b30ed138177f, type: 3}
   damageSkill2: 30
@@ -594,6 +615,7 @@ MonoBehaviour:
   enemiesSkill2: []
   maxEnemigosSkill2: 1
   exhaustedDuration: 20
+  exhausetedVignette: {fileID: 0}
   heartBeat: {fileID: 8300000, guid: eceb72cc1aa08234f9dbf7e93028fd69, type: 3}
   shatterGlass: {fileID: 8300000, guid: 2de42f72162bc71409d6a47a0934f940, type: 3}
   powerUp: {fileID: 8300000, guid: 40eb4f7e9af008d449f6c4ebd8e10ea4, type: 3}
@@ -729,6 +751,10 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: 17a1f338-3526-4cce-b33d-6ffd0c575626
     m_ActionName: 'Playerinputs/Pause[/Keyboard/escape]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 93ae475b-3a67-4a19-b9a8-26cc5e7af9fc
+    m_ActionName: 'Playerinputs/DAVIDMODE[/Keyboard/0]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Playerinputs
