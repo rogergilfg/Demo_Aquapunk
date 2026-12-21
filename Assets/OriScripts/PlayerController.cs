@@ -94,6 +94,8 @@ public class PlayerController : MonoBehaviour
     private float cooldownTimerSkill1;
     [SerializeField]
     private float extraAttackTime; //Tiempo que ralentiza los ataques
+    [SerializeField] private GameObject auraSkill1;
+
 
     //Skill 2
 
@@ -121,6 +123,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float exhaustedDuration = 30f; // Segundos para recuperar toda la Aquatista
     private bool isExhausted;
     private Coroutine exhaustedCoroutine;
+    [SerializeField] private GameObject exhausetedVignette;
 
     [Header("Audio")]
     [SerializeField] private AudioClip heartBeat;
@@ -212,9 +215,13 @@ public class PlayerController : MonoBehaviour
         if (boost == true)
         {
             durationTimerSkill1 -= Time.deltaTime;
+
+            auraSkill1.SetActive(true);
+
             if (durationTimerSkill1 <= 0)
             { 
                 boost = false;
+                auraSkill1.SetActive(false);
             }
 
         }
@@ -624,7 +631,7 @@ public class PlayerController : MonoBehaviour
     private void EnterExhaustedMode()
     {
         isExhausted = true;
-        boost = false;      // Se cancela el boost de la skill 1 si estaba activo
+        durationTimerSkill1 = 0f;      // Se cancela el boost de la skill 1 si estaba activo
         currentAq = 0f;
         lM.UpdateAquathystBar(currentAq, maxAq);
 
@@ -637,6 +644,7 @@ public class PlayerController : MonoBehaviour
     private IEnumerator ExhaustedCoroutine()
     {
         float timer = 0f;
+        exhausetedVignette.SetActive(true);
 
         while (timer < exhaustedDuration)
         {
@@ -658,6 +666,7 @@ public class PlayerController : MonoBehaviour
         currentHealth = maxHealth;
         currentExtraHealth = maxExtraHealth;
 
+        exhausetedVignette.SetActive(false);
         AudioManager.instance.StopHeartBeat();
         lM.UpdateAquathystBar(currentAq, maxAq);
         lM.UpdateLifeBar(currentHealth, maxHealth);

@@ -63,9 +63,25 @@ public class InputIconManager : MonoBehaviour
     private static ControlScheme GetScheme(InputDevice device)
     {
         //Devuelve el enum correspondiente dependiendo del dispositivo usado
-        if (device is DualShockGamepad) return ControlScheme.PlayStation;
-        if (device is XInputController) return ControlScheme.Xbox;
-        if (device is Gamepad) return ControlScheme.Generic;
+        if (device is DualShockGamepad)
+        {
+            Cursor.visible = false; 
+            return ControlScheme.PlayStation;
+        }
+
+        if (device is XInputController)
+        {
+            Cursor.visible = false; 
+            return ControlScheme.Xbox;
+        }
+
+        if (device is Gamepad)
+        {
+            Cursor.visible = false; 
+            return ControlScheme.Generic;
+        } 
+
+        Cursor.visible = true;
         return ControlScheme.Keyboard;
     }
 }

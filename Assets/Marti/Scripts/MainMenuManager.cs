@@ -11,12 +11,19 @@ public class MainMenuManager : MonoBehaviour
     [Header("Audio")]
     [SerializeField] private AudioClip ambience;
     [SerializeField] private float ambienceVolume = 0.2f;
+    [SerializeField] private AudioClip music;
+    [SerializeField] private float musicVolume = 0.2f;
+
+    [SerializeField] private AudioClip buttonHover;
+    [SerializeField] private AudioClip buttonClick;
 
     void Start()
     {
         Time.timeScale = 1;
         CheckPointManager.instance.lastCheckpointIndex = 0;
         AudioManager.instance.PlayAmbience(ambience, ambienceVolume);
+        AudioManager.instance.PlayMusic(music, musicVolume);
+
     }
 
     public void PlayGame()
@@ -46,4 +53,16 @@ public class MainMenuManager : MonoBehaviour
                         Application.Quit();
         #endif
     }
+
+    public void buttonHoverSound()
+    {
+        AudioManager.instance.PlaySFX(buttonHover, Camera.main.transform.position, 0.2f);
+    }
+
+    public void buttonClickSound()
+    {
+        AudioManager.instance.PlaySFX(buttonClick, Camera.main.transform.position);
+    }
+
+       
 }
