@@ -29,8 +29,11 @@ public class LevelManager : MonoBehaviour
     [Header("Audio")]
     [SerializeField] private AudioClip ambience;
     [SerializeField] private float ambienceVolume = 0.2f;
-    [SerializeField] private AudioClip combatMusic;
-    [SerializeField] private float combatMusicVolume = 0.5f;
+    [SerializeField] public AudioClip combatMusic;
+    [SerializeField] public float combatMusicVolume = 0.5f;
+
+    [SerializeField] private AudioClip buttonHover;
+    [SerializeField] private AudioClip buttonClick;
 
     [Header("CheckPoints")]
     [SerializeField] private Transform[] checkpoints;
@@ -53,6 +56,7 @@ public class LevelManager : MonoBehaviour
 
         AudioManager.instance.PlayAmbience(ambience, ambienceVolume);
         AudioManager.instance.StopMusic();
+
     }
 
     void Update()
@@ -136,5 +140,15 @@ public class LevelManager : MonoBehaviour
         #else
                 Application.Quit();
         #endif  
+    }
+
+    public void buttonHoverSound()
+    {
+        AudioManager.instance.PlaySFX(buttonHover, Camera.main.transform.position, 0.2f);
+    }
+
+    public void buttonClickSound()
+    {
+        AudioManager.instance.PlaySFX(buttonClick, Camera.main.transform.position);
     }
 }

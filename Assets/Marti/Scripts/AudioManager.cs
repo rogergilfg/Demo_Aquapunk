@@ -8,8 +8,11 @@ public class AudioManager : MonoBehaviour
     private AudioSource ambienceSource;
     private AudioSource heartBeatSource;
     [SerializeField] private GameObject sfxSource;
-    public float fadeDuration;
+    public float fadeDuration = 2f;
     private Coroutine musicFadeRoutine;
+
+
+
 
     void Awake()
     {
@@ -108,9 +111,9 @@ public class AudioManager : MonoBehaviour
 
         while (elapsed < duration)
         {
-            elapsed += Time.unscaledDeltaTime;
-            musicSource.volume = Mathf.Lerp(startVolume, targetVolume, elapsed / duration);
             yield return null;
+            elapsed += Mathf.Min(Time.unscaledDeltaTime, 0.05f);
+            musicSource.volume = Mathf.Lerp(startVolume, targetVolume, elapsed / duration);
         }
 
         musicSource.volume = targetVolume;

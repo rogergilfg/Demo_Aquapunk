@@ -22,7 +22,10 @@ public class PlayerController : MonoBehaviour
     public bool canMove;
 
     private bool isDead;
-    
+
+    private bool isDavid;
+    [SerializeField] private GameObject davidAura;
+      
 
     [Header("Movement")]    ////////////////////////////////////////////////////////////////
     [SerializeField]
@@ -94,6 +97,8 @@ public class PlayerController : MonoBehaviour
     private float cooldownTimerSkill1;
     [SerializeField]
     private float extraAttackTime; //Tiempo que ralentiza los ataques
+    [SerializeField] private GameObject auraSkill1;
+
 
     //Skill 2
 
@@ -121,6 +126,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float exhaustedDuration = 30f; // Segundos para recuperar toda la Aquatista
     private bool isExhausted;
     private Coroutine exhaustedCoroutine;
+    [SerializeField] private GameObject exhausetedVignette;
 
     [Header("Audio")]
     [SerializeField] private AudioClip heartBeat;
@@ -212,9 +218,13 @@ public class PlayerController : MonoBehaviour
         if (boost == true)
         {
             durationTimerSkill1 -= Time.deltaTime;
+
+            auraSkill1.SetActive(true);
+
             if (durationTimerSkill1 <= 0)
             { 
                 boost = false;
+                auraSkill1.SetActive(false);
             }
 
         }
@@ -525,6 +535,44 @@ public class PlayerController : MonoBehaviour
         return masCercano;
     }
 
+    public void ONDAVIDMODE(InputAction.CallbackContext context)
+    {
+        if (context.started)
+        {
+            if (!isDavid)
+            {
+                isDavid = true;
+                Debug.Log("David Mode ON");
+                currentHealth = 6767;
+                maxHealth = 6767;
+                currentExtraHealth = 6969;
+                maxExtraHealth = 6969;
+                currentAq = 4020;
+                maxAq = 4020;
+                lM.UpdateLifeBar(currentHealth, maxHealth);
+                lM.UpdateEmptyBar(currentExtraHealth, maxExtraHealth);
+                lM.UpdateAquathystBar(currentAq, maxAq);
+                davidAura.SetActive(true);
+            }
+            else
+            {
+                isDavid = false;
+                Debug.Log("David Mode OFF");
+                currentHealth = 12;
+                maxHealth = 12;
+                currentExtraHealth = 12;
+                maxExtraHealth = 12;
+                currentAq = 20;
+                maxAq = 20;
+                lM.UpdateLifeBar(currentHealth, maxHealth);
+                lM.UpdateEmptyBar(currentExtraHealth, maxExtraHealth);
+                lM.UpdateAquathystBar(currentAq, maxAq);
+                davidAura.SetActive(false);
+            }
+
+        }
+    }
+
     public void TakeDamage(float _damage)
     {
         if (isDead)
@@ -624,7 +672,7 @@ public class PlayerController : MonoBehaviour
     private void EnterExhaustedMode()
     {
         isExhausted = true;
-        boost = false;      // Se cancela el boost de la skill 1 si estaba activo
+        durationTimerSkill1 = 0f;      // Se cancela el boost de la skill 1 si estaba activo
         currentAq = 0f;
         lM.UpdateAquathystBar(currentAq, maxAq);
 
@@ -637,6 +685,7 @@ public class PlayerController : MonoBehaviour
     private IEnumerator ExhaustedCoroutine()
     {
         float timer = 0f;
+        exhausetedVignette.SetActive(true);
 
         while (timer < exhaustedDuration)
         {
@@ -658,6 +707,7 @@ public class PlayerController : MonoBehaviour
         currentHealth = maxHealth;
         currentExtraHealth = maxExtraHealth;
 
+        exhausetedVignette.SetActive(false);
         AudioManager.instance.StopHeartBeat();
         lM.UpdateAquathystBar(currentAq, maxAq);
         lM.UpdateLifeBar(currentHealth, maxHealth);
