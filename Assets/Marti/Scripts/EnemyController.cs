@@ -51,6 +51,9 @@ public class EnemyController : MonoBehaviour
     [Header("Audio")]
     [SerializeField] private AudioClip attackParried;
     [SerializeField] private AudioClip attackSound;
+    [SerializeField] private AudioClip meleeHit;
+    [SerializeField] private AudioClip rangedHit;
+    [SerializeField] private AudioClip deathSound;
 
     [Header("Other")]
     public GameObject player;
@@ -351,6 +354,17 @@ public class EnemyController : MonoBehaviour
         {
             swooshSprite.SetActive(false);
         }
+
+        AudioClip hitsound;
+        if (isRanged)
+        {
+            hitsound = rangedHit;
+        }
+        else
+        {
+            hitsound = meleeHit;
+        }
+        AudioManager.instance.PlaySFX(hitsound, transform.position, 0.5f);
     }
 
     private void Die()
@@ -375,6 +389,8 @@ public class EnemyController : MonoBehaviour
         animator.SetBool("isWalking", false);
         animator.SetBool("isRunning", false);
         animator.ResetTrigger("Hit");
+
+        AudioManager.instance.PlaySFX(deathSound, transform.position, 0.3f);
     }
 
     private IEnumerator RetreatCoroutine()

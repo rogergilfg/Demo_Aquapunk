@@ -516,6 +516,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
+      propertyPath: meleeHit
+      value: 
+      objectReference: {fileID: 8300000, guid: 644960401b6a4b745a91c18fef9685d8, type: 3}
+    - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       propertyPath: stunTime
       value: 1
       objectReference: {fileID: 0}
@@ -524,13 +528,29 @@ PrefabInstance:
       value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
+      propertyPath: rangedHit
+      value: 
+      objectReference: {fileID: 8300000, guid: 2e18267305503384abe5aec23bc2a60e, type: 3}
+    - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       propertyPath: attackTime
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
+      propertyPath: deathSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 17c81e0703769884e8e7f44ada856a82, type: 3}
+    - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       propertyPath: projectile
       value: 
       objectReference: {fileID: 5961954611257097886, guid: 5b45673ede74c654c8a9c250a7e70ff3, type: 3}
+    - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
+      propertyPath: attackSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 4a79434dda09d3844b2148aae1b1e9e3, type: 3}
+    - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
+      propertyPath: attackParried
+      value: 
+      objectReference: {fileID: 8300000, guid: 3d92bbaad2b8b5f45b2d6ff5330ba471, type: 3}
     - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       propertyPath: currentHealth
       value: 30
@@ -704,4 +724,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 148dea9507d11454498afba08fbe024a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAnimationScript
-  swordDraw: {fileID: 0}
+  swordDraw: {fileID: 8300000, guid: 704beb2976cb38945907b908f82ce3c1, type: 3}
+  gunPickUp: {fileID: 8300000, guid: 508b77f140c47324b9d58b076dcc659c, type: 3}

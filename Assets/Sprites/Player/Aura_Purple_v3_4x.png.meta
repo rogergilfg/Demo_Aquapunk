@@ -1,0 +1,428 @@
+fileFormatVersion: 2
+guid: dadfec5afd3571741b2f2fce7956bc4d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -229532465861092555
+    second: Aura_Purple_v3_4x_0
+  - first:
+      213: 5307816664966564373
+    second: Aura_Purple_v3_4x_1
+  - first:
+      213: -7445634051369155815
+    second: Aura_Purple_v3_4x_2
+  - first:
+      213: 2906142979580479977
+    second: Aura_Purple_v3_4x_3
+  - first:
+      213: -8993000609824754614
+    second: Aura_Purple_v3_4x_4
+  - first:
+      213: 2310810513204962247
+    second: Aura_Purple_v3_4x_5
+  - first:
+      213: -8168550419735765741
+    second: Aura_Purple_v3_4x_6
+  - first:
+      213: 7519771380399428451
+    second: Aura_Purple_v3_4x_7
+  - first:
+      213: -4927342560956402194
+    second: Aura_Purple_v3_4x_8
+  - first:
+      213: -7373293120921315532
+    second: Aura_Purple_v3_4x_9
+  - first:
+      213: -979118721505783058
+    second: Aura_Purple_v3_4x_10
+  - first:
+      213: -1721912117268279417
+    second: Aura_Purple_v3_4x_11
+  - first:
+      213: -8251944381366426926
+    second: Aura_Purple_v3_4x_12
+  - first:
+      213: 6825456524139655690
+    second: Aura_Purple_v3_4x_13
+  - first:
+      213: -4421830685980399863
+    second: Aura_Purple_v3_4x_14
+  - first:
+      213: -8270683591283602819
+    second: Aura_Purple_v3_4x_15
+  - first:
+      213: -1725997688541073194
+    second: Aura_Purple_v3_4x_16
+  - first:
+      213: 2185953046105180628
+    second: Aura_Purple_v3_4x_17
+  - first:
+      213: -83787919271169753
+    second: Aura_Purple_v3_4x_18
+  - first:
+      213: -3926273594113018937
+    second: Aura_Purple_v3_4x_19
+  - first:
+      213: 2915183391524418788
+    second: Aura_Purple_v3_4x_20
+  - first:
+      213: -1522022476409559029
+    second: Aura_Purple_v3_4x_21
+  - first:
+      213: -6449268872225332372
+    second: Aura_Purple_v3_4x_22
+  - first:
+      213: 578884200561906218
+    second: Aura_Purple_v3_4x_23
+  - first:
+      213: 3307721357377547318
+    second: Aura_Purple_v3_4x_24
+  - first:
+      213: 6109262015284827709
+    second: Aura_Purple_v3_4x_25
+  - first:
+      213: 5393560276364809286
+    second: Aura_Purple_v3_4x_26
+  - first:
+      213: 487953464123134320
+    second: Aura_Purple_v3_4x_27
+  - first:
+      213: 1725098541564520090
+    second: Aura_Purple_v3_4x_28
+  - first:
+      213: -2162870727880674105
+    second: Aura_Purple_v3_4x_29
+  - first:
+      213: -5519535395570395462
+    second: Aura_Purple_v3_4x_30
+  - first:
+      213: 454588923067942869
+    second: Aura_Purple_v3_4x_31
+  - first:
+      213: 8584099400356109261
+    second: Aura_Purple_v3_4x_32
+  - first:
+      213: -4422143821691207283
+    second: Aura_Purple_v3_4x_33
+  - first:
+      213: -3280529725869451072
+    second: Aura_Purple_v3_4x_34
+  - first:
+      213: 2175342550600951753
+    second: Aura_Purple_v3_4x_35
+  - first:
+      213: 852272653177944256
+    second: Aura_Purple_v3_4x_36
+  - first:
+      213: -3550187939780278043
+    second: Aura_Purple_v3_4x_37
+  - first:
+      213: -171619615162670508
+    second: Aura_Purple_v3_4x_38
+  - first:
+      213: -6732599407616399242
+    second: Aura_Purple_v3_4x_39
+  - first:
+      213: 4940160618001526093
+    second: Aura_Purple_v3_4x_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Aura_Purple_v3_4x_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b1eeb307980dcf0800000000000000
+      internalID: -229532465861092555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura_Purple_v3_4x_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a0b30822729a940800000000000000
+      internalID: 5307816664966564373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura_Purple_v3_4x_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913c698674bcba890800000000000000
+      internalID: -7445634051369155815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura_Purple_v3_4x_3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9c36c74a1b45820800000000000000
+      internalID: 2906142979580479977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura_Purple_v3_4x_4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a443682a791723380800000000000000
+      internalID: -8993000609824754614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura_Purple_v3_4x_5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3e1d62be5a11020800000000000000
+      internalID: 2310810513204962247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura_Purple_v3_4x_6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d18cd0caa73ae80800000000000000
+      internalID: -8168550419735765741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aura_Purple_v3_4x_7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3635bd0aa389b5860800000000000000
+      internalID: 7519771380399428451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 569337949d8ca1647bb8db48c8874882
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":1.0},"gridSpriteSize":{"x":512.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Aura_Purple_v3_4x_0: -229532465861092555
+      Aura_Purple_v3_4x_1: 5307816664966564373
+      Aura_Purple_v3_4x_2: -7445634051369155815
+      Aura_Purple_v3_4x_3: 2906142979580479977
+      Aura_Purple_v3_4x_4: -8993000609824754614
+      Aura_Purple_v3_4x_5: 2310810513204962247
+      Aura_Purple_v3_4x_6: -8168550419735765741
+      Aura_Purple_v3_4x_7: 7519771380399428451
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

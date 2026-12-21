@@ -581,6 +581,10 @@ PrefabInstance:
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
+      propertyPath: meleeHit
+      value: 
+      objectReference: {fileID: 8300000, guid: 644960401b6a4b745a91c18fef9685d8, type: 3}
+    - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       propertyPath: stunTime
       value: 2
       objectReference: {fileID: 0}
@@ -589,9 +593,17 @@ PrefabInstance:
       value: 80
       objectReference: {fileID: 0}
     - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
+      propertyPath: rangedHit
+      value: 
+      objectReference: {fileID: 8300000, guid: 2e18267305503384abe5aec23bc2a60e, type: 3}
+    - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       propertyPath: attackTime
       value: 0.75
       objectReference: {fileID: 0}
+    - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
+      propertyPath: deathSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 17c81e0703769884e8e7f44ada856a82, type: 3}
     - target: {fileID: 6650567088380892377, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
       propertyPath: attackSound
       value: 
@@ -757,6 +769,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAnimationScript
   swordDraw: {fileID: 8300000, guid: 704beb2976cb38945907b908f82ce3c1, type: 3}
+  gunPickUp: {fileID: 8300000, guid: 508b77f140c47324b9d58b076dcc659c, type: 3}
 --- !u!1 &6537491870179919517 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2590594527904476923, guid: e220d45a4a65fc04aa464e3b542e5102, type: 3}
